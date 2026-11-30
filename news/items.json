@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:05:00+09:00",
+ "updated": "2026-12-01T08:57:05+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -11951,6 +11951,97 @@
     {
      "name": "Car Watch",
      "url": "https://car.watch.impress.co.jp/docs/news/2159348.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-eu-phev-uf-freeze-2030",
+   "date": "2026-11-30",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "PT"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "欧州委員会、EV航続80km以上のPHEVについてUF（ユーティリティファクター）改定を2030年1月まで凍結する案",
+    "summary": "欧州委員会は11月28日、電動航続80km以上のPHEVについて、公式燃費・CO2値の算出に使うUFを2025年の係数のまま据え置く案を出した。当初2026年11月29日に予定されていたUFの更新は2030年1月1日に延期され、2030年以降は実走データに基づく値へ移る。T&Eは10月の分析で、PHEVの実走CO2は公式値の平均約6倍としていた。",
+    "note": "PHEVの公式CO2は CO2 = UF·CO2_CD + (1−UF)·CO2_CS（CD：充電消費モード、CS：充電維持モード）で重み付けされる。UFは総走行距離に占める電動走行の割合で、値が大きいほど公式CO2は小さくなる。例（仮定値）：CO2_CD=0 g/km、CO2_CS=150 g/km とすると、UF=0.8 で 30 g/km、UF=0.6 で 60 g/km。凍結によりメーカーのフリートCO2算定上はPHEVが低く評価され続ける。80km未満のPHEVの扱いは記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "European Commission proposes freezing the utility-factor update for PHEVs with 80 km+ electric range until January 2030",
+    "summary": "On November 28, the European Commission proposed keeping the 2025 utility-factor (UF) coefficients used to calculate official consumption and CO2 values for PHEVs with an electric range of at least 80 km. The UF update originally due on November 29, 2026 is pushed back to January 1, 2030, after which values are to be based on real-world driving data. In an October analysis, T&E found PHEVs emit on average about six times more CO2 on the road than officially stated.",
+    "note": "Official PHEV CO2 is weighted as CO2 = UF·CO2_CD + (1−UF)·CO2_CS (CD: charge-depleting, CS: charge-sustaining). The UF is the share of total distance driven electrically; the larger it is, the lower the official CO2. Example (assumed values): with CO2_CD = 0 g/km and CO2_CS = 150 g/km, UF = 0.8 gives 30 g/km and UF = 0.6 gives 60 g/km. The freeze keeps PHEVs rated low in manufacturers' fleet CO2 accounting. Treatment of PHEVs under 80 km is not stated in the articles (needs confirmation)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/11/30/eu-commission-to-keep-plug-in-hybrid-emissions-figures-artificially-low-until-2030/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817149/eu-plug-in-hybrid-co2/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-wey-lanshan-gen2-800v-phev",
+   "date": "2026-11-30",
+   "kind": "flash",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "PT",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "GWM傘下Wey、2代目「藍山（Lanshan）」発売：800V高電圧プラットフォーム＋2.0TのPHEV、26.98万元から",
+    "summary": "長城汽車（GWM）のプレミアムブランドWeyは11月30日、広州モーターショーで2代目Lanshanを発売した。5人乗りと6人乗りの計4グレードで、公式小売価格は26.98万元（約4.02万ドル）から。800V高電圧プラットフォーム、2.0ターボのPHEVシステム、運転支援用にNVIDIA DRIVE Thor-Uチップを採用した。",
+    "note": "800V化の主な狙いは電流の低減。P = V·I より同じ電力なら電流は電圧に反比例し、配線・接点の抵抗損失 P_loss = I²·R は電流の2乗に比例する。例（仮定値）：200 kWで400 Vなら500 A、800 Vなら250 Aとなり、同じ抵抗では損失は1/4。PHEVでの800V採用の具体的な効果（充電電力やモーター出力）は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "GWM's Wey launches second-generation Lanshan: 800 V platform and 2.0T PHEV, from 269,800 yuan",
+    "summary": "Wey, Great Wall Motor's premium brand, launched the second-generation Lanshan at the Guangzhou Auto Show on November 30. It comes in four variants with 5- and 6-seat layouts, priced from 269,800 yuan (about $40,220). It uses an 800-volt high-voltage platform, a 2.0-litre turbo plug-in hybrid system and an NVIDIA DRIVE Thor-U chip for assisted driving.",
+    "note": "The main purpose of 800 V is lower current. From P = V·I, current is inversely proportional to voltage for the same power, while resistive loss in cables and contacts, P_loss = I²·R, scales with current squared. Example (assumed values): 200 kW needs 500 A at 400 V but 250 A at 800 V, so loss falls to a quarter for the same resistance. The concrete benefit for this PHEV (charging power, motor output) is not given in the article (needs confirmation)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/11/30/gwm-wey-launches-second-gen-lanshan-suv/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-basf-sells-recycling-to-cylib",
+   "date": "2026-11-30",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BASF、欧州・北米の電池リサイクル事業をcylibに売却へ：電池材料事業は正極材（CAM）に集中",
+    "summary": "BASFは欧州と北米のバッテリーリサイクル事業をドイツのcylibに売却する契約を結んだ。対象には知的財産、顧客契約、パートナー関係のほか、ドイツ・シュヴァルツハイデのブラックマス製造工場が含まれる。2024年に始めた戦略見直しの一環で、電池材料事業は正極材のみに絞る。",
+    "note": "ブラックマスは使用済み電池を解体・破砕して得る、Li・Ni・Co・Mnを含む黒色粉末で、湿式製錬で金属を回収する前段の中間品。BASFは前工程（ブラックマス化）から撤退し、正極材製造に資源を集中する形。売却額は記事に記載がなく不明。"
+   },
+   "en": {
+    "title": "BASF to sell its European and North American battery recycling business to cylib, focusing battery materials on cathode active materials",
+    "summary": "BASF has signed an agreement to sell its battery recycling business in Europe and North America to Germany's cylib. The deal covers intellectual property, customer contracts and partner relationships, as well as the black mass plant in Schwarzheide, Germany. It continues a strategy review begun in 2024, narrowing BASF's battery materials business to cathode active materials only.",
+    "note": "Black mass is the black powder containing Li, Ni, Co and Mn obtained by dismantling and shredding spent batteries; it is the intermediate before hydrometallurgical metal recovery. BASF is exiting this front-end step and concentrating on cathode production. The sale price is not given in the article."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/11/30/419601.html"
     }
    ]
   }
