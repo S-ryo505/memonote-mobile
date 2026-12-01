@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:00:46+09:00",
+  "updated": "2026-12-01T09:03:35+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -9212,6 +9212,147 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-anthropic-delays-next-pretraining",
+      "date": "2026-12-01",
+      "kind": "flash",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "モデル",
+        "規制"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "Anthropic、次期モデルの事前学習を11月から2027年1月へ少なくとも6週間延期　安全対策へ100人超を異動、連邦規制の5原則も提案",
+        "summary": "Anthropicのダリオ・アモデイCEOは11月30日（米国時間）のエッセイで、次期モデルの事前学習開始を予定の11月から2027年1月へ少なくとも6週間遅らせたと公表した。理由はモデル重みの防御とアライメントの改善で、1月時点で改善が不十分ならさらに延期し、能力開発チームの上級責任者を含む100人超を安全関連に移している。あわせて、新しい最上位モデルを訓練後14日間は後継モデルの研究に使わない社内ルールと、政府による公開前の試験・差し止め権限や60～90日の待機期間を含む規制5原則を示した。",
+        "note": "仕事での使いどころ：Claudeを業務に組み込んでいる部署は、次の世代のモデル更新が当初の想定より遅れる前提で計画を立てる。注意点：現行モデルの提供が止まるという情報は記事にはない。延期期間が延びるかは1月時点の判断次第で要確認。TechCrunchは同社のロビー活動などを挙げる批判的な見方も伝えている。"
+      },
+      "en": {
+        "title": "Anthropic pushes back pretraining of its next model by at least six weeks, from November to January 2027; moves 100+ staff to safety and proposes five principles for federal rules",
+        "summary": "In an essay published November 30 (US time), Anthropic CEO Dario Amodei said the company has delayed the start of pretraining for its next model by at least six weeks, from the planned November start to January 2027. The goal is to better protect model weights and improve alignment; if progress is insufficient by January, the delay will be extended, and more than 100 people, including senior leaders from capability teams, are being moved to safety work. He also described an internal rule that a new top-tier model will not be used for research on its successors for 14 days after training, and five proposed regulatory principles, including government power to test and block releases and a 60-to-90-day waiting period.",
+        "note": "How to use it at work: teams that build Claude into their workflows should plan on the next model generation arriving later than they might have expected. Caveats: the reports say nothing about current models being withdrawn. Whether the delay is extended depends on a decision in January, so this needs checking. TechCrunch also reports critics who point to the company's lobbying."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-claude-pqc-lattice-flaw-rumor",
+      "date": "2026-12-01",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "rumor",
+      "ja": {
+        "title": "「ClaudeがRSA-2048を破った」うわさが拡散　研究者は格子暗号（ML-KEMなど耐量子暗号）の潜在的な欠陥と主張、詳細は未公表",
+        "summary": "週末にかけて、AnthropicのモデルがRSA-2048を解読したといううわさがXで広がった。暗号研究者のナディム・コベイシ氏は、Claudeが見つけたのは耐量子暗号の格子ベース方式（ML-KEM、Falcon、ML-DSA）の脆弱性で、現時点で影響するのは量子コンピュータを使う場合だけだとしている。AnthropicのエンジニアはStanford、MIT、Johns Hopkinsなどの専門家21人で構成する「Cryptography Incident Review Group」のサイトを共有した。",
+        "note": "仕事での使いどころ：車載通信やOTA更新で耐量子暗号への移行を検討している部署は、ML-KEM／ML-DSAに関する正式な発表（標準化団体・研究グループ）を追う。注意点：RSA-2048が破られたという話は記事中でもうわさ扱いで、根拠は未確認。脆弱性の内容・深刻度は論文や公式発表が出るまで推測の域を出ず要確認。現時点で既存の暗号設定を変える根拠にはしない。"
+      },
+      "en": {
+        "title": "Rumors that Claude 'broke RSA-2048' spread; a researcher says the finding is a potential flaw in lattice-based post-quantum schemes such as ML-KEM, with details not yet public",
+        "summary": "Over the weekend, a rumor spread on X that an Anthropic model had cracked RSA-2048. Cryptography researcher Nadim Kobeissi says what Claude actually found is a vulnerability in lattice-based post-quantum schemes (ML-KEM, Falcon and ML-DSA), and that for now it only matters for attacks using quantum computers. An Anthropic engineer shared the site of the 'Cryptography Incident Review Group,' made up of 21 experts from institutions including Stanford, MIT and Johns Hopkins.",
+        "note": "How to use it at work: teams planning a move to post-quantum cryptography for in-vehicle communication or OTA updates should watch for official statements on ML-KEM and ML-DSA from standards bodies and the review group. Caveats: the RSA-2048 claim is treated as a rumor even in the reports, with no confirmed evidence. The nature and severity of the flaw remain speculation until a paper or official statement appears, so this needs checking. Do not change existing crypto settings on this basis yet."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-aws-quick-docs-sheets-slides",
+      "date": "2026-12-01",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成",
+        "エージェント",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "AWS、AI前提の文書・表計算・スライド「Quick Docs／Sheets／Slides」を発表　Docsは12月にプレビュー、既存の月20ドル・40ドルプランに含む",
+        "summary": "Amazon Web Services（AWS）は11月30日、AIワークスペース「AWS Quick」に、社員とAIエージェントがクラウド上の同じファイルを共同編集する文書・表計算・スライドアプリを追加すると発表した。Quick Docsは12月にプレビュー、Quick SheetsとQuick Slidesは2027年1月の予定。利用料はユーザーあたり月20ドルと40ドルの既存プランに含まれ、Word・Excel・PowerPointファイルの読み込みと書き出しに対応する。",
+        "note": "仕事での使いどころ：社内でAWSを使っている場合、エージェントに表やスライドの下書きを作らせる選択肢が1つ増える。Office形式で受け渡しできるため、既存資料との往復は可能。注意点：The DecoderはMicrosoft 365やGoogle Workspaceの直接の置き換えにはならないと見ている。日本語対応、提供リージョン、社内データの取り扱い条件は記事に記載がなく要確認。"
+      },
+      "en": {
+        "title": "AWS unveils AI-native Quick Docs, Sheets and Slides; Docs enters preview in December, included in existing $20 and $40 plans",
+        "summary": "On November 30, Amazon Web Services (AWS) announced document, spreadsheet and presentation apps for its AI workspace, AWS Quick, designed so employees and AI agents can work on the same files in the cloud. Quick Docs enters preview in December, with Quick Sheets and Quick Slides planned for January 2027. The apps are included in the existing $20 and $40 per-user monthly plans and can import and export Word, Excel and PowerPoint files.",
+        "note": "How to use it at work: if your company already uses AWS, this adds another way to have agents draft tables and slides. Because Office formats are supported, files can move back and forth with existing materials. Caveats: The Decoder says it is not a direct replacement for Microsoft 365 or Google Workspace. Japanese-language support, available regions and data-handling terms are not covered in the reports and need checking."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-google-search-history-ai-optout",
+      "date": "2026-12-01",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Google、検索・マップ・ショッピングの履歴を保存したまま「生成AIの学習にだけ使わせない」設定を追加　数カ月かけて世界展開",
+        "summary": "Googleは11月30日（米国時間）、検索、マップ、ショッピングなどの利用履歴（Search Services History）を残したまま、今後の利用履歴を生成AIモデルの学習に使わせない設定を追加すると発表した。今後数カ月で世界に段階的に提供する。TechCrunchは、EFFや米消費者連盟の批判と、8月26日に法律事務所が始めた調査の後の方針転換だと伝えている。",
+        "note": "仕事での使いどころ：業務で個人のGoogleアカウントから検索・地図を使う人は、設定が届いたら学習利用をオフにしておくと、調査内容が学習に回るのを避けられる。注意点：対象は今後の利用分で、過去の履歴の扱いは記事からは不明（要確認）。会社管理のWorkspaceアカウントに同じ設定が出るかも要確認。"
+      },
+      "en": {
+        "title": "Google adds a setting to keep Search, Maps and Shopping history while opting out of generative AI training; global rollout over coming months",
+        "summary": "On November 30 (US time), Google announced a setting that lets users keep their Search Services History (Search, Maps, Shopping and more) turned on while opting their future activity out of generative AI model training. It will roll out worldwide in stages over the coming months. TechCrunch reports the change follows criticism from the EFF and the Consumer Federation of America and an investigation a law firm launched on August 26.",
+        "note": "How to use it at work: if you use Search or Maps for work from a personal Google account, turn off AI training once the setting arrives so your research activity is not used for training. Caveats: it covers future activity; how past history is handled is not clear from the reports (needs checking). Whether the same setting appears for company-managed Workspace accounts also needs checking."
+      },
+      "src": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
         }
       ]
     }
