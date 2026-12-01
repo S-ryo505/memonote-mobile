@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:57:05+09:00",
+ "updated": "2026-12-02T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -12042,6 +12042,124 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/11/30/419601.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-ford-cologne-end-production-2028",
+   "date": "2026-12-01",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "フォード、独ケルン工場の車両生産を2028年6月で終了　欧州向けEV「エクスプローラー」「カプリ」も生産終了、約2,300人に影響",
+    "summary": "フォードは公式声明で、独ケルン・ニール工場の車両生産を2028年6月に終えると発表した。同工場で造る電気自動車「エクスプローラー」と「カプリ」は生産終了となり、車両組立と管理部門を中心に約2,300人の雇用に影響する。継続的な赤字で採算化の道がないことを理由に挙げ、管理・補修部品生産・開発の約5,000人分の機能は同地に残すとしている。",
+    "note": "ケルン工場は1931年操業開始で、フォードはEV拠点化に20億ドル超を投じ、2024年6月にエクスプローラーEVの量産を始めていた。これにより、フォードのドイツでの約95年にわたる乗用車生産は終わる。両モデルはVWのMEBプラットフォームを使っているが、VWとの供給契約の扱いは記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Ford to end vehicle production at its Cologne plant in June 2028, discontinuing the European Explorer and Capri EVs and affecting about 2,300 jobs",
+    "summary": "In an official statement, Ford said it will end vehicle production at its Cologne-Niehl plant in Germany in June 2028. The Explorer and Capri EVs built there will be discontinued, affecting about 2,300 jobs, mainly in vehicle assembly and administration. Ford cited sustained losses and no viable path to profitable manufacturing, while about 5,000 jobs in administration, spare-parts production and development will remain at the site.",
+    "note": "The Cologne plant opened in 1931; Ford invested more than USD 2 billion to convert it into an EV centre and started series production of the Explorer EV in June 2024. The decision ends roughly 95 years of Ford car production in Germany. Both models use VW's MEB platform, but the articles do not say what happens to the supply agreement with VW (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/01/ford-to-end-vehicle-production-in-cologne-by-2028/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-foxconn-acquires-sony-auto-camera",
+   "date": "2026-12-01",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "鴻海（フォックスコン）、ソニーセミコンダクタソリューションズの車載カメラモジュール事業を取得へ　初回取引額は72億4,000万円",
+    "summary": "鴻海精密工業（フォックスコン）は、ソニーセミコンダクタソリューションズの車載カメラモジュール事業を取得すると発表した。完全子会社レイプラスジャパンを通じて行い、事業運営・技術・顧客関係・運営リソースが対象となる見込み。初回取引額は72億4,000万円（約14億5,000万台湾ドル）と見積もられ、海外の生産設備や在庫は含まず、最終額は枠組み合意に基づき調整される。",
+    "note": "対象は「カメラモジュール」事業で、イメージセンサー（CMOS）事業そのものが含まれるかは記事に記載がなく要確認。鴻海は2026年10月に三菱電機モビリティの株式50%取得でも最終合意しており、車載電子部品の取り込みを続けている。ADASのカメラ調達先・供給体制に変化が出る可能性がある（推測）。"
+   },
+   "en": {
+    "title": "Foxconn to acquire Sony Semiconductor Solutions' automotive camera module business; initial deal value estimated at JPY 7.24 billion",
+    "summary": "Hon Hai (Foxconn) announced it will acquire Sony Semiconductor Solutions' automotive camera module business. The deal will be carried out through its wholly owned subsidiary Ray Plus Japan and is expected to cover the business's operations, technology, customer relationships and operating resources. The initial transaction value is estimated at JPY 7.24 billion (about TWD 1.45 billion), excluding overseas production equipment and inventory still under discussion, and the final price will be adjusted under the framework agreement.",
+    "note": "The scope is the camera module business; whether the CMOS image sensor business itself is included is not stated (to be confirmed). Foxconn also finalized a deal for 50% of Mitsubishi Electric Mobility in October 2026, continuing its push into automotive electronics. This may change the supply landscape for ADAS cameras (speculation)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/01/419665.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-factorial-ssb-six-top10-oems",
+   "date": "2026-12-01",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "US",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "全固体電池のFactorial、世界販売上位10社のうち6社と契約　設計エネルギー密度は最大450Wh/kg",
+    "summary": "米Factorial Energy（NASDAQ: FAC）は12月1日に新たな提携を結び、全固体電池プラットフォーム「Solstice」で世界上位10自動車メーカーのうち6社と契約したことになった。公表済みの相手はステランティス、メルセデス・ベンツ、ヒョンデ、起亜で、残り2社は非公表。設計上のエネルギー密度は最大450Wh/kgで、実車で1回の充電で745マイル（約1,199km）超を走った実績があるとしている。",
+    "note": "電池パックの重量エネルギーは E_pack = ρ_cell × m_cell（ρ_cell：セル重量エネルギー密度[Wh/kg]、m_cell：セル総質量）。同じセル質量なら450Wh/kgは、仮定値として現行の高ニッケル系液系セル約270Wh/kgの約1.67倍のエネルギーになる。航続 L ≈ E_usable / e（e：電費[Wh/km]）なので、同じ電費ならエネルギー比がそのまま航続比になる。745マイル走行時の車両・電池容量・試験条件は記事になく要確認。"
+   },
+   "en": {
+    "title": "Solid-state battery maker Factorial now has agreements with six of the world's top 10 automakers; design energy density up to 450 Wh/kg",
+    "summary": "US-based Factorial Energy (NASDAQ: FAC) signed another partnership on December 1, bringing to six the number of top-10 global automakers it works with on its Solstice all-solid-state battery platform. The disclosed partners are Stellantis, Mercedes-Benz, Hyundai and Kia, with two others not yet named. The cells are designed for an energy density of up to 450 Wh/kg, and the company says a real-world test exceeded 745 miles (about 1,199 km) on one charge.",
+    "note": "Pack energy is E_pack = ρ_cell × m_cell (ρ_cell: cell gravimetric energy density in Wh/kg, m_cell: total cell mass). For the same cell mass, 450 Wh/kg would give about 1.67 times the energy of a current high-nickel liquid-electrolyte cell at roughly 270 Wh/kg (assumed value). Since range L ≈ E_usable / e (e: consumption in Wh/km), at equal consumption the range scales with that energy ratio. The vehicle, battery capacity and test conditions for the 745-mile run are not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-daimler-truck-def-hollow-conductor-motor",
+   "date": "2026-12-01",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ダイムラー・トラックと独DEF、中空導体冷却の電動モーター技術を量産水準に　他社へのライセンス供与を開始",
+    "summary": "ダイムラー・トラックとドイツのモーター専門企業dynamic E flow（DEF）は、2021年から共同開発してきた中空導体冷却の電動モーター技術が工業生産で使える水準に達したと発表した。モーターを小型化しつつ出力密度を上げ、材料使用量を減らすことが狙いで、この技術を他の利用希望者にライセンス提供する。",
+    "note": "中空導体冷却は、巻線の銅導体を中空にして内部に冷媒を流し、発熱源（銅損）を直接冷やす方式。銅損 P_cu = I²R、R = ρL/A（ρ：抵抗率、L：導体長、A：断面積）で、電流密度 J = I/A を上げると単位体積当たりの発熱は ρJ² で増える。連続出力は放熱 Q = hA_s(T_w − T_c)（h：熱伝達率、A_s：伝熱面積、T_w：巻線温度、T_c：冷媒温度）で決まるため、導体内部で直接冷やしてhとA_sを大きくすれば許容Jが上がり、同じ出力をより少ない銅・小さい体格で出せる。出力密度などの具体値は記事になく要確認。"
+   },
+   "en": {
+    "title": "Daimler Truck and DEF bring hollow-conductor-cooled e-motor technology to production readiness and open it for licensing",
+    "summary": "Daimler Truck and German e-motor specialist dynamic E flow (DEF) said the hollow-conductor cooling technology they have co-developed since 2021 has reached industrial maturity. It aims to make electric motors more compact with higher power density and lower material use, and the partners will now license the technology to other potential users.",
+    "note": "Hollow-conductor cooling makes the copper winding conductor hollow and runs coolant through it, cooling the heat source (copper loss) directly. Copper loss is P_cu = I²R with R = ρL/A (ρ: resistivity, L: conductor length, A: cross-section), so raising current density J = I/A increases heat per unit volume as ρJ². Continuous power is limited by heat removal Q = hA_s(T_w − T_c) (h: heat transfer coefficient, A_s: heat transfer area, T_w: winding temperature, T_c: coolant temperature); cooling inside the conductor raises h and A_s, allowing a higher J and the same output with less copper and a smaller motor. Specific power-density figures are not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/01/daimler-truck-and-def-open-e-motor-technology-for-licensing/"
     }
    ]
   }
