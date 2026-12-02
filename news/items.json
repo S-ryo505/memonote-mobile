@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:00:00+09:00",
+ "updated": "2026-12-03T09:10:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -12160,6 +12160,151 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/01/daimler-truck-and-def-open-e-motor-technology-for-licensing/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-eu-provisional-hybrid-import-cap",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "PT",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "EU、域外生産ハイブリッド車の輸入に暫定数量上限を導入　12月1日発効、生産国ごとに枠",
+    "summary": "Carscoopsが Automotive News を引用して伝えたところでは、EUは域外で生産されたハイブリッド車の輸入に暫定的な数量上限を設け、2026年12月1日に発効させた。上限は生産国ごとに設定され、2024年に中国製EVへの関税が始まった後にハイブリッド車の輸入が急増したことへの対応とされる。期間は記事内で「200日」と「2027年2月28日まで」の2通りの記述があり、要確認。",
+    "note": "上限の台数と、11月に報じられたEU・中国の年35万台枠との関係は記事に記載がなく要確認。期間の食い違い：12月1日〜2月28日は89日で、200日とは一致しない（どちらかが別の期間を指している可能性、推測）。"
+   },
+   "en": {
+    "title": "EU imposes a provisional import cap on foreign-built hybrids, effective December 1, with limits set by country of production",
+    "summary": "Citing Automotive News, Carscoops reports that the EU has introduced a provisional quantitative cap on imports of hybrid vehicles built outside the bloc, effective December 1, 2026. The cap is set per country of manufacture and responds to the surge in hybrid imports after the EU began imposing tariffs on Chinese EVs in 2024. The article describes the duration both as \"200 days\" and as running until February 28, 2027, so this needs confirmation.",
+    "note": "The cap volumes and how this relates to the 350,000-unit EU–China quota reported in November are not given (to be confirmed). Duration mismatch: December 1 to February 28 is 89 days, not 200 (one figure may refer to a different period; speculation)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2333900/eu-quotas-hybrids/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-vinfast-acquires-compas-mexico",
+   "date": "2026-12-02",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "ビンファスト、日産・メルセデスのメキシコ合弁工場COMPASを約3億7,000万ドルで買収へ　年産能力20万台",
+    "summary": "ベトナムのビンファストは、日産とメルセデス・ベンツがメキシコ・アグアスカリエンテスに持つ合弁生産会社COMPASの全株式を取得する契約を両社と結んだ。取得額は約3億7,000万ドルで、完了はメキシコ独禁当局の審査などを経て2027年1〜3月期の見込み。COMPASは2015年設立・2017年生産開始で最大設計能力は年20万台、ビンファストは設備更新後にメキシコと中南米向けの車両を生産する計画。",
+    "note": ""
+   },
+   "en": {
+    "title": "VinFast to buy COMPAS, Nissan and Mercedes-Benz's Mexican joint-venture plant, for about $370 million; capacity 200,000 units a year",
+    "summary": "Vietnam's VinFast has signed agreements with Nissan and Mercedes-Benz to acquire all shares of COMPAS, their joint production company in Aguascalientes, Mexico. The price is about $370 million, and closing is expected in Q1 2027 subject to approvals including Mexico's antitrust authority. COMPAS was founded in 2015, started production in 2017 and has a maximum design capacity of 200,000 vehicles a year; VinFast plans to build vehicles for Mexico and Latin America there after retooling.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/02/419690.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-gm-bolt-ev-ends-jan-2027",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "戦略",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "GM、新型「シボレー・ボルトEV」の生産を2027年1月15日で終了へ　関係者情報、当初想定の2027年半ばから前倒し",
+    "summary": "ElectrekはGM Authorityの関係者情報として、2025年11月に生産が始まった現行シボレー・ボルトEV（約3万ドル）の生産が2027年1月15日に終了すると伝えた。GMはフェアファックス工場を2027年のエクイノックス（エンジン車）から始めてエンジン車専用に転換する方針を既に発表しており、2028年にはビュイック・エンビジョンも加える計画。ボルトの終了時期は当初2027年半ばと見られていた。GMの公式発表ではない。",
+    "note": ""
+   },
+   "en": {
+    "title": "GM to end production of the new Chevy Bolt EV on January 15, 2027, sources say, earlier than the expected mid-2027",
+    "summary": "Citing sources quoted by GM Authority, Electrek reports that production of the current Chevy Bolt EV (about $30,000), which began in November 2025, will end on January 15, 2027. GM had already announced it will convert the Fairfax plant to gas-only production, starting with the Equinox (ICE) in 2027 and adding the Buick Envision in 2028. Bolt production had initially been expected to end around mid-2027. This is not an official GM announcement.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/02/30k-chevy-bolt-ev-about-to-disappear-production-reportedly-ends-next-month/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-hyundai-santa-fe-erev-2027",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ヒョンデ、次期「サンタフェ」に同社初のEREVを設定　2027年上半期投入、合計航続600マイル（約965km）超",
+    "summary": "Electrekによると、ヒョンデは2027年に新型サンタフェを投入し、2027年上半期に同社初のレンジエクステンダーEV（EREV）仕様を加える。合計航続距離は600マイル超とされる。8月のCEOインベスターデーで示した、2030年までに世界で100車種超を新型・改良投入する計画の一部。",
+    "note": "EREVはエンジンを発電専用とし、駆動は常にモーターで行うシリーズ式。合計航続 R ≈ E_use/e_EV + (V_fuel・ρ_f・LHV・η_gen)/e_EV（E_use：使用可能電池容量[kWh]、e_EV：電費[kWh/km]、V_fuel：燃料量、ρ_f・LHV：燃料のエネルギー量、η_gen：エンジン＋発電機の効率）。発電モードでは燃料エネルギーが η_gen（一般に30〜40%程度、仮定値）を経て電力になるため、電池容量を抑えつつ燃料タンク分で航続を延ばせる。サンタフェEREVの電池容量・EV航続・発電機出力は記事になく要確認。"
+   },
+   "en": {
+    "title": "Hyundai's next Santa Fe gets the brand's first EREV in H1 2027, with combined range above 600 miles",
+    "summary": "According to Electrek, Hyundai will launch the new Santa Fe in 2027 and add its first extended-range EV (EREV) version in the first half of 2027, with a combined range of more than 600 miles. It is part of the plan presented at August's CEO Investor Day to launch more than 100 new or refreshed vehicles globally by 2030.",
+    "note": "An EREV is a series layout: the engine only generates electricity and the wheels are always driven by the motor. Combined range R ≈ E_use/e_EV + (V_fuel·ρ_f·LHV·η_gen)/e_EV (E_use: usable battery energy [kWh], e_EV: consumption [kWh/km], V_fuel: fuel volume, ρ_f·LHV: fuel energy content, η_gen: engine + generator efficiency). In generator mode fuel energy becomes electricity via η_gen (typically around 30–40%, assumed value), so range can be extended with the fuel tank while keeping the battery smaller. Battery capacity, EV-only range and generator output for the Santa Fe EREV are not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/02/hyundais-next-santa-fe-2027-600-mile-range-erev/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-toyota-industries-onsemi-e-compressor",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "豊田自動織機とonsemi、電動車用の電動コンプレッサー分野で協業に合意",
+    "summary": "豊田自動織機と米onsemiは、電動車の熱管理システムの中核部品である電動コンプレッサーで協業することに合意した。豊田自動織機のコンプレッサー技術と、onsemiのインテリジェントパワーモジュール（IPM）などのパワー半導体を組み合わせ、性能向上を図る。背景として、高電圧化と高機能化で車載システムの発熱が増え、電池寿命・充電時間・エネルギー効率に関わる熱管理の重要度が上がっている点を挙げている。協業の具体的な製品・時期・金額は記事に記載がない。",
+    "note": "電動コンプレッサーはインバーター（IPM）で駆動モーターを回す。インバーター損失 ≈ 導通損 + スイッチング損で、スイッチング損 P_sw ≈ (E_on+E_off)・f_sw は電圧・電流・スイッチング周波数 f_sw に比例的に増える。そのため800V化では素子の耐圧と損失特性が効く。冷凍サイクルの効率は COP = Q_冷却/P_電力 で、圧縮機駆動の電力損失が下がるほど同じ冷却能力に必要な電力が減り、電池の消費が減る。採用素子（SiC/IGBT等）は記事になく要確認。"
+   },
+   "en": {
+    "title": "Toyota Industries and onsemi agree to collaborate on electric compressors for electrified vehicles",
+    "summary": "Toyota Industries and onsemi have agreed to cooperate on electric compressors, a core component of thermal management in electrified vehicles. The partners will combine Toyota Industries' compressor technology with onsemi's power semiconductors, including intelligent power modules (IPMs), to improve performance. They cite rising heat generation from higher-voltage architectures and added functions, which makes thermal management more important for battery life, charging time and energy efficiency. Specific products, timing and financial terms are not given.",
+    "note": "An electric compressor's motor is driven by an inverter (IPM). Inverter loss ≈ conduction loss + switching loss, where switching loss P_sw ≈ (E_on+E_off)·f_sw grows with voltage, current and switching frequency f_sw, so device voltage rating and loss characteristics matter at 800 V. Refrigeration cycle efficiency is COP = Q_cooling/P_electric; lower drive losses mean less electrical power for the same cooling capacity and less battery drain. The device type (SiC/IGBT, etc.) is not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/03/419734.html"
     }
    ]
   }
