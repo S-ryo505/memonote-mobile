@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:03:35+09:00",
+  "updated": "2026-12-02T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -9353,6 +9353,133 @@
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-amazon-ergo-open-weight",
+      "date": "2026-12-02",
+      "kind": "flash",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "コーディング",
+        "エージェント",
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Amazon、初の自社オープンウェイトモデル「Ergo」を公開　1.1兆パラメータ・100万トークン文脈、年商2000万ドル超の再販事業者は別契約",
+        "summary": "AWSは、コーディングと長時間のエージェント処理向けのオープンウェイトモデル「Ergo」を公開した。総パラメータ1.1兆（1トークンあたり有効550億）、文脈長100万トークンで、Bedrock上のTrainium3では毎秒400トークン超、ターボモードで約2200トークンを出すとしている。The Decoderによると、DeepSWEで74.2%と米国製オープンモデルで最高だが中国のKimi K3.1 Proにはわずかに及ばず、商用利用は無料ながら直近12カ月の売上が2000万ドルを超えるAI再販事業者はAmazonとの書面契約が必要。",
+        "note": "仕事での使いどころ：設計データやコードなど社外の大手モデル事業者へ送りたくない情報を扱うエージェントを、自社管理環境やBedrockで動かす候補になる。注意点：ベンチマーク値はAmazon側の発表で、実務での性能は記事でも閉じたモデル優位とされており要検証。性能値はAWS独自チップ上の数値で、他環境での速度は不明（要確認）。ライセンス条件は社内法務での確認が必要。"
+      },
+      "en": {
+        "title": "Amazon releases Ergo, its first in-house open-weight model: 1.1T parameters, 1M-token context, separate deal required for resellers above $20M revenue",
+        "summary": "AWS released Ergo, an open-weight model built for coding and long-running agent tasks. It has 1.1 trillion total parameters (55 billion active per token) and a 1-million-token context window, and AWS says it produces over 400 output tokens per second on Trainium3 via Bedrock, or about 2,200 in a turbo mode. According to The Decoder, it scores 74.2% on DeepSWE, the best among US open models but slightly behind China's Kimi K3.1 Pro; commercial use is free, but AI resellers with more than $20 million in revenue over 12 consecutive months need a written agreement with Amazon.",
+        "note": "How to use it at work: a candidate for running agents on design data or code you do not want to send to outside model vendors, either in your own environment or on Bedrock. Caveats: the benchmark numbers come from Amazon, and the article says closed models still lead in real-world tests, so verify for your use case. Speed figures are on AWS's own chips; performance elsewhere is unknown (to be confirmed). Have legal review the license terms."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-codex-browser-desktop",
+      "date": "2026-12-02",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "OpenAIのCodex、クラウド上でブラウザとデスクトップを操作可能に　Webアプリを作って自分で動作確認",
+        "summary": "OpenAIのコーディングエージェントCodexが、Codex Cloud内でブラウザとデスクトップを操作できるようになった。デモでは2D格闘ゲームを作り、スマートフォン表示のブラウザで動作確認している。Plus・Pro・Businessの利用者は、リポジトリなしの標準環境をWebまたはデスクトップアプリから立ち上げられる。",
+        "note": "仕事での使いどころ：社内Webツールの試作から画面での動作確認、不具合報告の再現手順に沿った原因調査までをまとめて任せられる。注意点：操作はOpenAIのクラウド環境内で行われるため、社外秘のコードやビルドを渡してよいかは社内規程の確認が必要。対応プランの詳細や利用上限は記事からは不明（要確認）。"
+      },
+      "en": {
+        "title": "OpenAI's Codex can now control a browser and desktop in the cloud, building web apps and testing them itself",
+        "summary": "OpenAI's coding agent Codex can now operate a browser and a desktop inside Codex Cloud. In a demo, it builds a 2D fighting game and tests it in a smartphone-sized browser view. Plus, Pro and Business users can start a standard environment without a repository from the web or desktop app.",
+        "note": "How to use it at work: you can hand off the whole loop of prototyping an internal web tool, checking it on screen, and diagnosing a bug from reproduction steps. Caveats: the work runs in OpenAI's cloud, so check company rules before sharing confidential code or builds. Plan details and usage limits are not stated in the article (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-cursor-renamed-grok-build",
+      "date": "2026-12-02",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "AIコーディングツール「Cursor」が「Grok Build」に改称　Slack・GitHub連携の利用チームは12月7日から移行",
+        "summary": "SpaceX傘下のSpaceXSI（旧SpaceXAI）は11月30日（米国時間）、8月に買収したCursorを「Grok Build」に改称すると発表した。デスクトップアプリは作り直したエージェント画面、複数人での共同プロジェクト、作ったアプリのホスティング、ローカルまたはクラウドVMでのコンピューター操作機能を備える。The Decoderによると、SlackやGitHubでCursorを使っているチームは12月7日からBuildへの切り替えが必要。",
+        "note": "仕事での使いどころ：社内でCursorを使っている部署は、Slack/GitHub連携の設定を12月7日までに確認しておく。注意点：提供元が変わったことで、データの扱いや契約条件が変わるかは記事からは不明（要確認）。既存ライセンスの扱いも提供元の告知で確認が必要。"
+      },
+      "en": {
+        "title": "AI coding tool Cursor is renamed Grok Build; teams using Slack or GitHub integrations must switch starting December 7",
+        "summary": "On November 30 (US time), SpaceX's SpaceXSI (formerly SpaceXAI) announced it is renaming Cursor, which it acquired in August, to Grok Build. The desktop app gets a rebuilt agents window, multiplayer projects, hosting for apps you build, and computer use on local machines or cloud VMs. According to The Decoder, teams using Cursor in Slack or GitHub need to switch to Build starting December 7.",
+        "note": "How to use it at work: departments using Cursor should check their Slack/GitHub integration settings before December 7. Caveats: the article does not say whether data handling or contract terms change under the new owner (to be confirmed). Check the vendor's notice for how existing licenses are treated."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-openai-aws-bedrock-cyber",
+      "date": "2026-12-02",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "advanced",
+      "tags": [
+        "セキュリティ",
+        "モデル",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAIとAWS、re:Inventで提携拡大　Bedrockでサイバー防御向けGPT-6 Cyberなどを提供、最大2500万ドルのクレジットも",
+        "summary": "OpenAIは、AWSとの提携を広げ、対象のAWS利用者がDaybreak Red経由でGPT-6 Cyberを、Daybreak Blue経由でGPT-6 SolとGPT-6 Lunaを使って、自社アプリの脆弱性探しや防御テストができるようになったと発表した。改良版のGPT-6.2 CyberもBedrockに近く追加する。重要インフラなどの業種の対象顧客向けに、OpenAI負担で最大2500万ドル分のAWSクレジットを用意する。",
+        "note": "仕事での使いどころ：AWSを使っている部署なら、既存の契約環境のまま社内Webサービスやツールの脆弱性診断にOpenAIモデルを試せる。注意点：「対象顧客」「essential services industries」の条件や、自動車メーカーが対象に入るかは記事からは不明（要確認）。攻撃的なテストは自社管理の対象に限定し、社内セキュリティ部門の承認を取ること。"
+      },
+      "en": {
+        "title": "OpenAI and AWS expand partnership at re:Invent: GPT-6 Cyber and more on Bedrock for cyber defense, plus up to $25M in credits",
+        "summary": "OpenAI announced an expanded partnership with AWS: eligible AWS customers can now use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, to find exploitable flaws in their applications and test their defenses. An improved GPT-6.2 Cyber is coming to Bedrock soon. OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential services industries.",
+        "note": "How to use it at work: teams already on AWS can try OpenAI models for vulnerability testing of internal web services and tools within their existing contracts. Caveats: the eligibility criteria and whether automakers count as an 'essential services industry' are not stated (to be confirmed). Limit offensive testing to systems you own, and get approval from your security team."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
         }
       ]
     }
