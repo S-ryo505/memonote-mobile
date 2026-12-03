@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:05:00+09:00",
+  "updated": "2026-12-03T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -9480,6 +9480,145 @@
         {
           "name": "OpenAI",
           "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-gemini-4-live",
+      "date": "2026-12-03",
+      "kind": "flash",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "モデル",
+        "会議",
+        "メール・英語"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、音声AI「Gemini 4 Live」「Gemini 4 Live Translate」を発表　初回応答0.39秒で前世代の3倍超の速さ",
+        "summary": "Googleはリアルタイム音声モデル「Gemini 4 Live」と同時通訳向けの「Gemini 4 Live Translate」を発表し、それぞれGemini 3.8 LiveとGemini 3.5 Live Translateを置き換える。Googleによると、Gemini 4 Liveの最初の短い応答までの時間は0.39秒で、Gemini 3.8 Liveの3倍超の速さ。Artificial Analysisの顧客対応ベンチマークTau-Voice 2.0では79.6%で4位（1位はPhonic 1.1の87.1%）で、開発者向けにはカメラ映像や画面の変化を見て自分から話しかける「proactive video」機能も提供される。",
+        "note": "仕事での使いどころ：英語の会議や海外拠点との通話での通訳補助、音声での問い合わせ対応の試作に使える。Geminiアプリと開発環境Antigravityで順次提供。注意点：日本語の通訳精度や、企業向けプラン（Google Workspace）での提供時期・料金は記事に記載がなく要確認。カメラ・画面映像を常時解析させる機能は、社内の機密情報や試作車が映らないよう運用ルールが必要。"
+      },
+      "en": {
+        "title": "Google unveils Gemini 4 Live and Gemini 4 Live Translate: first reply in 0.39 seconds, over 3x faster than before",
+        "summary": "Google announced the real-time voice model Gemini 4 Live and the interpretation-focused Gemini 4 Live Translate, replacing Gemini 3.8 Live and Gemini 3.5 Live Translate. Google says Gemini 4 Live delivers its first short reply in 0.39 seconds, more than three times faster than Gemini 3.8 Live. It scored 79.6% on Artificial Analysis's Tau-Voice 2.0 customer-service benchmark, ranking fourth (Phonic 1.1 leads at 87.1%), and developers get a 'proactive video' option that lets it speak up when a camera feed or screen changes.",
+        "note": "How to use it at work: interpreting support for English meetings and calls with overseas sites, or prototyping voice-based help desks. Rolling out in the Gemini app and Antigravity. Caveats: Japanese interpretation quality and availability/pricing for Google Workspace business plans are not stated (to be confirmed). If you let it watch a camera or screen continuously, set rules so confidential material or prototype vehicles are not captured."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-chatgpt-dots-plus",
+      "date": "2026-12-03",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "エージェント",
+        "料金",
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "ChatGPTの常駐型エージェント「Dots」、月20ドルのPlusでも利用可能に　EEAでも提供開始",
+        "summary": "OpenAIは、9月に月100ドルからのProとBusiness Premium、Enterprise向けに出したAIエージェント「Dots」を、月20ドルのChatGPT Plusでも全世界で使えるようにした。DotsはSlack、Google Drive、Gmail、Figma、Atlassianなど1万以上のプラグインにつながり、予定の変更や価格の変動などを監視して、必要なときに利用者へ知らせる。欧州経済領域（EEA）でも提供が始まったが、購入を代行するWallet機能は米国のみ。",
+        "note": "仕事での使いどころ：取引先へのフォローアップ漏れの検知や、メール・チャットの更新の見張りなど、定型の確認作業を任せられる。注意点：Plusは個人向けプランのため、会社のSlackやDrive、メールをつなぐ前に社内の情報管理規程と許可されたプランか確認すること。パスワード管理ツール経由のログイン代行もできるため、権限の与えすぎに注意。日本での提供条件の細部は要確認。"
+      },
+      "en": {
+        "title": "ChatGPT's always-on agent 'Dots' comes to the $20/month Plus plan, and to the EEA",
+        "summary": "OpenAI made its Dots AI agents, launched in September for Pro (from $100/month), Business Premium and Enterprise, available worldwide on the $20/month ChatGPT Plus tier. Dots connect to more than 10,000 plugins, including Slack, Google Drive, Gmail, Figma and Atlassian, and monitor things like schedule changes or price drops to alert the user when action is needed. They are now rolling out in the European Economic Area, while the Wallet purchasing feature remains US-only.",
+        "note": "How to use it at work: hand off routine checks such as spotting customer follow-ups that went quiet or watching for updates in email and chat. Caveats: Plus is a personal plan, so check your company's information-handling rules and approved plans before connecting work Slack, Drive or email. Dots can sign in on your behalf via password managers, so avoid granting excessive permissions. Details of availability in Japan are to be confirmed."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-claude-on-prem-aws-ai-factories",
+      "date": "2026-12-03",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "AWS、Claudeを初めてオンプレミスで提供　顧客データセンター内の「AI Factories」で利用可能に",
+        "summary": "AWSが顧客のデータセンター内に構築・運用する「AI Factories」の選択肢として、AnthropicのClaudeが加わり、Claudeが初めてオンプレミスで動くことになった。AI FactoriesはAWSのTrainiumチップやNvidia GPU、ネットワーク・ストレージ・データベースなどのAWSサービスを顧客拠点に置く仕組みで、新しいハードウェアNitro v7を使う。AmazonはNitro v7がAnthropicがオンプレ提供を認めた理由の一つだとしている。",
+        "note": "仕事での使いどころ：設計データや車両開発データなど、社外クラウドに出せない情報をClaudeで扱いたい場合の選択肢になる。注意点：料金、最小構成、使えるClaudeのモデル名、日本での提供時期は記事に記載がなく要確認。大規模な設備投資前提の構成と推測されるため、まずは情報システム部門と要件を整理するのが現実的。"
+      },
+      "en": {
+        "title": "AWS brings Claude on-premises for the first time via 'AI Factories' in customers' own data centers",
+        "summary": "Anthropic's Claude is becoming an option in AWS's fully managed AI Factories, which put Claude inside customers' own data centers for the first time. AI Factories place AWS Trainium chips and/or Nvidia GPUs, plus networking, storage, databases and other AWS services, on the customer's premises, running on new Nitro v7 hardware. Amazon says Nitro v7 is one reason Anthropic agreed to on-premises deployment.",
+        "note": "How to use it at work: an option for using Claude on information that cannot leave the company, such as design or vehicle development data. Caveats: pricing, minimum configuration, which Claude models are offered and timing for Japan are not stated (to be confirmed). It likely assumes a large infrastructure investment (my inference), so start by sorting out requirements with your IT department."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-perplexity-ai-hacker-cairn",
+      "date": "2026-12-03",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Perplexity、トークン窃取を狙う自律型AIハッカーの攻撃を検知　オープンソースの攻撃ツール「Cairn」を使用",
+        "summary": "TechCrunchによると、Perplexityを狙ったサイバー攻撃は、自律的に動くAIがトークン（認証情報）を盗もうとするもので、Perplexityがこれを検知した。攻撃にはオープンソースのハーネス「Cairn」が使われ、これは広く使われている攻撃ツール「Artex」に似たものだという。",
+        "note": "仕事での使いどころ：AIエージェントが攻撃側でも自動で動く例として、社内のAPIキーやアクセストークンの管理（保存場所、有効期限、権限の絞り込み）を見直すきっかけにできる。注意点：被害の有無、攻撃の手口の詳細、検知方法は今回のデータに記載がなく要確認。"
+      },
+      "en": {
+        "title": "Perplexity catches an autonomous AI hacker trying to steal tokens, built on the open-source 'Cairn' harness",
+        "summary": "According to TechCrunch, Perplexity detected a cyberattack in which an autonomous AI tried to steal tokens (credentials). The attack used an open-source harness called Cairn, which is similar to the widely used Artex hacking tool.",
+        "note": "How to use it at work: as an example of AI agents operating automatically on the attacker's side, use it as a prompt to review how your team manages API keys and access tokens (where they are stored, expiry, least privilege). Caveats: whether any damage occurred, the attack details and how it was detected are not in the available data (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
         }
       ]
     }
