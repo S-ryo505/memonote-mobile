@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:10:00+09:00",
+ "updated": "2026-12-04T09:10:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -12305,6 +12305,158 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/03/419734.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-us-connected-vehicle-security-act-2042",
+   "date": "2026-12-04",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "米上下院、中国製車両を少なくとも2042年まで制限する「Connected Vehicle Security Act of 2026」で超党派合意　来週下院で採決へ",
+    "summary": "モレノ上院議員（共和）、スロットキン上院議員（民主）、ムーレナー下院議員（共和）、ディンゲル下院議員（民主）が、上下院指導部の間で同法案の超党派合意に達したと発表した。法案は中国の車両本体に加え、その基盤技術やブランドの所有についても、少なくとも15年間（2042年まで）制限し得る内容。下院での採決は翌週に予定されている。",
+    "note": "現行の米商務省コネクテッドカー規則（ソフトウェア/ハードウェアの中国・ロシア関連排除）は行政規則であり、法律化されると政権交代での撤回が難しくなる点が実務上の違い（推測）。対象となる部品範囲（V2X・ADS・テレマティクス等）や施行時期は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "US lawmakers reach bipartisan deal on Connected Vehicle Security Act of 2026, which could restrict Chinese vehicles until at least 2042; House vote next week",
+    "summary": "Senators Bernie Moreno (R) and Elissa Slotkin (D) and Representatives John Moolenaar (R) and Debbie Dingell (D) announced that House and Senate leaders have agreed on the bill. It could restrict Chinese vehicles, their underlying technology and brand ownership for at least 15 years, i.e. until 2042. A House vote is scheduled for next week.",
+    "note": "The current Commerce Department connected-vehicle rule (excluding China/Russia-linked software and hardware) is an administrative rule; putting the restriction into statute would make it harder for a future administration to reverse (inference). The covered component scope (V2X, ADS, telematics, etc.) and effective dates are not given in the article (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/817701/chinese-car-ban-vote-us/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-ford-recall-704k-catalyst-co",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "品質",
+    "PT"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "フォード、米国で「エスケープ」「ブロンコ スポーツ」計70万4,152台をリコール　触媒コンバーターの亀裂で車室内に一酸化炭素",
+    "summary": "対象は1.5Lエンジン搭載車で、2020〜2022年型エスケープ27万179台と2021〜2024年型ブロンコ スポーツ43万3,973台。触媒コンバーター入口コーンに亀裂が生じ、アイドリング中に一酸化炭素が車室内へ入るおそれがあり、フォードは対象車の約18%で亀裂が発生し得るとしている。死亡2件との関連が指摘されており、記事掲載時点で対策品は未確定。",
+    "note": "入口コーンは排気温度の急変を受ける部位で、拘束された薄板の熱応力は σ ≈ E·α·ΔT/(1−ν)（E：ヤング率、α：線膨張係数、ΔT：温度差、ν：ポアソン比）で概算される。冷間始動と停止を繰り返すとこの応力が繰り返し加わり、低サイクル熱疲労で亀裂が進展する、というのが一般的な機構（本件の原因が熱疲労かは記事になく推測）。アイドリング時は走行風がなく車体周りの負圧分布が変わるため、漏れた排気が室内に入りやすい条件になり得る（推測）。"
+   },
+   "en": {
+    "title": "Ford recalls 704,152 Escape and Bronco Sport SUVs in the US over cracked catalytic converters that can let carbon monoxide into the cabin",
+    "summary": "The recall covers vehicles with the 1.5-liter engine: 270,179 Escapes from model years 2020–2022 and 433,973 Bronco Sports from model years 2021–2024. The catalytic converter's inlet cone can crack, allowing carbon monoxide into the cabin while idling, and Ford estimates about 18% of the vehicles could develop the crack. Two deaths may be linked to the defect, and a remedy was not yet available at the time of reporting.",
+    "note": "The inlet cone sees rapid exhaust temperature swings; thermal stress in a constrained thin wall can be estimated as σ ≈ E·α·ΔT/(1−ν) (E: Young's modulus, α: thermal expansion coefficient, ΔT: temperature difference, ν: Poisson's ratio). Repeated cold starts and shutdowns cycle this stress, and cracks typically grow by low-cycle thermal fatigue (whether that is the root cause here is not stated; inference). At idle there is no ram airflow, so the pressure distribution around the body changes and leaked exhaust may enter the cabin more easily (inference)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817649/ford-bronco-sport-escape-recall/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2334528/ford-carbon-monoxide-recall/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-byd-l3-public-road-test",
+   "date": "2026-12-04",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、中国で SAE レベル3の公道試験の許可を取得　LiDAR追加の「デンツァN9」で最高120km/h",
+    "summary": "BYDは中国でレベル3自動運転の公道試験走行の許可を得て、複数台を実際の道路で走らせている。車両はLiDARを追加したデンツァN9（SUV）で、中国の高速道路の標準最高速度である120km/hで試験している。BYDがWeiboの投稿で明らかにした。",
+    "note": "L3ではシステムが引き継ぎ要求（TOR）を出してからドライバーが操作を取り戻すまで走行を継続する必要がある。UN R157では引き継ぎ猶予を最低10秒としており、120km/h（33.3m/s）ではその間に約333m進む。停止に必要な距離は d = v·t_r + v²/(2a) で、a=6m/s²・t_r=0.5s（仮定値）なら 16.7+92.6 ≈ 109m。これを確実にカバーする前方検知距離が必要になるため、LiDAR追加の理由の一つと考えられる（推測）。中国のL3要件がR157と同等かは要確認。"
+   },
+   "en": {
+    "title": "BYD gets approval for SAE Level 3 public-road testing in China, running LiDAR-equipped Denza N9s at up to 120 km/h",
+    "summary": "BYD has received approval to test Level 3 automated driving on public roads in China, and several vehicles are already running on real roads. The test vehicles are Denza N9 SUVs fitted with additional LiDAR sensors, driving at 120 km/h, the standard maximum speed on Chinese expressways. BYD disclosed the tests in a post on Weibo.",
+    "note": "At L3 the system must keep driving after issuing a takeover request until the driver regains control. UN R157 requires a transition period of at least 10 s, during which a car at 120 km/h (33.3 m/s) travels about 333 m. Stopping distance is d = v·t_r + v²/(2a); with a = 6 m/s² and t_r = 0.5 s (assumed values) this is 16.7 + 92.6 ≈ 109 m. Reliable forward detection beyond this range is needed, which is likely one reason for the added LiDAR (inference). Whether China's L3 requirements match R157 is to be confirmed."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/03/byd-tests-sae-level-3-on-public-roads-in-china/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-tesla-ai45-chip-cancelled",
+   "date": "2026-12-04",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "US",
+   "tags": [
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "テスラ、車載コンピューター「AI4.5」の量産を中止と報道　メモリー帯域の問題が理由",
+    "summary": "The Informationが関係者2人の話として、テスラがAI4の後継として計画していた車載チップAI4.5を、ボードのメモリー帯域の問題を受けてマスク氏が中止したと報じた。その10日前、マスク氏はAI4.5のRAMを32GBから24GBに減らし、次世代のAI5はヒューマノイド「Optimus」向けにすると述べていた。AI4.5はAI4に対しRAM 2倍、演算・帯域約10%増の小幅改良で、メモリーはLPDDR5Xへの変更が主眼だった。",
+    "note": "推論性能はルーフラインモデルで P = min(P_peak, B·I) と表せる（P_peak：ピーク演算性能、B：メモリー帯域、I：演算強度＝演算量/転送バイト）。大規模なニューラルネットはIが小さく帯域律速になりやすいため、帯域が目標に届かないと演算器を増やしても性能が出ない。今回の「帯域の問題」の具体的内容は記事になく要確認。テスラ側の公式発表ではない点に注意。"
+   },
+   "en": {
+    "title": "Tesla reportedly cancels its AI4.5 in-car computer over memory bandwidth problems",
+    "summary": "Citing two people familiar with the matter, The Information reported that Elon Musk cancelled AI4.5, the planned successor to the AI4 car chip, after the board ran into memory bandwidth problems. Ten days earlier, Musk had cut AI4.5's RAM from 32 GB to 24 GB and said the next chip, AI5, would go to the Optimus humanoid. AI4.5 was a modest update over AI4, with double the RAM and about 10% more compute and bandwidth, mainly to move to LPDDR5X memory.",
+    "note": "Inference performance can be described by the roofline model P = min(P_peak, B·I) (P_peak: peak compute, B: memory bandwidth, I: arithmetic intensity = operations per byte transferred). Large neural networks tend to have low I and become bandwidth-bound, so if bandwidth misses its target, extra compute does not raise performance. The specifics of the 'bandwidth problem' are not given (to be confirmed), and this is not an official Tesla announcement."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-hyundai-ulsan-ev-plant-opens",
+   "date": "2026-12-03",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "KR",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ヒョンデ、蔚山にEV専用新工場を竣工　年産能力20万台、第1号車はジェネシス「GV90」",
+    "summary": "ヒョンデは蔚山の既存工場敷地内（旧テストコース跡）にEV専用工場を完成させた。投資額は2.6兆ウォン（約18億ユーロ、約20億ドル）、敷地約54.8万m²・建屋約22.5万m²で、年産能力は最大20万台。韓国内の新工場は1996年の牙山工場以来30年ぶりで、同社の韓国内生産能力は年200万台超となる。",
+    "note": ""
+   },
+   "en": {
+    "title": "Hyundai opens a dedicated EV plant in Ulsan with 200,000 units of annual capacity, starting with the Genesis GV90",
+    "summary": "Hyundai has completed a dedicated EV plant on the site of a former test track inside its existing Ulsan complex. The investment totals 2.6 trillion won (about €1.8 billion, or about $2 billion); the site covers about 548,000 m² with a building footprint of about 225,000 m², and annual capacity is up to 200,000 vehicles. It is the company's first new plant in Korea in 30 years, since Asan in 1996, and lifts its domestic capacity to more than two million vehicles a year.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/03/hyundai-completes-new-ev-plant-in-ulsan/"
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
     }
    ]
   }
