@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:05:00+09:00",
+  "updated": "2026-12-04T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -9619,6 +9619,106 @@
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-us-pqc-guidance-8-firms",
+      "date": "2026-12-04",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "米NSA・CISA・ONCD、AIの進歩を理由に耐量子暗号（PQC）への早期移行を勧告　Anthropic・OpenAI・Googleなど8社が支持声明",
+        "summary": "米国家サイバー長官室（ONCD）、国家安全保障局（NSA）、サイバーセキュリティ・インフラセキュリティ庁（CISA）は12月2日（現地時間）、NISTが2024年に標準化したポスト量子暗号（PQC）アルゴリズムへの移行を可能な限り前倒しするよう求める指針を出した。3機関は現行暗号への差し迫った広範な脅威ではないとしつつ、米企業から最新AIが暗号の基盤となる数学問題を解けるとの報告を受けたと説明している。同日、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社が指針を支持する共同声明を出した。",
+        "note": "仕事での使いどころ：RSA暗号や楕円曲線暗号を使うシステム（VPN、TLS、車載ECUのセキュアブート・OTA署名、サプライヤーとのデータ交換など）の棚卸しと、PQC移行計画の優先度見直しの根拠になる。注意点：「AIが暗号の数学問題を解ける」の具体的内容は公表されておらず要確認。12月1日掲載の「ClaudeがRSA-2048を破った」うわさとの関係も未確認（推測の域）。The Decoderは独BSIも同調し、Cloudflareが自社のPQC移行を2027年へ2年前倒ししたと報じている。"
+      },
+      "en": {
+        "title": "NSA, CISA and ONCD urge faster move to post-quantum cryptography, citing AI progress; Anthropic, OpenAI, Google and five others back the call",
+        "summary": "On December 2 (US time), the Office of the National Cyber Director (ONCD), the NSA and CISA issued guidance asking organizations to move to the post-quantum cryptography (PQC) algorithms NIST standardized in 2024 as early as possible. The agencies said current encryption faces no imminent, widespread threat, but noted that US companies have reported their latest AI systems can solve the math problems underlying cryptography. The same day, eight companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle) issued a joint statement supporting the guidance.",
+        "note": "Where it helps at work: it gives grounds to inventory systems that rely on RSA or elliptic-curve cryptography (VPNs, TLS, ECU secure boot and OTA signing, data exchange with suppliers) and to raise the priority of a PQC migration plan. Caveats: what exactly AI can solve has not been disclosed and needs checking. Any link to the December 1 rumor that Claude broke RSA-2048 is unconfirmed (speculation). The Decoder reports that Germany's BSI has joined the call and that Cloudflare moved its own PQC rollout forward two years, to 2027."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-gemini-4-argon-retired",
+      "date": "2026-12-04",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "料金",
+        "コーディング"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、Gemini 4 Argonのサポートを終了　12月15日以降のAPI指定はCarbonへ自動転送、料金は入力4ドル・出力20ドル",
+        "summary": "Googleは、10月13日に一般提供したGemini 4世代初のモデル「Gemini 4 Argon」のサポート終了を発表した。12月15日（現地時間）以降、APIでArgonを指定すると「Gemini 4 Carbon」へ自動でリダイレクトされ、料金は100万トークンあたり入力4ドル・出力20ドルでArgonと同じ。速度を優先する場合は「Gemini 4 Neon」（入力3ドル・出力15ドル）を明示指定するよう案内している。",
+        "note": "仕事での使いどころ：社内ツールやスクリプトでArgonを指定している場合、12月15日までにCarbonかNeonへの切り替えと出力の再確認を行う。注意点：単価は同じでも、CarbonはArgonよりトークン消費が多いとの過去報道があり、1タスクあたりの費用が増える可能性がある（推測）。Geminiアプリ側の扱いは記事の要約からは不明で要確認。"
+      },
+      "en": {
+        "title": "Google ends support for Gemini 4 Argon; API calls redirect to Carbon from December 15 at $4 input / $20 output",
+        "summary": "Google announced it is ending support for Gemini 4 Argon, the first Gemini 4-generation model, which became generally available on October 13. From December 15 (US time), API requests that specify Argon will be automatically redirected to Gemini 4 Carbon, priced at $4 per million input tokens and $20 per million output tokens, the same as Argon. Google recommends explicitly choosing Gemini 4 Neon ($3 input / $15 output) for faster responses.",
+        "note": "Where it helps at work: if internal tools or scripts call Argon, switch them to Carbon or Neon before December 15 and recheck their output. Caveats: although unit prices are unchanged, earlier reports said Carbon uses more tokens than Argon, so cost per task may rise (our inference). How the Gemini app itself is affected is not clear from the summary and needs checking."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-openai-keeps-grok-build",
+      "date": "2026-12-04",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、Grok Build（旧Cursor）へのモデル提供継続で SpaceXと新契約　8月の打ち切り方針を撤回、Astraも提供",
+        "summary": "OpenAIは12月2日（現地時間）、SpaceXと新契約を結び、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を続けると発表した。OpenAIは8月28日に提供を11月12日で終える方針を通知し、11月12日には一時延長していたが、今回これを撤回した。Grok Build側は、最上位のAstraやGPT-6.2 Solを含むGPT-6ファミリー全モデルが使えるようになると公表している。",
+        "note": "仕事での使いどころ：Cursor／Grok BuildでOpenAIモデルを使っているチームは、モデル切り替え計画を見直せる。注意点：新契約ではモデルや出力の利用に関する保護策を強化したとされるが、その中身は不明で要確認。12月7日からのSlack・GitHub連携の移行手続きは別途必要。"
+      },
+      "en": {
+        "title": "OpenAI signs new deal with SpaceX to keep models in Grok Build (formerly Cursor), reversing August cutoff and adding Astra",
+        "summary": "On December 2 (US time), OpenAI announced a new agreement with SpaceX to keep supplying its models to Grok Build (formerly Cursor), SpaceX's AI coding tool. OpenAI had notified SpaceX on August 28 that access would end on November 12 and temporarily extended it on that date; it has now dropped the cutoff. Grok Build said all GPT-6 family models, including the top Astra model and GPT-6.2 Sol, will be available.",
+        "note": "Where it helps at work: teams using OpenAI models in Cursor/Grok Build can revisit any plans to switch models. Caveats: the new deal reportedly adds stronger safeguards on how models and outputs are used, but the details are unknown and need checking. Migration of Slack and GitHub integrations starting December 7 is still a separate step."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
         }
       ]
     }
