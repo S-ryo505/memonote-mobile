@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:00:00+09:00",
+ "updated": "2026-12-05T09:52:24+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -12457,6 +12457,746 @@
     {
      "name": "Electrek",
      "url": "https://electrek.co/2026/12/03/hyundais-new-mother-ev-plant-can-build-200000-evs-a-year-starting-with-genesis-gv90/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-toyota-new-engine-integrated-hybrid",
+   "date": "2026-11-29",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ、ハイブリッド専用に一から設計した新ガソリンエンジンを発表　NA版とターボ版、従来HV比で効率15%向上",
+    "summary": "トヨタは将来のハイブリッド車向けに新しいガソリンエンジンをNA仕様とターボ仕様で開発した。既存エンジンの流用ではなく、エンジン・小型軽量化したPCU/インバーター・新しいeアクスルを同時に設計しており、内部摩擦の低減、熱マネジメント改善、電気損失の削減で従来のハイブリッドPTより15%効率が高いとしている。NA版は現行の1.8L直4と1.5L直3が受け持つ出力帯を置き換える。",
+    "note": "効率向上と燃料消費の関係：同じ走行負荷（仕事量W）なら燃料消費量 Q ∝ W/η。ηが1.15倍になると Q'/Q = 1/1.15 ≈ 0.87、つまり燃費（km/L）は約15%向上・燃料消費は約13%減。ただし記事の「15%」がシステム効率か燃費換算かは不明（要確認）。損失内訳の考え方：η_sys = η_eng × η_gen/mot × η_inv × η_gear。エンジン単体だけでなくインバーター・eアクスルの損失も同時に削ることで掛け算全体を改善する設計思想。"
+   },
+   "en": {
+    "title": "Toyota unveils an all-new petrol engine designed from scratch for hybrids, in NA and turbo forms, 15% more efficient than its previous hybrid powertrains",
+    "summary": "Toyota has developed a new petrol engine for future hybrids in both naturally aspirated and turbocharged versions. Rather than adapting an existing unit, it designed the engine together with a smaller, lighter power control unit and inverter and a new e-axle, and says the package is 15% more efficient than its previous hybrid powertrains thanks to lower internal friction, better thermal management and reduced electrical losses. The NA version will cover the output range now served by the 1.8-litre four and the 1.5-litre three-cylinder.",
+    "note": "Efficiency vs. fuel use: for the same road load (work W), fuel consumption Q ∝ W/η. If η rises by a factor of 1.15, Q'/Q = 1/1.15 ≈ 0.87 — fuel economy (km/L) improves about 15% while fuel used falls about 13%. Whether the '15%' refers to system efficiency or fuel economy is unclear (to be confirmed). Loss chain: η_sys = η_eng × η_gen/mot × η_inv × η_gear; cutting inverter and e-axle losses at the same time as engine losses improves the whole product."
+   },
+   "src": [
+    {
+     "name": "Autocar",
+     "url": "https://www.autocar.co.uk/car-news/new-cars/why-toyota-extending-ice-age-new-petrol-engine"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-toyota-rav4-2027-us-woodland-230mm",
+   "date": "2026-11-30",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "シャシー",
+    "4WD",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ米国、2027年型RAV4を発表　「ウッドランド」は専用ばね・ダンパーで最低地上高230mm、PHEV全車にNACSポート",
+    "summary": "2027年型RAV4はHEVとPHEVをFWD/AWDで設定する。「ウッドランド」は新しいスプリング、ショックアブソーバー、ジャウンスバンパーで最低地上高を230mmとし、HEV・PHEVともAWD標準でオールテレインタイヤを履く。PHEVは全グレードで左側にNACSポートを備え、DC急速充電と11kWの車載AC充電器に対応する。米国価格はHEV LE FWDが32,300ドルから、PHEV SEが42,100ドルから。",
+    "note": "車高を上げるときの足回りの考え方（一般論）：ばね定数kが同じなら、静的荷重Wに対するたわみ x = W/k は変わらないので、車高アップはばね自由長やジャウンスバンパー位置で作る。車高を上げると重心高hが上がり、定常旋回時のロールモーメント M_roll = m·a_y·(h − h_rc)（h_rc：ロールセンター高）が増えるため、ダンパー減衰の再設定が必要になる（今回の具体的なばね・減衰値は記事になし）。AC充電時間：t ≈ E/(P·η)。電池容量は記事にないので、仮定値 E=22kWh、η=0.9 とすると 11kWで約2.2時間。"
+   },
+   "en": {
+    "title": "Toyota USA reveals the 2027 RAV4: the Woodland grade gets unique springs and dampers for 230 mm ground clearance, and every PHEV gets a NACS port",
+    "summary": "The 2027 RAV4 offers HEV and PHEV powertrains with FWD or AWD. The Woodland grade gets new springs, shock absorbers and jounce bumpers that raise ground clearance to 230 mm, with AWD standard on both HEV and PHEV and all-terrain tyres. Every PHEV grade gets a NACS port on the left side, DC fast charging and an 11 kW onboard AC charger. US pricing starts at $32,300 for the HEV LE FWD and $42,100 for the PHEV SE.",
+    "note": "Lifting a suspension (general): with the same spring rate k, static deflection x = W/k does not change, so ride height is raised through spring free length and jounce-bumper position. A higher ride height raises the centre of gravity h and increases steady-state roll moment M_roll = m·a_y·(h − h_rc) (h_rc: roll-centre height), so damping usually needs retuning (actual spring/damper values are not given). AC charge time: t ≈ E/(P·η). Battery capacity is not stated; with assumed values E = 22 kWh and η = 0.9, 11 kW takes about 2.2 hours."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/11/30/419587.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-genesis-gv80-front-control-arm-recall",
+   "date": "2026-11-30",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "シャシー",
+    "品質",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジェネシス、2026年型GV80を188台リコール　フロントコントロールアームの締結不良（NHTSA 26V766）",
+    "summary": "NHTSAが公表したリコール26V766は、2026年2月23日〜3月18日に生産された2026年型GV80の188台が対象。工場でフロントのサスペンション結合部（コントロールアームの締結部）が規定どおり締め付けられていないおそれがある。ヒョンデは188台のうち実際に不具合があるのは約1%と見積もっており、販売店で点検・修理を無償で行う。",
+    "note": "ボルト締結の基本式：締付トルクTと軸力Fの関係は T = K·F·d（K：トルク係数 0.15〜0.25程度が一般的、d：呼び径）。締付不足でFが小さいと、横力・制動力による繰返し荷重で接合面が滑り、ボルトの緩み・疲労破断につながる。コントロールアームはタイヤ横力とブレーキ反力を受ける部位なので、脱落すればアライメントが急変し操舵不能に至るおそれがある。推定不具合率：188×1% ≈ 2台（記事の推定値からの計算）。"
+   },
+   "en": {
+    "title": "Genesis recalls 188 2026 GV80s over a front control-arm fastener that may not be tightened (NHTSA 26V766)",
+    "summary": "NHTSA campaign 26V766 covers 188 model-year 2026 GV80s built between February 23 and March 18, 2026. A front suspension joint (the control-arm fastener) may not have been tightened properly at the factory. Hyundai estimates about 1% of the 188 vehicles actually have the defect; dealers will inspect and repair them free of charge.",
+    "note": "Basic bolted-joint relation: tightening torque T and preload F follow T = K·F·d (K: torque coefficient, typically about 0.15–0.25; d: nominal diameter). With too little F, repeated lateral and braking loads can make the joint slip, leading to loosening or fatigue failure. A control arm carries tyre lateral force and brake reaction, so a separation could suddenly change alignment and cause loss of steering control. Estimated defect count: 188 × 1% ≈ 2 vehicles (calculated from the article's estimate)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817196/genesis-gv80-recall-suspension/"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-euro7-applies-new-types-battery-brake-tyre",
+   "date": "2026-11-30",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "電池",
+    "シャシー"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "Euro 7、2026年11月29日から新型車の型式認証に適用開始　EV/PHEVの駆動用電池耐久性とブレーキ・タイヤ摩耗粉じんが初めて規制対象に",
+    "summary": "Euro 7は2026年11月29日から乗用車・小型商用車の新規型式に適用された。既存の型式認証を持つモデル（前型の認証を流用する新型を含む）は12か月後の2027年11月29日から適用され、その時点で全新車登録が対象になる。BEVとPHEVについては、駆動用電池の耐久性要件と、タイヤ・ブレーキの摩耗粒子排出の規制が初めて導入される。",
+    "note": "シャシー開発への影響（一般論）：ブレーキ摩耗粉じんは摩擦材の摩耗量にほぼ比例し、摩耗量はアーチャードの式 V = k·F_n·s/H（k：摩耗係数、F_n：押付け力、s：すべり距離、H：硬さ）で近似できる。EVでは回生ブレーキの比率を上げると摩擦ブレーキの仕事 W_fric = W_total − W_regen が減り、摩耗粉じんも減る方向に働く。そのため回生協調ブレーキ制御の配分ロジックが規制適合の手段になり得る（推測）。電池耐久性の具体的な閾値（年数・距離・残存容量）は記事に記載がないため要確認。"
+   },
+   "en": {
+    "title": "Euro 7 starts applying to new type approvals from 29 November 2026, regulating EV/PHEV traction-battery durability and brake and tyre wear particles for the first time",
+    "summary": "Euro 7 has applied to new types of passenger cars and light commercial vehicles since 29 November 2026. Models that already hold type approval, including new editions using the predecessor's approval, follow twelve months later on 29 November 2027, when Euro 7 covers all new registrations. For BEVs and PHEVs it introduces, for the first time, durability requirements for traction batteries and limits on tyre and brake wear particle emissions.",
+    "note": "Impact on chassis development (general): brake wear dust scales roughly with friction-material wear, which can be approximated by Archard's law V = k·F_n·s/H (k: wear coefficient, F_n: normal force, s: sliding distance, H: hardness). In an EV, a higher regenerative share reduces friction-brake work W_fric = W_total − W_regen and therefore wear dust, so the blending logic of regenerative/friction brake control may become a compliance tool (speculation). Specific battery-durability thresholds (years, distance, remaining capacity) are not in the article — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/11/30/euro-7-rules-now-cover-ev-battery-durability-brake-and-tyre-wear/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-gm-patent-brake-heat-ev-cabin",
+   "date": "2026-12-01",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "US",
+   "tags": [
+    "シャシー",
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "GM、摩擦ブレーキの熱をEVの車室暖房に回す特許出願を公開　ブレーキ粉じんカバーと熱交換器を共用",
+    "summary": "GM Global Technology Operationsの米国特許出願US 2026/0364997 A1（2025年5月16日出願、2026年11月19日公開、請求項20）は、断熱ホース・フィルター・バルブ・熱交換器を使ってブレーキの熱をEVのHVACに送る構成を示す。キャリパーとローターを覆う摩耗粉じん回収用シュラウドとローターの間から空気を取り出し、粉じんと熱を同時に回収する。インホイール駆動の例も記載されている。",
+    "note": "回収できるエネルギーの目安：1回の停止で失う運動エネルギー E = ½·m·v²。仮定値 m=2,500kg、v=100km/h（27.8m/s）とすると E ≈ 0.96MJ ≈ 0.27kWh。ただしEVでは減速エネルギーの大半を回生で回収するため、摩擦ブレーキに入る熱は W_fric = E − E_regen − 走行抵抗分 に限られ、回生が効きにくい低温時・満充電時・急制動時が主な熱源になる（推測）。記事は寒冷時に航続が30〜40%減ると紹介している。"
+   },
+   "en": {
+    "title": "GM patent application would route friction-brake heat into an EV's cabin heating, sharing a brake-dust shroud with a heat exchanger",
+    "summary": "US patent application 2026/0364997 A1 from GM Global Technology Operations (filed May 16, 2025, published November 19, 2026, 20 claims) describes insulated hoses, filters, valves and a heat exchanger that send brake heat to the EV's HVAC system. Air is drawn from the space between the rotor and a shroud that encloses the caliper and rotor to trap wear particles, so the same enclosure captures dust and heat. In-wheel-drive brake layouts are also listed as examples.",
+    "note": "Energy available: kinetic energy lost per stop E = ½·m·v². With assumed values m = 2,500 kg and v = 100 km/h (27.8 m/s), E ≈ 0.96 MJ ≈ 0.27 kWh. In an EV, however, most deceleration energy is recovered by regeneration, so heat entering the friction brakes is limited to W_fric = E − E_regen − road-load losses; the main heat sources would be cold conditions, a full battery and hard stops, when regen is limited (speculation). The article notes cold weather can cut EV range by 30–40%."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817314/gm-brake-heat-ev-patent/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-stellantis-hemi-350k-next-gen-v8",
+   "date": "2026-12-01",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ステランティス、Hemi V8を2027年に35万基超へ増産と報道　2030年に向け第4世代V8も開発中",
+    "summary": "報道によると、ステランティスは2027年にHemi V8を35万基超（前年比40%以上増）生産する計画。Ram 1500の2026年第3四半期の米国販売は前年比73%増の76,650台で、初期のV8割当は数時間で売り切れた。現行の第3世代Hemi（5.7/6.1/6.2/6.4L）は2003年登場で、2030年に向けて第4世代V8を開発しているとされる。",
+    "note": "生産計画の逆算：35万基が前年比+40%なら前年は 350,000/1.4 = 25万基以下（「以上」なので前年はそれ以下）。PT戦略の観点では、Ramは2025年に5.7L V8をいったん廃止し2026年型で復活させた経緯があり、電動化の遅れに合わせてICE供給能力を戻す動き。第4世代の仕様（排気量・電動化の有無）は記事になく要確認。"
+   },
+   "en": {
+    "title": "Stellantis reportedly plans to build more than 350,000 Hemi V8s in 2027 and is developing a fourth-generation V8 for around 2030",
+    "summary": "According to reports, Stellantis plans to produce more than 350,000 Hemi V8s in 2027, at least 40% more than the previous year. US Ram 1500 sales rose 73% year over year in Q3 2026 to 76,650 units, and early V8 allocations sold out within hours. The current third-generation Hemi family (5.7/6.1/6.2/6.4 L) dates back to 2003, and a fourth-generation V8 is reportedly in development for around 2030.",
+    "note": "Back-calculation: if 350,000 units is +40% year over year, the prior year was at most 350,000/1.4 = 250,000. Strategically, Ram dropped the 5.7 L V8 in 2025 and revived it for the 2026 model year, so this restores ICE capacity as electrification slows. Specifications of the fourth generation (displacement, electrification) are not in the article — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817366/stellantis-hemi-v8-second-act/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2333223/stellantis-next-generation-hemi-v8/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-jeep-compass-recall-tire-speed-rating",
+   "date": "2026-12-01",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "品質",
+    "規制",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジープ・コンパス81,541台を米国でリコール　車両の最高速度が装着タイヤの速度記号を上回るおそれ",
+    "summary": "NHTSAへの届出によると、2023年モデルから2026年10月生産分までのコンパス81,541台が対象で、車両が純正タイヤの安全な上限速度より速く走れてしまうことが理由。コンパスは200hpで、Car and Driver計測の最高速度は118mph。速度記号の上限はTが118mph、Sが112mph、Rが106mph、Qが99mph。",
+    "note": "単位換算：118mph×1.609 ≈ 190km/h（T）、112mph ≈ 180km/h（S）、106mph ≈ 171km/h（R）、99mph ≈ 159km/h（Q）。車両最高速がタイヤ速度記号を超える場合、対策は一般にECUの最高速度リミッター値の書き換え（V_lim ≤ タイヤ記号速度）かタイヤ交換になる。今回の具体的な対策内容は記事に記載がなく要確認（リミッター書換えは推測）。"
+   },
+   "en": {
+    "title": "Jeep recalls 81,541 Compass SUVs in the US because the vehicle can exceed its tyres' speed rating",
+    "summary": "According to NHTSA filings, 81,541 Compass units from the 2023 model year through vehicles built in October 2026 are affected, because the vehicle can go faster than its factory tyres can safely handle. The Compass makes 200 hp and Car and Driver lists its top speed at 118 mph. Speed-rating limits are 118 mph for T, 112 mph for S, 106 mph for R and 99 mph for Q.",
+    "note": "Unit conversion: 118 mph × 1.609 ≈ 190 km/h (T), 112 mph ≈ 180 km/h (S), 106 mph ≈ 171 km/h (R), 99 mph ≈ 159 km/h (Q). When vehicle top speed exceeds the tyre rating, the usual remedies are reprogramming the ECU speed limiter (V_lim ≤ tyre rating) or changing tyres. The actual remedy is not in the article — to be confirmed (the limiter update is speculation)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2332711/jeep-compass-recall-speed-rating-tires/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-motherson-yutaka-epu-project",
+   "date": "2026-12-02",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "マザーサンユタカ技研、BEV用EPUとHEV用モーターの事業化検証を開始　磁石レス多極誘導モーター＋3レベルT型SiCインバーター＋3速",
+    "summary": "マザーサンユタカ技研は「電動化事業開発プロジェクト」を始め、BEV向け電動パワートレインユニット（EPU）とHEV向けモーターの事業性をフィージビリティスタディとPoCで評価している。EPUは英国Drive System Designと検討しており、構成は磁石を使わない多極誘導モーター、3レベルT型SiCインバーター、3速同軸トランスミッション。2026年12月にベルリンでモックアップを展示する。",
+    "note": "誘導モーターの基本式：同期速度 n_s = 120·f/p（f：電源周波数[Hz]、p：極数）、すべり s = (n_s − n)/n_s。多極化するとpが大きくなり同じ回転数に必要なfが上がる一方、ヨーク（鉄心背部）を薄くできるため小型化しやすい。3レベルT型インバーターは1スイッチング当たりの電圧ステップが Vdc/2 となり、2レベル（Vdc）よりdv/dtと高調波を抑えやすい。3速変速は、レアアースを使わない誘導機の効率の良い領域を広い車速域で使うための工夫と考えられる（推測）。"
+   },
+   "en": {
+    "title": "Motherson Yutaka Giken starts feasibility work on BEV EPUs and HEV motors: magnet-free multi-pole induction motor, 3-level T-type SiC inverter and 3-speed",
+    "summary": "Motherson Yutaka Giken has launched an 'electrification business development project' to assess, through feasibility studies and proofs of concept, the business case for BEV electric powertrain units (EPUs) and HEV motors. The EPU is being studied with Drive System Design in the UK and combines a magnet-free multi-pole induction motor, a 3-level T-type SiC inverter and a 3-speed coaxial transmission. A mock-up will be shown in Berlin in December 2026.",
+    "note": "Induction-motor basics: synchronous speed n_s = 120·f/p (f: supply frequency [Hz], p: number of poles); slip s = (n_s − n)/n_s. More poles raise the frequency needed for a given speed but allow a thinner back iron, helping packaging. A 3-level T-type inverter switches in steps of Vdc/2 rather than Vdc (2-level), which reduces dv/dt and harmonics. The 3-speed gearbox is presumably meant to keep the rare-earth-free induction machine in its efficient region over a wide speed range (speculation)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/02/419711.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-honda-accord-passport-ridgeline-hybrid-only",
+   "date": "2026-12-02",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "ホンダ、次期アコード・パスポート・リッジラインはハイブリッド専用に（報道）　次世代V6ハイブリッドは3.0L級か",
+    "summary": "報道によると、ホンダは次世代の中型車をハイブリッドのみで展開する。2029年の次期アコードから始まり、北米向けのパスポートとリッジラインは2031年に投入される見込み。パスポートとリッジラインには次世代V6ハイブリッド（3.0L級とみられる）が載り、現行の3.5L自然吸気V6より効率と出力が上がるとされる。アコードはアヴァンシアやCR-Vと同じ2.0Lシステムと推測されている。",
+    "note": "ホンダの2モーター式ハイブリッド（e:HEV）の基本（一般論）：低中速はエンジンで発電し駆動モーターで走るシリーズモード（P_eng → 発電機 → 電池/モーター）、高速巡航はクラッチを締結してエンジン直結で走る。シリーズ時の効率は η = η_eng × η_gen × η_inv × η_mot となるため、直結モードは高速での変換損失を避けられる。V6の3.0L化（3.5L比 −14%）はダウンサイジング分をモーターで補う構成と考えられる（推測）。"
+   },
+   "en": {
+    "title": "Honda's next Accord, Passport and Ridgeline will reportedly be hybrid-only, with a next-gen V6 hybrid likely around 3.0 litres",
+    "summary": "According to reports, Honda will offer its next-generation midsize vehicles only as hybrids. This starts with the next Accord in 2029, followed by the North America-focused Passport and Ridgeline, expected in 2031. The Passport and Ridgeline are expected to use Honda's next-generation V6 hybrid, likely a 3.0-litre unit, which should be more efficient and more powerful than the outgoing 3.5-litre naturally aspirated V6. The Accord is presumed to use the same 2.0-litre system as the Avancier and CR-V.",
+    "note": "Honda's two-motor hybrid (e:HEV) basics (general): at low and medium speed the engine drives a generator and the traction motor drives the wheels (series mode: P_eng → generator → battery/motor); at highway cruise a clutch locks the engine directly to the wheels. Series efficiency is η = η_eng × η_gen × η_inv × η_mot, so direct-drive mode avoids conversion losses at speed. Shrinking the V6 to 3.0 L (−14% vs 3.5 L) presumably relies on the motor to make up the difference (speculation)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2333691/honda-ridgeline-passport-accord-hybrid-only/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-subaru-crosstrek-tb-18-turbo-awd",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "スバル「クロストレック」に1.8Lターボの「tb」追加　CB18型177PS/300Nm、4WD専用で2027年1月下旬受注開始",
+    "summary": "スバルはクロストレックに1.8L水平対向4気筒ターボ（CB18型、177PS/5200-5600rpm、300Nm/1600-3600rpm）を積む「tb」を追加し、正式発表は2027年1月予定。レヴォーグとフロント部分を共用し、全高はS:HEVの1575mmより25mm低い1550mm（ルーフレールなし）、最低地上高は200mmで同じ。駆動方式は4WDのみ。クロストレックは9月に2.0Lマイルドハイブリッドを終売し、現在は2.5L「S:HEV」のみとなっている。米国投入の予定は現時点でない。",
+    "note": "諸元の整合確認：出力P[kW] = T[Nm]·n[rpm]/9549。最大トルク域上限 3600rpm では 300×3600/9549 ≈ 113kW（154PS）、最高出力177PS（130kW）を出す5200rpmでのトルクは 130×9549/5200 ≈ 239Nm。トルクは3600rpm以降に低下していく特性と読める。駆動輪トルク：T_wheel = T_eng·i_CVT·i_final·η。前後配分はCVT車の電子制御多板クラッチ式AWD（スバルのアクティブトルクスプリット）と考えられるが、本記事に構造の記載はなく要確認。"
+   },
+   "en": {
+    "title": "Subaru adds the 'tb' 1.8-litre turbo to the Crosstrek: CB18 with 177 PS/300 Nm, AWD only, orders open in late January 2027",
+    "summary": "Subaru is adding a 'tb' grade to the Crosstrek with the 1.8-litre turbocharged flat-four (CB18; 177 PS at 5,200–5,600 rpm and 300 Nm at 1,600–3,600 rpm), with the official launch planned for January 2027. It shares its front section with the Levorg; overall height is 1,550 mm without roof rails, 25 mm lower than the S:HEV's 1,575 mm, and ground clearance stays at 200 mm. It is AWD only. The Crosstrek dropped its 2.0-litre mild hybrid in September and currently sells only as the 2.5-litre S:HEV. There are no current plans to sell the tb in the US.",
+    "note": "Spec consistency check: P[kW] = T[Nm]·n[rpm]/9549. At the top of the peak-torque band, 3,600 rpm, 300 × 3,600/9,549 ≈ 113 kW (154 PS); at 5,200 rpm, where 177 PS (130 kW) is reached, torque is 130 × 9,549/5,200 ≈ 239 Nm, so torque falls off above 3,600 rpm. Wheel torque: T_wheel = T_eng·i_CVT·i_final·η. Front/rear torque split is presumably Subaru's electronically controlled multi-plate clutch AWD (Active Torque Split) used with CVTs, but the article does not describe it — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/impression/2161314.html"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817615/2027-subaru-crosstrek-tb/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2335807/japan-turbo-subaru-crosstrek/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-icaur-v27-erev-4x4-uk",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "奇瑞の第5ブランドiCaur、英国に2027年初頭参入　初投入の「V27」は前後2モーター4WDのEREV、449bhp・EV航続81マイル",
+    "summary": "奇瑞（Chery）はオフロード系ブランドiCaurを2027年初頭に英国で投入し、第1弾はレンジエクステンダーEVの「V27」。全長4.9mで、前後軸に1基ずつのモーターを持ち、システム出力449bhp、0-62mph加速5.9秒。34.3kWhの電池でEV走行81マイルを走り、DC最大100kW・AC 6.6kWで充電でき、走行中は1.5Lガソリンエンジンが発電する。",
+    "note": "数値の換算：449bhp × 0.7457 ≈ 335kW、81マイル ≈ 130km。電費の目安は 34.3kWh/130km ≈ 264Wh/km（総容量を全量使える仮定。実際の使用可能容量は不明で要確認）。前後独立モーターの4WDでは、前後駆動力配分を機械式デフなしで電子制御でき、F_x,f/F_x,r を各軸の荷重 W_f/W_r に比例させると、両軸の摩擦利用率 μ_used = F_x/W が揃い、トラクション限界を最大化できる。"
+   },
+   "en": {
+    "title": "Chery's fifth brand iCaur enters the UK in early 2027 with the V27 4x4 EREV: twin motors, 449 bhp and 81 miles of electric range",
+    "summary": "Chery will bring its off-road brand iCaur to the UK early next year, starting with the V27 range-extender EV. It is 4.9 m long and has one electric motor per axle, producing 449 bhp, with 0–62 mph in 5.9 seconds. Its 34.3 kWh battery gives 81 miles of electric range, charges at up to 100 kW DC or 6.6 kW AC, and is topped up on the move by a 1.5-litre petrol engine.",
+    "note": "Conversions: 449 bhp × 0.7457 ≈ 335 kW; 81 miles ≈ 130 km. Approximate consumption: 34.3 kWh/130 km ≈ 264 Wh/km (assuming the full capacity is usable; actual usable capacity is unknown — to be confirmed). With one motor per axle, front/rear drive force can be split electronically without a mechanical centre diff; making F_x,f/F_x,r proportional to axle loads W_f/W_r equalises the friction utilisation μ_used = F_x/W on both axles and maximises the traction limit."
+   },
+   "src": [
+    {
+     "name": "Autocar",
+     "url": "https://www.autocar.co.uk/car-news/new-cars/new-icaur-v27-4x4-brings-449bhp-and-81-mile-electric-range"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-bmw-m2-m-xdrive-review",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "4WD",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BMW M2にM3と同じ「M xDrive」4WDを設定　Autocar試乗「4WD化しても横向きに走らせられる」",
+    "summary": "BMW M2に、M3が採用している4WDシステム「M xDrive」が加わった。M2はこれまでFRレイアウト、直6エンジン、MTの選択肢で支持されてきた。Autocarはオーストリア・ゼルデン周辺の山岳路で試乗し、4WD化によってM2らしさは失われていないと評価している。",
+    "note": "後輪寄り4WDの車両運動（一般論）：前後駆動力配分で前輪駆動力を増やすと前輪の横力余裕が減りアンダーステア側、後輪寄りにすると後輪の摩擦円が先に飽和してオーバーステア側になる。後輪の左右差動制御（アクティブデフ）を併用する場合、左右駆動力差ΔFxによるヨーモーメントは Mz = ΔFx·t/2 = ΔT·t/(2·r_w)（t：トレッド、r_w：タイヤ動半径）。M xDriveの4WD/2WDモード切替やアクティブデフの有無は本記事のfactsに記載がなく、M3での一般的な構成からの推測（要確認）。"
+   },
+   "en": {
+    "title": "BMW M2 gains the M3's M xDrive all-wheel drive; Autocar says the 4WD M2 'still goes sideways'",
+    "summary": "The BMW M2 now offers the M xDrive four-wheel-drive system used in the M3. The M2 has long been a purist favourite for its rear-wheel-drive layout, six-cylinder engine and manual gearbox option. Autocar drove it on mountain roads above Sölden, Austria, and concluded that the four-wheel-drive version has not lost the M2's character.",
+    "note": "Vehicle dynamics of rear-biased AWD (general): sending more drive to the front reduces front lateral-force margin and pushes toward understeer; biasing to the rear saturates the rear friction circle first and pushes toward oversteer. If a rear active differential is used, the yaw moment from a left/right drive-force difference ΔFx is Mz = ΔFx·t/2 = ΔT·t/(2·r_w) (t: track width, r_w: tyre dynamic radius). The 4WD/2WD mode options and the presence of an active diff are not in the source facts; this is inferred from the M3's general layout (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Autocar",
+     "url": "https://www.autocar.co.uk/car-news/new-cars/bmw-m2-m-xdrive-review-4wd-m2-still-goes-sideways"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-mitsubishi-ek-dayz-alternator-recall-220k",
+   "date": "2026-12-04",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "品質",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "三菱自・日産、「eK」「DAYZ」計220,075台をリコール　オルタネーター不具合でエンジン停止や部品脱落のおそれ",
+    "summary": "三菱自動車は12月3日、ハイブリッドシステムを持たない三菱「eK」と日産「DAYZ」のオルタネーターに不具合があるとして、計220,075台のリコールを国土交通省に届け出た。対象は2019年3月13日〜2024年10月28日の製作車。不具合は514件報告されており、事故は起きていない。",
+    "note": "発生率：514/220,075 ≈ 0.23%（約430台に1台）。オルタネーターが発電できなくなると、12V系の電力収支 P_load > P_alt となって電池が放電し続け、電圧低下で点火・燃料噴射系が作動できずエンジンが止まる。発電不良の具体的な原因部位は本記事のfactsに記載がなく要確認。"
+   },
+   "en": {
+    "title": "Mitsubishi and Nissan recall 220,075 eK and DAYZ kei cars in Japan over alternator faults that may stall the engine or let parts fall off",
+    "summary": "On December 3, Mitsubishi Motors filed a recall with Japan's MLIT for a total of 220,075 Mitsubishi eK and Nissan DAYZ vehicles without hybrid systems over a defective alternator. Vehicles built between March 13, 2019, and October 28, 2024, are affected. There have been 514 reported failures and no accidents.",
+    "note": "Incidence: 514/220,075 ≈ 0.23% (about 1 in 430 vehicles). When the alternator stops generating, the 12 V power balance becomes P_load > P_alt, the battery keeps discharging, and once voltage drops the ignition and fuel-injection systems cannot operate, so the engine stops. The specific failing component is not in the source facts — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2162071.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-hyundai-ioniq-6-n-us-2027",
+   "date": "2026-12-04",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "PT",
+    "4WD",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ヒョンデ、米国で2027年型「アイオニック6 N」を投入し標準アイオニック6は廃止　前後2モーター448kW（ブースト時478kW）",
+    "summary": "ヒョンデは2027年モデルで米国にアイオニック6 Nを導入し、標準のアイオニック6は米国ラインアップから外れる。アイオニック5 Nに続く2台目のN系BEVで、前後2モーターのAWDは448kW、「N Grin Boost」作動時は短時間478kWを出す。84kWh電池でEPA推定航続は最大245マイル（394km）、800Vシステムで10→80%充電は約18分。米国納車は2027年春の予定。",
+    "note": "電費と充電の換算：84kWh/394km ≈ 213Wh/km（総容量ベース、仮定）。10→80%（70% = 58.8kWh）を18分（0.3h）で充電すると平均入力は 58.8/0.3 ≈ 196kW。800Vの利点は同じ電力でも電流 I = P/V が400V系の半分になり、ケーブル・コネクタの抵抗損失 P_loss = I²R が1/4になること。"
+   },
+   "en": {
+    "title": "Hyundai adds the Ioniq 6 N to its US line-up for 2027 and drops the standard Ioniq 6; dual motors make 448 kW, or 478 kW on boost",
+    "summary": "Hyundai is introducing the Ioniq 6 N in the US for the 2027 model year, and the standard Ioniq 6 will not return to the US range. It is Hyundai's second all-electric N model after the Ioniq 5 N; its dual-motor AWD powertrain delivers 448 kW, rising to 478 kW for short bursts with N Grin Boost. The 84 kWh battery gives an EPA-estimated range of up to 245 miles (394 km), and the 800 V architecture allows 10–80% charging in about 18 minutes. US deliveries are expected to start in spring 2027.",
+    "note": "Consumption and charging: 84 kWh/394 km ≈ 213 Wh/km (based on gross capacity, an assumption). Charging 10→80% (70% = 58.8 kWh) in 18 minutes (0.3 h) means an average input of 58.8/0.3 ≈ 196 kW. The 800 V benefit: for the same power, current I = P/V is half that of a 400 V system, so cable and connector loss P_loss = I²R falls to a quarter."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/04/hyundai-adds-ioniq-6-n-to-us-line-up-as-standard-model-is-dropped/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-infineon-aurix-rc1-risc-v-mcu",
+   "date": "2026-12-02",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "制御",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "インフィニオン、初のRISC-V車載マイコン「AURIX RC1」を日本で説明　2027年上期サンプル、2030年頃の量産車搭載を想定",
+    "summary": "インフィニオンは12月2日、東京で記者説明会を開き、11月4日に発表した同社初のRISC-V命令セット採用車載MCUプラットフォーム「AURIX RC1」を解説した。最大12コア・40MBメモリを持ち、2027年上期にサンプル出荷、2030年頃の量産車採用を見込む。現行車はパワートレイン、ブレーキ、空調などに70〜120個のECUを積んでおり、RC1はAURIXのリアルタイム制御性能とTRAVEOのボディ/表示系の強みを1つの共通基盤にまとめて、ECU統合に対応する位置づけ。",
+    "note": "制御系エンジニア向けの見方：ブレーキ・ステアなどの制御ECUでは、制御周期Tsの中で「センサ入力→演算→出力」を必ず終える最悪実行時間（WCET ≤ Ts）が要件になる。ECU統合で1チップに複数機能を載せる場合、コア割当てとメモリ保護で機能間の干渉を防ぐ必要があり（ISO 26262のfreedom from interference）、12コア構成はこの分離に使えると考えられる（推測）。ロックステップやASILレベルの対応は本記事のfactsに記載がなく要確認。"
+   },
+   "en": {
+    "title": "Infineon details its first RISC-V automotive MCU, AURIX RC1, in Japan: samples in H1 2027, production cars around 2030",
+    "summary": "On December 2 in Tokyo, Infineon briefed reporters on AURIX RC1, announced on November 4 as its first automotive MCU platform based on the open RISC-V instruction set. It has up to 12 cores and 40 MB of memory; first samples ship in H1 2027 and adoption in production cars is expected around 2030. Today's cars carry 70–120 ECUs for powertrain, brakes, air conditioning and more; RC1 combines AURIX's real-time control performance with TRAVEO's strengths in body and display into one common platform to support ECU consolidation.",
+    "note": "For control engineers: brake and steering ECUs must finish 'sensor input → computation → output' within the control period Ts, i.e. worst-case execution time WCET ≤ Ts. Putting several functions on one chip requires core allocation and memory protection to prevent interference between them (ISO 26262 freedom from interference); the 12-core layout could serve that separation (speculation). Lockstep and ASIL support are not in the source facts — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2161368.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-global-ev-battery-share-jan-oct-2026",
+   "date": "2026-12-02",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "2026年1〜10月の世界EV電池シェア：CATL 38.4%、BYD 15.6%、LGES 7.8%　上位10社中の中国7社で73.6%",
+    "summary": "CnEVPostの集計では、2026年1〜10月の世界EV電池搭載量でCATLが355.9GWh（シェア38.4%）、BYDが159.0GWh（15.6%）、LGESが88.3GWh（7.8%）。以下Gotion 5.4%、CALB 5.1%、Eve 3.8%、パナソニック3.5%、SK On 2.7%、Svolt 2.6%、Rept 2.6%。上位10社のうち中国7社の合計は73.6%で前年比3.2ポイント上昇、CATLとBYDの合計は54.0%。上位10社で搭載量が減ったのはSK On（−16.9%）のみ。",
+    "note": "数値の整合確認：市場全体 ≈ 搭載量/シェアで逆算すると、CATLは 355.9/0.384 ≈ 927GWh、BYDは 159.0/0.156 ≈ 1,019GWh、LGESは 88.3/0.078 ≈ 1,132GWh となり一致しない。表のGWhとシェアの集計範囲（期間・地域・車種）が異なる可能性があり、元データ（SNE Research等）で要確認。"
+   },
+   "en": {
+    "title": "Global EV battery market share for January–October 2026: CATL 38.4%, BYD 15.6%, LGES 7.8%; the seven Chinese firms in the top 10 hold 73.6%",
+    "summary": "According to CnEVPost, global EV battery installations for January–October 2026 were led by CATL with 355.9 GWh (38.4% share), BYD with 159.0 GWh (15.6%) and LGES with 88.3 GWh (7.8%), followed by Gotion 5.4%, CALB 5.1%, Eve 3.8%, Panasonic 3.5%, SK On 2.7%, Svolt 2.6% and Rept 2.6%. The seven Chinese companies in the top 10 held 73.6%, up 3.2 points year over year, and CATL and BYD together held 54.0%. SK On (−16.9%) was the only top-10 company whose installations fell.",
+    "note": "Consistency check: back-calculating the total market as installations/share gives 355.9/0.384 ≈ 927 GWh for CATL, 159.0/0.156 ≈ 1,019 GWh for BYD and 88.3/0.078 ≈ 1,132 GWh for LGES, which do not match. The GWh figures and shares may use different scopes (period, region, vehicle type); check against the original data (e.g. SNE Research)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-jcoty-2026-nissan-elgrand",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "2026-2027日本カー・オブ・ザ・イヤーは日産「エルグランド」　ノミネート33台・10ベスト・選考委員58名の投票で最高得点",
+    "summary": "日本カー・オブ・ザ・イヤー実行委員会は12月3日に最終選考会と表彰式を開き、日産「エルグランド」が今年の1台に選ばれた。ノミネート33台から選ばれた10ベストカーを対象に、自動車評論家・ジャーナリストの選考委員58名が投票し、エルグランドが最高得点を得た。",
+    "note": ""
+   },
+   "en": {
+    "title": "Nissan Elgrand wins 2026–2027 Japan Car of the Year, taking the top score from 58 judges among the 10 Best Cars chosen from 33 nominees",
+    "summary": "The Japan Car of the Year executive committee held its final selection and award ceremony on December 3, and the Nissan Elgrand was named Car of the Year. Fifty-eight judges — motoring critics and journalists — voted on the 10 Best Cars chosen from 33 nominees, and the Elgrand received the highest score.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2161473.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-china-nov-nev-penetration-70pct",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国11月の乗用NEV小売は118.9万台で前年比10%減（11か月連続減）、卸売は8%増の185.1万台　浸透率が初めて70%超の70.2%",
+    "summary": "CPCAの速報によると、2026年11月の中国の乗用車NEV小売販売は118.9万台で前年比10%減（11か月連続の前年割れ）、前月比では7%増。NEV卸売販売は前年比8%増の185.1万台で、卸売・小売の浸透率はいずれも70.2%と初めて70%を超えた。",
+    "note": "逆算：卸売浸透率70.2%から乗用車卸売全体 ≈ 185.1/0.702 ≈ 263.7万台、小売全体 ≈ 118.9/0.702 ≈ 169.4万台。卸売（出荷）が増えて小売が減る差は、輸出の増加（同時期のCPCA推計でも輸出が成長を下支え）や在庫積み増しで説明される可能性がある（推測）。"
+   },
+   "en": {
+    "title": "China's November passenger NEV retail sales fall 10% to 1.189 million (11th straight decline) while wholesale rises 8% to 1.851 million; penetration tops 70% for the first time at 70.2%",
+    "summary": "According to preliminary CPCA data, China's passenger NEV retail sales were 1.189 million units in November 2026, down 10% year over year — the 11th straight monthly decline — but up 7% from October. NEV wholesale sales rose 8% year over year to 1.851 million, and both wholesale and retail penetration reached 70.2%, above 70% for the first time.",
+    "note": "Back-calculation: from 70.2% wholesale penetration, total passenger wholesale ≈ 1.851/0.702 ≈ 2.637 million units, and total retail ≈ 1.189/0.702 ≈ 1.694 million. The gap between rising wholesale and falling retail may be explained by higher exports (CPCA estimates for the same month also cite exports supporting growth) or inventory build-up (speculation)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-toyota-ponyai-bz4x-robotaxi-guangzhou-driverless",
+   "date": "2026-12-04",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタとPony.aiの「bZ4Xロボタクシー」、広州で完全無人の商用運行を開始　中国主要都市で約1,000台を計画",
+    "summary": "Pony.aiとトヨタが共同開発したbZ4Xロボタクシーが、広州で完全無人の商用サービスを始めた。Pony.ai第7世代ロボタクシー3車種の1つで、レベル4向けにゼロから開発され、冗長性やフェイルオペレーショナル機能でトヨタと連携した。広州では24時間、専用アプリやWeChat・Alipayのミニプログラムから配車できる。量産1号車は2026年2月にラインオフしており、中国主要都市で約1,000台の展開を予定する。",
+    "note": "フェイルオペレーショナルの意味：故障時に「安全に止まる（フェイルセーフ）」だけでなく、ドライバー不在のため故障後も最低限の走行機能（減速・操舵・路肩退避）を継続できる設計。ブレーキ・ステア・電源・演算系を二重化し、単一故障で機能を失わないようにする。冗長系の可用性の目安は A_sys = 1 − (1 − A)²（A：単系統の可用性）で、例えば A=0.999（仮定値）なら 0.999999 となる。"
+   },
+   "en": {
+    "title": "Toyota and Pony.ai's bZ4X Robotaxi starts fully driverless commercial service in Guangzhou; about 1,000 units planned across major Chinese cities",
+    "summary": "The bZ4X Robotaxi, co-developed by Pony.ai and Toyota, has begun fully driverless commercial service in Guangzhou. One of Pony.ai's three seventh-generation robotaxi models, it was developed from scratch for Level 4 autonomy, with Pony.ai working closely with Toyota on redundancy and fail-operational functions. In Guangzhou it can be hailed 24 hours a day via the PonyPilot app or mini-programs on WeChat and Alipay. The first production unit rolled off the line in February 2026, and about 1,000 units are planned for major Chinese cities.",
+    "note": "Fail-operational: rather than only stopping safely (fail-safe), a driverless vehicle must keep minimum driving functions (deceleration, steering, pulling over) after a fault. Brakes, steering, power supply and computing are duplicated so that a single fault does not remove a function. A rough availability measure for a redundant pair is A_sys = 1 − (1 − A)² (A: single-channel availability); with an assumed A = 0.999, A_sys = 0.999999."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/04/419810.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-fiat-fastback-latin-ncap-zero-stars",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "Global",
+   "tags": [
+    "規制",
+    "品質"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "フィアット「ファストバック」がラテンNCAPで0つ星　ESC・エアバッグ4個標準でも成人乗員保護22.48%",
+    "summary": "エアバッグ4個とESCを標準装備した状態で試験されたフィアット・ファストバックは、ラテンNCAPで0つ星となった。成人乗員保護22.48%、子ども乗員保護34.69%、歩行者・交通弱者保護49.76%、安全支援システム58.52%。2025年のシトロエン「バサルト」に続くステランティス車の0つ星で、ステランティスはブラジルのMotor1にコメントを出している。",
+    "note": ""
+   },
+   "en": {
+    "title": "Fiat Fastback gets zero stars from Latin NCAP despite standard ESC and four airbags; adult occupant protection just 22.48%",
+    "summary": "Tested with four airbags and electronic stability control as standard, the Fiat Fastback received zero stars from Latin NCAP. It scored 22.48% for adult occupant protection, 34.69% for child occupant protection, 49.76% for pedestrian and vulnerable road user protection and 58.52% for safety assist systems. It follows the Citroën Basalt's zero-star result in 2025 as another Stellantis model to score zero; Stellantis issued a statement to Motor1 Brazil.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-02-toyota-highlander-ev-us-batteries-315mi",
+   "date": "2026-12-02",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "電池",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ「ハイランダーEV」（2028年型）は米国製電池を初搭載、航続最大315マイル　ノースカロライナ工場（年30GWh）で生産",
+    "summary": "2028年型トヨタ・ハイランダーEVは来年発売予定で、推定航続は最大315マイル。トヨタとして初めて米国製のEV用電池を積み、2027年からノースカロライナ州リバティの工場で生産した電池を米国・カナダ向け車両に搭載する。同工場は投資額139億ドルで2025年11月に稼働した日本国外初の電池工場で、敷地1,850エーカー、年最大30GWhの生産能力がある。同工場の電池はカムリHEV、カローラクロスHEV、RAV4 HEVにも使われる予定。",
+    "note": "換算と目安：315マイル ≈ 507km。工場能力30GWh/年を、仮定値として1台100kWhのBEVだけに使うと年30万台分に相当する（実際はHEV用の小容量電池にも配分されるので台数換算は単純ではない）。電池容量は記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Toyota's 2028 Highlander EV will be its first vehicle with US-made EV batteries, targeting up to 315 miles of range; cells come from its 30 GWh North Carolina plant",
+    "summary": "The 2028 Toyota Highlander EV goes on sale next year with an estimated range of up to 315 miles. It will be Toyota's first vehicle with EV batteries made in the US, produced at its Liberty, North Carolina, plant and fitted from as early as 2027 to vehicles for the US and Canada. The $13.9 billion plant, Toyota's first battery factory outside Japan, opened in November 2025, covers 1,850 acres and can produce up to 30 GWh a year. Its batteries will also go into the Camry HEV, Corolla Cross HEV and RAV4 HEV.",
+    "note": "Conversions: 315 miles ≈ 507 km. Using an assumed 100 kWh per BEV, 30 GWh/year would equal 300,000 vehicles a year (in practice output is shared with small HEV packs, so a vehicle count is not straightforward). Battery capacity is not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/02/toyota-highlander-ev-315-miles-range-us-made-batteries/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-mahle-park-and-charge-wireless-11kw",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "電池",
+    "ADAS"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "マーレ、自動駐車とワイヤレス充電を一体化した「Park & Charge」をOEM向けに提供開始　最大11kW、実車条件で効率92%超",
+    "summary": "マーレは自動駐車と自動ワイヤレス充電を組み合わせた実証システム「Park & Charge」の自動車メーカー向け提供を始めた。追加センサーなしで車載カメラとAIアルゴリズムが充電設備付き区画を認識し、DIPS（差動誘導位置決めシステム）で地面の充電パッド上に正確に停車、駐車後に自動で非接触給電を始める。最大11kWで、実車条件下の充電効率は92%超。DIPSは2年前にSAEが業界標準として認定しており、現在BMWグループとiX3で評価を進めている。",
+    "note": "効率と損失：11kW入力で効率92%なら損失は 11×(1−0.92) ≈ 0.88kW（入力基準の仮定）。ワイヤレス給電の効率はコイル間の結合係数kと品質係数Qで決まり、最大効率の近似式は η_max ≈ k²Q₁Q₂/(1+√(1+k²Q₁Q₂))²。位置ずれでkが下がると効率が落ちるため、駐車位置決め（DIPS）精度がそのまま効率に効く。"
+   },
+   "en": {
+    "title": "Mahle starts offering OEMs 'Park & Charge', combining automated parking with wireless charging: up to 11 kW and over 92% efficiency in real-vehicle conditions",
+    "summary": "Mahle has begun offering automakers its 'Park & Charge' demonstration system, which combines automated parking with automated wireless charging. Without extra sensors, the onboard cameras and AI algorithms recognise parking spaces with charging equipment, DIPS (differential inductive positioning system) places the car precisely over the ground pad, and contactless power transfer starts automatically once parked. It supports up to 11 kW and exceeds 92% charging efficiency under real vehicle conditions. DIPS was recognised as a global industry standard by SAE International two years ago, and evaluation with the BMW Group on an iX3 is under way.",
+    "note": "Efficiency and loss: at 11 kW input and 92% efficiency, the loss is 11 × (1 − 0.92) ≈ 0.88 kW (assuming input-based efficiency). Wireless efficiency depends on the coil coupling factor k and quality factors Q; an approximation for maximum efficiency is η_max ≈ k²Q₁Q₂/(1+√(1+k²Q₁Q₂))². Misalignment lowers k and therefore efficiency, so parking-position accuracy (DIPS) directly affects efficiency."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/03/419765.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-honda-alpha-india-ev-502km",
+   "date": "2026-12-03",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "IN",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ホンダ、インド生産初のEV「ALPHA」を発表　51.3kWhの角形LFP・3in1 eアクスル121kW、認証航続502km、2027年1月納車",
+    "summary": "ホンダカーズインディアは12月2日、インドで初めて生産するEVのSUV「ALPHA」を発表し、予約受付を始めた。ラジャスタン州タプカラ工場で生産し、納車は2027年1月から。全長4,359mm・全幅1,810mm・全高1,585mm・ホイールベース2,660mm。51.3kWhの角形LFP電池で認証航続502km、モーター・インバーター・ギアボックス一体の3in1 eアクスルで165PS（121kW）/196Nm。充電は普通11kW、急速90kWに対応する。",
+    "note": "電費の目安：51.3kWh/502km ≈ 102Wh/km（総容量ベース）。インドの認証サイクル（MIDC系）は欧州WLTCより低速・低負荷なため、実用電費はこれより大きくなる可能性が高い（推測）。急速充電の目安：10→80%（35.9kWh）を平均入力を仮定値70kW（90kWのピーク×約0.8）とすると約31分。"
+   },
+   "en": {
+    "title": "Honda unveils the Alpha, its first India-built EV: 51.3 kWh prismatic LFP, 121 kW 3-in-1 e-axle, 502 km certified range, deliveries from January 2027",
+    "summary": "On December 2, Honda Cars India unveiled the Alpha SUV, its first EV built in India, and opened bookings. It is produced at the Tapukara plant in Rajasthan, with deliveries starting in January 2027. It measures 4,359 mm long, 1,810 mm wide and 1,585 mm tall on a 2,660 mm wheelbase. A 51.3 kWh prismatic LFP battery gives a certified range of 502 km, and a 3-in-1 e-axle integrating motor, inverter and gearbox produces 165 PS (121 kW) and 196 Nm. It supports 11 kW AC and 90 kW DC charging.",
+    "note": "Approximate consumption: 51.3 kWh/502 km ≈ 102 Wh/km (gross capacity basis). India's certification cycle (MIDC-based) is slower and lighter than Europe's WLTC, so real-world consumption is likely higher (speculation). Fast-charge estimate: 10→80% (35.9 kWh) at an assumed average of 70 kW (about 0.8 × the 90 kW peak) takes about 31 minutes."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/03/419743.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-tesla-china-assisted-driving-partial-approval",
+   "date": "2026-12-04",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "テスラ、中国で「FSD」を「Tesla Assisted Driving」として配信開始　6万4,000元の買い切り、AI4搭載の10仕様のみ、承認は「部分的」",
+    "summary": "テスラは中国のオーナー向けに、FSDソフトウェアを「Tesla Assisted Driving」の名称で6万4,000元（約9,600ドル）の一括購入として配信し始めた。対象はAI4コンピューターを積む10の車両構成のみ。中国のテスラ担当者はBloombergに「部分的な承認」と説明したが、何が未承認かは明らかにされていない。同日、3万2,000元のEnhanced Autopilotは中国サイトから外され、無料の基本パッケージとフルパッケージの二択になった。",
+    "note": ""
+   },
+   "en": {
+    "title": "Tesla starts rolling out FSD in China as 'Tesla Assisted Driving' for ¥64,000, limited to 10 AI4 configurations under 'partial approval'",
+    "summary": "Tesla began pushing its Full Self-Driving software to owners in China, selling it as 'Tesla Assisted Driving' for a one-time ¥64,000 (about $9,600). Only 10 vehicle configurations, all with the AI4 computer, qualify. A China-based Tesla representative told Bloomberg the company has 'partial approval', without saying which part is missing. The same day Tesla removed the ¥32,000 Enhanced Autopilot package from its Chinese website, leaving a choice between the free basic package and the full one.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-kia-seltos-hybrid-eawd-43mpg",
+   "date": "2026-12-04",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "キア、米国で初の「セルトス ハイブリッド」を29,885ドルから　最大175hp・複合43mpg、eAWDを設定",
+    "summary": "キア・アメリカは2027年型セルトス ハイブリッドの価格を発表した。配送料1,495ドル込みで29,885ドルから、4グレードでFWDと電動AWD（eAWD）を選べ、最高出力は最大175hp、複合燃費は43mpg。セルトスは2.0L自然吸気、1.6Lターボに続く3つ目のパワートレインとしてハイブリッドを追加した。",
+    "note": "燃費換算：km/L = mpg × 1.609/3.785 ≈ mpg × 0.425。43mpg ≈ 18.3km/L。eAWDは後軸を機械式プロペラシャフトではなくモーターで駆動する方式が一般的で、前後配分をモーター指令トルクで直接決められる。このセルトスでのeAWDの具体構成（後軸モーター出力等）は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Kia's first Seltos Hybrid starts at $29,885 in the US with up to 175 hp, 43 mpg combined and available eAWD",
+    "summary": "Kia America has announced pricing for the 2027 Seltos Hybrid: from $29,885 including a $1,495 destination charge, across four trims with front-wheel drive or an available electric all-wheel-drive (eAWD) system, up to 175 hp and 43 mpg combined. The hybrid is the Seltos's third powertrain, alongside the naturally aspirated 2.0-litre and the 1.6-litre turbo.",
+    "note": "Fuel-economy conversion: km/L = mpg × 1.609/3.785 ≈ mpg × 0.425, so 43 mpg ≈ 18.3 km/L. eAWD typically drives the rear axle with an electric motor instead of a propshaft, so the front/rear split is set directly by motor torque commands. The Seltos's specific eAWD layout (rear-motor output, etc.) is not in the article — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817756/kia-seltos-hybrid-pricing-powertrain/"
     }
    ]
   }
