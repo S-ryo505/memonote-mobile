@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:05:00+09:00",
+  "updated": "2026-12-05T10:15:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -9719,6 +9719,519 @@
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-mistral-crashtral-crash-sim",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "advanced",
+      "tags": [
+        "モデル",
+        "データ分析"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "Mistral AI、車両の前面衝突変形を数秒で予測する「Crashtral」　約4万件のフル車両シミュレーションで学習、2027年1月から重み公開予定",
+        "summary": "Mistral AIは、言語モデルと同じTransformer構造を車両の衝突解析に使うモデル「Crashtral」を発表した。数百万ノードの車両メッシュを階層的に数千トークンへ圧縮して扱い、通常は数時間（極端な例で最大24時間）かかる前面衝突の変形計算を数秒で出すとしている。学習には車両設計8種類・4万件超のフル車両シミュレーションを使い、2,900万〜15億パラメータで試した結果、15億パラメータ版が同じ計算予算の単一車種専用モデルを上回ったという。",
+        "note": "仕事での使いどころ：設計初期の形状・板厚の比較など、多数の案を素早くふるい分ける「サロゲートモデル」の事例として、CAE部門との議論材料になる。注意点：精度の数値や対象外の衝突モード（側突・オフセットなど）は記事の範囲では不明で要確認。認証評価の代わりに使えるものではない（推測）。重みのライセンス条件は公開時に確認が必要。"
+      },
+      "en": {
+        "title": "Mistral AI unveils Crashtral, predicting frontal-crash deformation in seconds; trained on 40,000+ full-vehicle simulations, weights due from January 2027",
+        "summary": "Mistral AI has introduced Crashtral, which applies the same Transformer architecture used in language models to vehicle crash analysis. It compresses vehicle meshes of millions of nodes into a few thousand tokens hierarchically and computes frontal-impact deformation in seconds instead of the usual hours (up to 24 hours in extreme cases). It was trained on more than 40,000 full-vehicle simulations across eight vehicle designs; among sizes from 29 million to 1.5 billion parameters, the 1.5B version beat single-vehicle specialist models trained with the same compute budget.",
+        "note": "Where it helps at work: a concrete example of a surrogate model for quickly screening many early-stage design options (shape, sheet thickness), useful for discussions with the CAE team. Caveats: accuracy figures and unsupported crash modes (side, offset, etc.) are not stated in the article and need checking. It is not a substitute for certification testing (our inference). Check the weight license terms when they are released."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-eu-industrial-ai-8-projects",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "EUと欧州8社（ASML・BMW・SAP・Siemens・Mistralなど）が半導体・産業AIの8プロジェクトを始動　車載・航空向けチップ設計会社は2028年に初設計",
+        "summary": "12月2日のパリ「Tech Creators Summit」で、欧州委員会のフォンデアライエン委員長と、ASML、Airbus、BMW、Ericsson、Mistral、Nokia、SAP、Siemensの8社CEOが、半導体・計算基盤・産業AIの8プロジェクトを支持した。名前が出ているのは、自動車・航空宇宙・防衛・ロボット向けのチップを設計する業界出資の会社だけで、2028年に最初の設計を出す計画。資金額は非公開で、参加者は2030〜2035年に欧州の経済産出を年最大1,500億ユーロ押し上げると見積もっている。",
+        "note": "仕事での使いどころ：欧州OEM（BMWなど）や欧州サプライヤーの車載半導体・産業AIの調達方針を追うときの背景情報になる。注意点：8件のうち7件の中身と資金額は未公表で、効果の見積もりは参加者側の数字。日本企業の参加条件は記事に記載なし（要確認）。"
+      },
+      "en": {
+        "title": "EU and eight European firms (ASML, BMW, SAP, Siemens, Mistral and others) launch eight chip and industrial-AI projects; a chip design firm for automotive and aerospace targets first designs in 2028",
+        "summary": "At the Paris Tech Creators Summit on December 2, European Commission President Ursula von der Leyen and the CEOs of ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP and Siemens backed eight projects on chips, computing infrastructure and industrial AI. The only one named so far is an industry-funded chip design company for automotive, aerospace, defense and robotics makers, aiming for its first designs in 2028. Funding is undisclosed; participants estimate up to €150 billion a year in added European output from 2030 to 2035.",
+        "note": "Where it helps at work: background for tracking how European OEMs (such as BMW) and suppliers plan to source automotive chips and industrial AI. Caveats: seven of the eight projects and the funding amounts have not been disclosed, and the impact estimate comes from the participants. Conditions for Japanese companies to take part are not mentioned (needs checking)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-qwen4-35b-a3b-open",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "advanced",
+      "tags": [
+        "モデル",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Alibaba、公開モデル「Qwen4-35B-A3B」をApache 2.0で公開　350億パラメータ中30億だけ動かす構成、1タスク0.55ドルで前世代の約6分の1",
+        "summary": "Alibaba Cloudは12月4日、画像も扱える公開モデル「Qwen4-35B-A3B」の重みをApache 2.0ライセンスで公開した。旗艦のQwen4-Maxと同じ構造で、350億パラメータのうち処理ごとに30億だけを使い、最大100万トークンの入力に対応する。第三者評価のArtificial Analysisでは1,500億パラメータ未満で最高の25ポイント、1タスクあたり0.55ドルでQwen3.8-27Bの約6分の1とされる一方、Alibabaが「同等」とうたうQwen3.8-Flash-Next（28ポイント）より3ポイント低い。",
+        "note": "仕事での使いどころ：Ollama・vLLM・SGLangで手元のサーバーに置けるため、社外に出せない文書の要約や長文仕様書の読み込みを社内環境で試す候補になる。注意点：中国企業のモデルの社内利用可否は、情報システム部門のルールを先に確認。必要なGPUメモリ量は記事に記載がなく要確認。"
+      },
+      "en": {
+        "title": "Alibaba releases open model Qwen4-35B-A3B under Apache 2.0: only 3B of 35B parameters active, $0.55 per task, about one-sixth of its predecessor",
+        "summary": "On December 4 Alibaba Cloud released the weights of Qwen4-35B-A3B, an open model that also handles images, under the Apache 2.0 license. It shares the flagship Qwen4-Max architecture, activates only 3 billion of its 35 billion parameters, and accepts inputs of up to 1 million tokens. Artificial Analysis rates it 25 points, the top score among models under 150 billion parameters, at $0.55 per task, about one-sixth of Qwen3.8-27B; however, it is 3 points below Qwen3.8-Flash-Next (28 points), which Alibaba claims it matches.",
+        "note": "Where it helps at work: it runs on in-house servers via Ollama, vLLM or SGLang, so it is a candidate for summarizing confidential documents or reading long specifications without sending data outside. Caveats: check your IT rules on using models from Chinese companies first. Required GPU memory is not stated in the articles (needs checking)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-fujitsu-kozuchi-photon-35b",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "富士通、フルスクラッチで学習した国産LLM「Kozuchi PHOTON 35B A3B」を発表　26種のベンチマーク中21種でGemma 4 26B A4Bを上回る",
+        "summary": "富士通は12月4日、自社でゼロから学習した大規模言語モデル「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。6月に発表した処理効率化の構造「PHOTON」を使って学習したモデルで、MMLU-Pro・GPQA Diamond・LiveCodeBenchなど26種のベンチマークのうち21種でGoogleの「Gemma 4 26B A4B」を上回ったとしている。個別スコアは非公開で、平均はGemma 4 26B A4Bの37.6％に対し56.5％。",
+        "note": "仕事での使いどころ：国産・自社学習の出自を重視する社内案件（防衛・公共向けや機密データ）で、選択肢の一つとして名前を押さえておける。注意点：個別スコアが非公開のため、自社業務での性能は試験して確かめる必要がある。提供形態・料金・重みの公開有無は記事の範囲では不明（要確認）。"
+      },
+      "en": {
+        "title": "Fujitsu unveils Kozuchi PHOTON 35B A3B, a Japanese LLM trained from scratch; beats Gemma 4 26B A4B on 21 of 26 benchmarks",
+        "summary": "On December 4 Fujitsu announced Fujitsu Kozuchi PHOTON 35B A3B, a large language model it trained entirely in-house. It uses PHOTON, an efficiency-oriented architecture Fujitsu announced in June, and the company says it outscored Google's Gemma 4 26B A4B on 21 of 26 benchmarks including MMLU-Pro, GPQA Diamond and LiveCodeBench. Individual scores were not disclosed; the average was 56.5% versus 37.6% for Gemma 4 26B A4B.",
+        "note": "Where it helps at work: worth knowing as an option for in-house projects where a domestically trained model matters (defense, public sector, confidential data). Caveats: individual scores are not public, so you need to test it on your own tasks. Delivery format, pricing and whether weights are released are unclear from the article (needs checking)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-claude-apple-watch",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Claude、Apple Watch専用アプリで音声対話に対応　無料プランを含む全プランで利用可、watchOS 26以降とペアリング済みiPhoneが必要",
+        "summary": "AnthropicのClaudeに、Apple Watchから話しかけて使える専用アプリが加わった。無料プランを含む全プランが対象。利用にはwatchOS 26以降のApple Watchと、最新版のClaudeアプリを入れてペアリングしたiPhoneが必要。",
+        "note": "仕事での使いどころ：移動中や試験場で手がふさがっているときに、思いついたToDoやメモの下書き、簡単な換算・用語確認を声で頼める。注意点：周囲に人がいる場所では話した内容が聞こえる。社外秘の車種名や数値は話さない。会社支給端末への導入可否は社内ルールを確認。"
+      },
+      "en": {
+        "title": "Claude adds voice conversations on Apple Watch via a dedicated app; available on all plans including free, requires watchOS 26 and a paired iPhone",
+        "summary": "Anthropic's Claude now has a dedicated Apple Watch app that lets you talk to it by voice. It is available on every plan, including the free one. You need an Apple Watch on watchOS 26 or later and a paired iPhone with the latest Claude app installed.",
+        "note": "Where it helps at work: when your hands are busy on the move or at a test site, you can dictate to-dos, draft notes, or ask quick unit conversions and term checks. Caveats: people nearby can hear what you say, so do not mention confidential model names or figures. Check company rules before installing on company-issued devices."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-ms-ignite-2026-copilot-recap",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Microsoft Ignite 2026のCopilot関連まとめ（MVPの参加レポート）　各機能が「新しいCopilot」として1ファミリーに統合、Microsoft IQ・Agent 365と3本柱に",
+        "summary": "11月17〜20日にサンフランシスコとオンラインで開かれたMicrosoft Igniteについて、Microsoft 365 Copilot分野のMicrosoft MVP・浅田和明氏が参加レポートを書いた。最大の変更点として、Copilotを構成する各機能が「新しいCopilot（The new Copilot）」という1つのファミリーにまとめられたことを挙げている。Microsoftは「Human Ambition」「Trust」などの柱を、Copilot、Microsoft IQ、Microsoft Agent 365が担う形に整理し、この1年にプレビューだった機能の一般提供（GA）や統合が中心だったという。",
+        "note": "仕事での使いどころ：社内でMicrosoft 365 Copilotを使っている場合、機能名やメニューの位置が変わる可能性があるため、社内向け手順書の見直しのきっかけになる。注意点：記事は個人のレポートで、どの機能がいつ日本のテナントに来るかは公式の更新情報で要確認。ライセンス料金への影響も記事からは不明。"
+      },
+      "en": {
+        "title": "Copilot highlights from Microsoft Ignite 2026 (an MVP's report): features merged into one 'new Copilot' family, alongside Microsoft IQ and Agent 365",
+        "summary": "Kazuaki Asada, a Microsoft MVP for Microsoft 365 Copilot, wrote a report on Microsoft Ignite, held November 17–20 in San Francisco and online. He names the biggest change as the consolidation of Copilot's various features into a single family called 'The new Copilot'. Microsoft organized its pillars, such as 'Human Ambition' and 'Trust', around Copilot, Microsoft IQ and Microsoft Agent 365, and most announcements were general availability or consolidation of features previewed over the past year.",
+        "note": "Where it helps at work: if your company uses Microsoft 365 Copilot, feature names and menu locations may change, so it is a good time to review internal how-to guides. Caveats: this is a personal report; check official release notes for when each feature reaches Japanese tenants. Any license price impact is not stated."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003611/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-chatgpt-salesforce-plugin",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAIとSalesforce、提携を拡大　ChatGPTと常駐エージェント「dots」から、Salesforce上の商談準備・フォローアップ下書き・案件更新を実行",
+        "summary": "OpenAIは12月2日、Salesforceとの提携拡大を発表した。更新したSalesforceプラグインにより、ChatGPTとdotsからSales Cloudの情報を使って、パイプラインのリスク確認、商談準備、フォローアップの下書き、案件情報の更新準備ができる。ITmediaによると、権限やセキュリティは既存のSalesforce環境の設定を引き継ぐ。",
+        "note": "仕事での使いどころ：技術部門でも、サプライヤーや顧客との案件管理にSalesforceを使っている場合、会議前の情報まとめに使える。注意点：実際に使えるかは自社のChatGPT契約とSalesforce側の設定次第で、情報システム部門の許可が必要。顧客データがChatGPT側でどう扱われるかの条件は要確認。"
+      },
+      "en": {
+        "title": "OpenAI and Salesforce expand partnership: prepare meetings, draft follow-ups and update opportunities in Salesforce from ChatGPT and dots",
+        "summary": "On December 2 OpenAI announced an expanded partnership with Salesforce. With the updated Salesforce plugin, ChatGPT and dots can use Sales Cloud information to review pipeline risks, prepare for meetings, draft follow-ups and prepare opportunity updates. According to ITmedia, permissions and security carry over from the existing Salesforce setup.",
+        "note": "Where it helps at work: even engineering teams that track supplier or customer projects in Salesforce can use it to gather information before meetings. Caveats: availability depends on your ChatGPT contract and Salesforce configuration, and needs IT approval. How customer data is handled on the ChatGPT side needs checking."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-aws-greenlight-agent-rules",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "advanced",
+      "tags": [
+        "エージェント",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "AWS、AIエージェントの規則違反を実行前に止める「AWS Greenlight」をプレビュー公開　自然言語のルールを自動推論で検証し、違反するツール呼び出しをブロック",
+        "summary": "AWSは12月1日、re:Invent 2026で「AWS Greenlight」をプレビュー公開した。自然言語で書いた業務ルールを、数理論理を使う自動推論で矛盾がないか確かめたうえで、エージェントの実行中にルール違反のツール呼び出しを外側から止める。例として「500ドルを超える返金は管理者の承認が必要」というルールで、承認なしの返金処理を防げるとしている。利用中または検討中の企業として17社の名前が挙がっている。",
+        "note": "仕事での使いどころ：社内でAIエージェントにデータ更新や発注などの操作をさせる計画があるなら、「AIの判断に任せず、外側で禁止事項を強制する」設計の参考になる。注意点：プレビュー段階で料金・提供リージョン（東京を含むか）は記事に記載なく要確認。ルールの書き方が不十分なら防げない点は変わらない。"
+      },
+      "en": {
+        "title": "AWS previews Greenlight, which verifies natural-language rules with automated reasoning and blocks AI agent tool calls that break them",
+        "summary": "On December 1 at re:Invent 2026, AWS released a preview of AWS Greenlight. It checks business rules written in natural language for consistency using automated reasoning based on mathematical logic, then blocks rule-breaking tool calls from outside the agent at run time. For example, a rule that refunds over $500 need manager approval prevents refunds from being processed without approval. AWS named 17 companies that use or are evaluating it.",
+        "note": "Where it helps at work: if you plan to let AI agents update data or place orders, it is a reference design for enforcing prohibitions outside the AI instead of trusting its judgment. Caveats: it is in preview; pricing and regions (including Tokyo) are not stated (needs checking). Poorly written rules still won't catch everything."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-ptc-creo-onshape-ai",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "PTC、「Creo」「Onshape」のAI機能を拡充　Creo 2027に3Dモデルの中身を把握する「Creo AI Assistant」を組み込み、設計者と協働するエージェントも",
+        "summary": "PTCは12月1日、バルセロナの「PTC NEXT Barcelona」で、3D CAD「Creo」とクラウドCAD／PDM「Onshape」の新しいAI機能を発表した。技術文書の活用、予測型のモデリング支援、設計者と一緒に作業するAIエージェントの導入が柱で、「Creo 2027」には3Dモデルの情報を読み取って設計を支援する「Creo AI Assistant」を直接組み込む。",
+        "note": "仕事での使いどころ：設計部門がCreoを使っている場合、要件変更がモデル全体に波及したときの整合確認をAIに補助させる用途が想定される。注意点：各機能の提供時期・追加ライセンスの要否・日本語対応は記事の範囲では不明で要確認。設計データがクラウドに送られるかどうかも導入前に確認が必要。"
+      },
+      "en": {
+        "title": "PTC expands AI in Creo and Onshape: Creo 2027 embeds a model-aware Creo AI Assistant, plus agents that work alongside designers",
+        "summary": "On December 1 at PTC NEXT Barcelona, PTC announced new AI features for its 3D CAD software Creo and its cloud CAD/PDM Onshape. The focus is on using technical documents, predictive modeling assistance, and AI agents that work alongside designers. Creo 2027 will directly embed Creo AI Assistant, which reads 3D model information and supports design work accordingly.",
+        "note": "Where it helps at work: if your design team uses Creo, one expected use is having AI help check consistency when a requirement change ripples through the whole model. Caveats: release timing, extra license requirements and Japanese support are unclear from the article (needs checking). Also confirm whether design data is sent to the cloud before adoption."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-flux-31-image",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "画像・動画",
+        "料金",
+        "モデル"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Black Forest Labs、画像生成「FLUX 3.1 Image」を公開　100万画素の生成・編集が3秒、1枚1.5セントから、マスク指定の部分編集にも対応",
+        "summary": "Black Forest Labsは画像生成・編集モデル「FLUX 3.1 Image」を発表した。100万画素の画像を3秒で生成・編集でき、最大1,600万画素も15秒未満で処理する。料金は100万画素あたり高速モードが1.5セント、細部・文字・複数参照画像向けの品質モードが3セント。マスクで範囲を指定した編集や、複数画像で人物の見た目をそろえる機能がある。",
+        "note": "仕事での使いどころ：社内説明資料の挿絵や、展示パネルのラフ案づくりに使える。注意点：製品写真や他社ロゴを含む画像の生成・編集は、権利と広報ルールを確認。社外公開物にAI生成画像を使う場合の表示ルールも社内で要確認。"
+      },
+      "en": {
+        "title": "Black Forest Labs releases FLUX 3.1 Image: 1-megapixel generation or edits in 3 seconds, from 1.5 cents per image, with mask-based edits",
+        "summary": "Black Forest Labs announced FLUX 3.1 Image, an image generation and editing model. It generates or edits a 1-megapixel image in three seconds and handles up to 16 megapixels in under 15 seconds. Pricing per 1-megapixel image is 1.5 cents in fast mode and 3 cents in quality mode, which targets fine detail, text and multiple reference images. It supports mask-based targeted edits and keeping people consistent across images.",
+        "note": "Where it helps at work: illustrations for internal slides or rough drafts of exhibition panels. Caveats: check rights and PR rules before generating or editing images that include product photos or other companies' logos. Also check internal rules on labeling AI-generated images in external materials."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-1password-ai-patch-flaws",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "AIが書いた脆弱性修正パッチ、完全に塞げたのは26.0%　1PasswordがClaude Opus 4.8とGPT 5.5で6,080件を検証",
+        "summary": "1Passwordの研究チーム「Off-by-1 Labs」は、Claude Opus 4.8とGPT 5.5に、2026年春に公開された複雑な脆弱性6件（Linuxカーネル、Chrome、Spring AI、Exim、ActiveMQ、Gemini CLI）の修正パッチを計6,080回作らせて評価した。正常動作を壊さずにすべての悪用経路を塞いだのは平均26.0%で、51.5%は脆弱性を塞ぎきれず、20.1%はアプリの動作を意図せず変え、4.5%は別の脆弱性を新たに入れていた（重複あり）。",
+        "note": "仕事での使いどころ：AIにコード修正を頼む場面全般で、「AIが直した」を「直った」とみなさない根拠として、レビュー・テスト工程を省かない説明に使える。注意点：対象は学習データにない可能性が高い複雑な脆弱性で、一般的なバグ修正の成功率とは条件が違う。組み込み制御コードでの成績は不明。"
+      },
+      "en": {
+        "title": "AI-written vulnerability patches fully fixed only 26.0% of cases: 1Password tests 6,080 patches from Claude Opus 4.8 and GPT 5.5",
+        "summary": "1Password's research team Off-by-1 Labs had Claude Opus 4.8 and GPT 5.5 generate 6,080 patches for six complex vulnerabilities disclosed in spring 2026 (Linux kernel, Chrome, Spring AI, Exim, ActiveMQ, Gemini CLI). Only 26.0% on average closed every exploit path without breaking normal behavior; 51.5% failed to fully close the vulnerability, 20.1% unintentionally changed app behavior, and 4.5% introduced a new vulnerability (categories overlap).",
+        "note": "Where it helps at work: evidence for not treating 'the AI fixed it' as 'it is fixed', and for keeping review and testing steps whenever AI edits code. Caveats: these were complex vulnerabilities likely absent from training data, so success rates for ordinary bug fixes differ. Results for embedded control code are unknown."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-bu-bcg-ai-employee-review",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "「AI社員が作った」と言われると、管理職のミス発見率が17%下がる　ボストン大・BCGが管理職813人で実験、他人への再チェック依頼は22ポイント増",
+        "summary": "ボストン大学とBCGの研究者は、人事・財務の管理職に、わざとミスを入れた業務文書5件を20分で確認させる実験を行い、813人を分析した。中身は同じで、作成元の説明だけを「自分が使ったAIツール」「部下のAI社員」「部下の人間」の3通りに変えた。自社の体制図にAIを載せている企業の管理職では、「AI社員」が作ったと説明されたときにミス発見率が相対的に17%下がり、自分で確認せず他人に追加チェックを頼む割合が22ポイント増えた。",
+        "note": "仕事での使いどころ：AIエージェントにレポート作成を任せ始めるチームでは、「最終確認の責任者は人」と明記し、確認項目を固定するルールづくりの根拠になる（本号の使い方特集も参照）。注意点：対象は人事・財務の管理職で、技術文書のレビューでも同じ傾向かは未検証。"
+      },
+      "en": {
+        "title": "Told a document came from an 'AI employee', managers caught 17% fewer errors: Boston University/BCG experiment with 813 managers",
+        "summary": "Researchers from Boston University and BCG had HR and finance managers review five business documents seeded with errors in 20 minutes, analyzing 813 participants. The content was identical; only the stated author varied: 'an AI tool you used', 'an AI employee on your team', or 'a human subordinate'. Among managers whose companies already list AI on their org charts, the error detection rate fell by a relative 17% when told an 'AI employee' wrote it, and the share asking others for extra checks instead of checking themselves rose 22 points.",
+        "note": "Where it helps at work: for teams starting to delegate reports to AI agents, it supports rules that name a human as final reviewer and fix a checklist (see this issue's how-to). Caveats: participants were HR and finance managers; whether the same holds for technical document reviews is untested."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-idc-apac-ai-kpi-37pct",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "IDC：アジア太平洋（日本除く）で2025年に本番稼働したAIのうち、KPI目標を達成したのは37%　組織の78%がAI支出を2027年のコスト圧迫要因上位3つに",
+        "summary": "IDCは11月27日、日本を除くアジア太平洋地域の企業向けAI動向をまとめた。2025年に本番稼働したAIでKPI目標を達成したのは37%で、組織の78%がAI支出を2027年に向けたコスト圧迫要因の上位3つに挙げた。一方で68%が「ソブリンAI」（データ保管場所や運用を自国・自社の管理下に置くAI）を導入中または計画中で、本番で使うオープンソースAIの割合は2026年の30%から2028年に48%へ増えると予測している。",
+        "note": "仕事での使いどころ：AI導入の社内提案では、導入前にKPI（工数・リードタイムなど）と測り方を決めておく必要性を示すデータとして使える。注意点：対象は日本を除く地域で、日本企業にそのまま当てはまるかは不明。"
+      },
+      "en": {
+        "title": "IDC: only 37% of AI systems put into production in Asia-Pacific (excl. Japan) in 2025 met their KPI targets; 78% rank AI spending among top-3 cost pressures for 2027",
+        "summary": "On November 27 IDC published its outlook on enterprise AI in Asia-Pacific excluding Japan. Only 37% of AI put into production in 2025 met KPI targets, and 78% of organizations named AI spending among their top three cost pressures heading into 2027. Meanwhile, 68% are adopting or planning 'sovereign AI' (keeping data location and operations under national or company control), and IDC expects open-source AI in production to grow from 30% in 2026 to 48% in 2028.",
+        "note": "Where it helps at work: in internal AI proposals, data showing why KPIs (hours saved, lead time) and how to measure them should be set before rollout. Caveats: the data excludes Japan, so applicability to Japanese companies is unclear."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-howto-review-ai-made-report",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成"
+      ],
+      "prio": 1,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】AIエージェントが作った報告書を受け取ったら：「数値の出どころ・前提条件・結論の言い過ぎ」の3点をAI自身に表にさせてから、自分で確かめる",
+        "summary": "AIに作らせた資料は、人が作った資料よりも確認が甘くなりやすいという実験結果が出ています（本号のボストン大・BCGの記事）。そこで、受け取った報告書をそのまま読むのではなく、まず別の会話でAIに「確認用の表」を作らせ、表の各行を自分で原データと照らし合わせる手順にします。例文：「次の報告書について、(1) 本文に出てくる数値をすべて抜き出し、それぞれの出どころ（どのファイル・どの表・どの計算）を書く、(2) 結論が成り立つ前提条件（車速範囲、路面、タイヤ、制御ソフトのバージョンなど）を列挙する、(3) データから直接言えない“言い過ぎ”の文に印を付ける、の3列の表にしてください。出どころが本文から分からない数値は『不明』と書いてください。」",
+        "note": "使いどころ：試験報告・不具合報告・週報など、AIが下書きしたものを課内レビューに回す前。注意点：表を作るのもAIなので、表自体の正しさは保証されない。『不明』の行と、結論に効く数値の行は必ず原データで自分が確認する。最終確認者の名前を文書に書くルールにしておくと責任の所在があいまいになりにくい。"
+      },
+      "en": {
+        "title": "[How-to] When an AI agent hands you a report: have the AI tabulate 'data sources, assumptions, overclaims' first, then verify each row yourself",
+        "summary": "An experiment found people check AI-made documents less carefully than human-made ones (see this issue's Boston University/BCG item). So instead of reading the report as-is, first ask an AI in a separate chat to build a checking table, then verify each row against the raw data yourself. Example prompt: 'For the report below, make a three-column table: (1) every number in the text with its source (which file, table or calculation); (2) the assumptions the conclusion depends on (speed range, road surface, tires, control software version, etc.); (3) sentences that overclaim beyond what the data shows. If a number's source cannot be found in the text, write \"unknown\".'",
+        "note": "Where it helps: before sending AI-drafted test reports, defect reports or weekly reports to team review. Caveats: the table is also AI-made, so it is not guaranteed correct. Always check the 'unknown' rows and the numbers that drive the conclusion against raw data yourself. Requiring the final reviewer's name on the document keeps accountability clear."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-05-howto-before-after-stats-test",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "データ分析"
+      ],
+      "prio": 1,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】制御仕様の変更前後で「差がある」と言えるかを、AIに検定方法の選び方から相談する：ばらつき・試行回数・効果量をセットで出させる",
+        "summary": "適合値の変更前後で横G応答や車速追従誤差の平均を比べるとき、平均の差だけでは「たまたま」か判断できません。AIには結果ではなく、まず方法を相談します。例文：「制御パラメータ変更前（A）と変更後（B）で、同じコース・同じドライバーで各8周走った。各周のヨーレートゲイン（周ごとの平均値）がCSVの列A、列Bにある。(1) この比較に向く検定（対応あり／なしのt検定、Wilcoxon検定など）と、その前提条件を説明し、(2) Pythonで平均・標準偏差・95%信頼区間・効果量（Cohen's d）・p値を出すコードを書き、(3) 試行回数8周で差を検出できる大きさの目安も示してください。」",
+        "note": "使いどころ：試験結果のレビュー会で「改善した」と言う前の確認や、追加試験の周回数を決めるとき。注意点：路面温度やタイヤ摩耗など周回順で変わる要因があると、検定の前提が崩れる。AIにその可能性も挙げさせ、AとBを交互に走るなどの計画上の対策と合わせて判断する。出したコードは、答えが分かっている小さなデータで先に検算する。"
+      },
+      "en": {
+        "title": "[How-to] Is the difference before and after a control change real? Ask AI to choose the statistical test first, and report spread, sample size and effect size together",
+        "summary": "When comparing average lateral-G response or speed-tracking error before and after a calibration change, the mean difference alone cannot tell you if it is chance. Ask the AI about method first, not results. Example prompt: 'Before (A) and after (B) a control parameter change, we drove 8 laps each on the same course with the same driver. Per-lap yaw-rate gain (lap mean) is in columns A and B of a CSV. (1) Explain which test fits (paired/unpaired t-test, Wilcoxon, etc.) and its assumptions; (2) write Python code for mean, standard deviation, 95% confidence interval, effect size (Cohen's d) and p-value; (3) estimate the size of difference detectable with 8 laps.'",
+        "note": "Where it helps: before claiming an improvement at a test review, or when deciding how many extra laps to run. Caveats: factors that drift with lap order, like track temperature or tire wear, break the test's assumptions; have the AI list them and combine with planning measures such as alternating A and B runs. Check the code first on small data with a known answer."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-05-howto-yearend-team-achievements",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】年末の振り返り：メンバーの週報1年分から、AIに「成果・数値・関係者」を月別の表に抜き出させ、評価面談の事実メモを作る",
+        "summary": "12月は1年の振り返りと評価面談の準備の時期です。記憶に頼ると直近の出来事に偏るため、週報やチャットの記録から事実を拾い直します。例文：「以下は〇〇さんの2026年1〜12月の週報です。(1) 月ごとに、完了した業務・成果物（文書名や試験名）・数値で示せる結果・関わった他部署を表にする、(2) 本人の工夫や判断が書かれている箇所を原文の日付付きで抜き出す、(3) 週報に書かれていないため確認が必要な点を最後に列挙する。評価や点数は付けないでください。」",
+        "note": "使いどころ：評価面談、来期目標の設定、異動時の引き継ぎ資料。注意点：人事評価に関わる情報は、社内で許可された環境（会社契約のAI）でのみ扱い、個人向け無料サービスには入れない。AIに評価そのものを決めさせない。抜き出しは日付付きにして、元の週報で裏取りする。"
+      },
+      "en": {
+        "title": "[How-to] Year-end review: have AI extract 'achievements, numbers and stakeholders' by month from a year of weekly reports to build a fact memo for appraisal meetings",
+        "summary": "December is time for year-end reviews and appraisal meetings. Memory favors recent events, so pull facts back out of weekly reports and chat logs. Example prompt: 'Below are X's weekly reports from January to December 2026. (1) For each month, tabulate completed work, deliverables (document or test names), quantifiable results and other departments involved; (2) quote passages showing their own initiative or decisions, with dates; (3) list at the end points that need confirming because the reports do not cover them. Do not assign ratings or scores.'",
+        "note": "Where it helps: appraisal meetings, setting next year's goals, handover documents for transfers. Caveats: handle HR-related information only in company-approved AI environments, never in personal free services. Do not let the AI decide the evaluation. Keep extracts dated and verify them against the original reports."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-05-tool-mistral-clipstral-embed",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "advanced",
+      "tags": [
+        "データ分析",
+        "画像・動画"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】Mistralの公開マルチモーダル埋め込み「Clipstral」：画像・動画・文章を同じベクトル空間に置き、文章で写真や動画を検索できる　12.4億パラメータ",
+        "summary": "Mistral AIが公開した「Mistral Multimodal Embed」（社内名Clipstral）は、画像・動画・テキストを共通のベクトル空間に変換する埋め込みモデル。画像のVision Transformer、動画エンコーダー、テキストモデルを組み合わせて計12.4億パラメータ。37種の評価で公開モデル14種と比べ、検索系タスクでは80億パラメータのQwen3-VL-Embeddingだけが上回り、英語以外の35言語でも英語と同程度の性能という。",
+        "note": "仕事での使いどころ：試験の車載カメラ動画や不具合写真の山から「雪道で横滑りしている場面」のように文章で探す社内検索の部品になる（構築には開発者が必要）。注意点：日本語が35言語に含まれるか、ライセンス条件、商用利用の可否は記事からは不明で要確認。"
+      },
+      "en": {
+        "title": "[Also worth a look] Mistral's open multimodal embedding model 'Clipstral': puts images, video and text in one vector space so you can search photos and videos with text; 1.24B parameters",
+        "summary": "Mistral AI's Mistral Multimodal Embed (internally Clipstral) is an open embedding model that maps images, video and text into a shared vector space. It combines a Vision Transformer, a video encoder and a text model for 1.24 billion parameters in total. In 37 tests against 14 open models, only the much larger 8-billion-parameter Qwen3-VL-Embedding scored higher on retrieval, and it reportedly matches its English performance in 35 other languages.",
+        "note": "Where it helps at work: a building block for internal search that finds scenes like 'sliding sideways on a snowy road' in piles of onboard test videos or defect photos using text (needs a developer to build). Caveats: whether Japanese is among the 35 languages, the license terms and commercial-use conditions are unclear from the article (needs checking)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tool-hitachi-hmax-knowledge",
+      "date": "2026-12-05",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "データ分析"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】日立「設計製造ナレッジプラットフォーム」（HMAX Industry）：部門ごとの設計・品質の知見を統合し生成AIで検索　実証で検索時間を1人月14時間削減",
+        "summary": "日立製作所は11月30日、製造業向けの「設計製造ナレッジプラットフォーム」の提供を始めた。部門ごとに分かれていたものづくりの知識を、統合オントロジー（用語と関係の体系）と生成AIで一元管理する。日立ハイテクの設計・品質保証業務での実証では、過去知見や関連文書の検索時間が1人あたり平均月14時間減り、過去の不具合事例の活用で不具合に伴う損失コストが約10%、製造部門の問い合わせ・不具合対応工数が約50%減ったとしている。",
+        "note": "仕事での使いどころ：過去の不具合事例や設計標準が部署ごとに散らばっている場合、社内で同種の仕組みを検討するときの比較対象になる。注意点：料金・導入期間・既存PLMとの連携条件は記事に記載なく要確認。効果の数値は日立グループ内の実証結果。"
+      },
+      "en": {
+        "title": "[Also worth a look] Hitachi's Design & Manufacturing Knowledge Platform (HMAX Industry): unifies design and quality know-how across departments with generative AI search; trial cut search time by 14 hours per person per month",
+        "summary": "On November 30 Hitachi launched its Design & Manufacturing Knowledge Platform for manufacturers. It manages manufacturing knowledge previously split across departments in one place using an integrated ontology (a system of terms and relations) and generative AI. In a trial at Hitachi High-Tech's design and quality assurance work, time spent searching past knowledge and documents fell by an average of 14 hours per person per month; using past defect cases cut defect-related loss costs by about 10% and manufacturing inquiry and defect-handling hours by about 50%.",
+        "note": "Where it helps at work: a benchmark when considering a similar in-house system for defect cases and design standards scattered across departments. Caveats: pricing, deployment time and integration with existing PLM are not stated (needs checking). The figures come from a trial within the Hitachi group."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html"
         }
       ]
     }
