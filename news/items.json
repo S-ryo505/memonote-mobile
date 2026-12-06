@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:52:24+09:00",
+ "updated": "2026-12-07T08:58:23+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13197,6 +13197,150 @@
     {
      "name": "Motor1",
      "url": "https://www.motor1.com/news/817756/kia-seltos-hybrid-pricing-powertrain/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-honda-ceo-shikama-nikkei",
+   "date": "2026-12-05",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "ホンダ次期社長に四竃真人取締役（49歳）と日経報道、三部社長は会長へ　12月中の取締役会で決定の見通し",
+    "summary": "日経新聞は12月5日付朝刊で、ソフトウエア定義車両（SDV）開発を率いてきた四竃真人取締役（49歳）が2027年4月1日付でホンダ社長に就く人事案を報じた。指名委員会が12月4日までにまとめた案では、三部敏宏社長は会長に就く方向で調整中とされる。正式決定は12月中の取締役会の予定で、現時点でホンダの公式発表ではない。",
+    "note": "出典はレスポンスの新聞報道まとめ（日経の報道を引用）で、ホンダの公式発表前の段階。社長交代の日付・会長人事は取締役会での正式決定を要確認。"
+   },
+   "en": {
+    "title": "Nikkei: Honda director Masato Shikama, 49, to become president; CEO Mibe expected to move to chairman, board decision due in December",
+    "summary": "Nikkei's 5 December morning edition reported a plan for Masato Shikama, 49, the director who has led Honda's software-defined vehicle (SDV) development, to become Honda's president on 1 April 2027. Under the plan compiled by the nomination committee by 4 December, President Toshihiro Mibe is reportedly set to become chairman. A formal decision is expected at a board meeting in December; Honda has not announced it officially.",
+    "note": "The source is Response's newspaper roundup quoting Nikkei, before any official Honda announcement. The effective date and the chairman appointment remain to be confirmed by the board decision."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/07/419864.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-nissan-formula-e-gen4-awd",
+   "date": "2026-12-06",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "日産、フォーミュラE第4世代「GEN4」車両を日本初公開　最高出力800HP・常時4WD",
+    "summary": "日産と日産モータースポーツ＆カスタマイズ（NMC）は12月6日、横浜のグローバル本社でフォーミュラE第4世代マシン「GEN4」と新カラーリングを日本で初めて公開した。最高出力は800HPで、駆動方式は常時4WDとなる。2027年シーズンは1月16日にメキシコシティで開幕し全21戦、最終戦は7月24〜25日の東京2連戦。",
+    "note": "前後2モーターの常時4WDでは、駆動・回生トルクを前後軸に配分できる。摩擦円で考えると各軸の最大伝達力は F_i ≤ μ·N_i（N_i：軸荷重）なので、加減速時の荷重移動 ΔN = m·a_x·h/L（h：重心高、L：ホイールベース）に合わせて前後配分比を F_f/F_r ≈ N_f/N_r に近づけると、両軸のタイヤ使用率を揃えられる。GEN4の前後モーター出力配分や制御仕様は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Nissan unveils its Formula E Gen4 car in Japan: 800 hp and permanent all-wheel drive",
+    "summary": "On 6 December, Nissan and Nissan Motorsports & Customizing (NMC) showed the fourth-generation Formula E 'Gen4' car and its new livery in Japan for the first time, at Nissan's global headquarters in Yokohama. The car produces up to 800 hp and uses permanent all-wheel drive. The 2027 season opens in Mexico City on 16 January with 21 races, ending with a Tokyo double-header on 24–25 July.",
+    "note": "With front and rear motors and permanent AWD, drive and regenerative torque can be split between the axles. On the friction circle each axle's maximum force is F_i ≤ μ·N_i (N_i: axle load), so matching the split F_f/F_r ≈ N_f/N_r to the load transfer ΔN = m·a_x·h/L (h: CG height, L: wheelbase) equalises tyre utilisation front and rear. The Gen4 front/rear motor power split and control details are not in the article — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2162231.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-buick-gl8-encasa-phev-738hp",
+   "date": "2026-12-05",
+   "kind": "flash",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ビュイック、中国で新型PHEVミニバン「GL8 ENCASA」受注開始　738hp・67kWh・800V、EV航続402km",
+    "summary": "ビュイックは広州モーターショーで、新型プラグインハイブリッドミニバン「GL8 ENCASA」の受注を始めた。GM中国の「Zhen Long Plug-in Hybrid MAX」システムに67kWh電池と800V電気系を組み合わせ、最高出力は738hp、EV走行距離は公称402km。電池残量が減ると小型ターボエンジンが作動し、総航続距離は1,420kmと報じられている。",
+    "note": "電費の目安：電費 = 電池容量 / EV航続 = 67kWh / 402km ≈ 16.7kWh/100km（使用可能容量=公称容量と仮定した仮定値。実際の使用可能容量は小さいため実電費はこれより良い）。402kmの試験モード（CLTC等）は記事に記載がなく要確認。800Vでは同電力 P = V·I に対し電流が400V比で半分になり、導体損失 I²R は1/4になる。エンジンが発電専用（シリーズ）か駆動にも直結するかは記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Buick opens orders for the new GL8 ENCASA PHEV minivan in China: 738 hp, 67 kWh, 800V, 402 km electric range",
+    "summary": "Buick opened orders for the new GL8 ENCASA plug-in hybrid minivan at Auto Guangzhou. It pairs GM China's 'Zhen Long Plug-in Hybrid MAX' system with a 67 kWh battery and an 800V electrical architecture, producing 738 hp with a claimed 402 km of electric-only range. When the battery runs low a compact turbocharged engine starts, and total range is reported at 1,420 km.",
+    "note": "Rough energy use: consumption = battery capacity / EV range = 67 kWh / 402 km ≈ 16.7 kWh/100 km (assumed value, treating usable capacity as equal to nominal; real usable capacity is smaller, so actual consumption is better). The test cycle behind 402 km (e.g. CLTC) is not stated — to be confirmed. At 800V the current for a given power P = V·I is half that at 400V, so conductor losses I²R drop to a quarter. Whether the engine only generates (series) or can also drive the wheels is not stated — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-06-byd-mohe-flash-charging-minus30c",
+   "date": "2026-12-06",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、中国最北端の黒竜江省漠河でフラッシュ充電所を稼働　約-30℃で20→97%を約12分",
+    "summary": "BYDは黒竜江省漠河（中国最北端）のフラッシュ充電ステーションの営業を始め、約-30℃の実環境で冬季急速充電試験を実施したと12月6日に公式Weiboで発表した。第2世代Blade Battery搭載車はSOC20%から97%まで約12分で充電し、常温時との差は約3分だったとしている。",
+    "note": "平均充電レート：C = ΔSOC / t = 0.77 / (12/60 h) ≈ 3.9C。常温（約9分と推定）では 0.77/0.15h ≈ 5.1C（推測）。低温では電解液の粘度上昇でイオン伝導度が下がり内部抵抗 R が増えるため、同電流での発熱 I²R も増え、リチウム析出を避けるには電池を予熱して受入電流を確保するのが一般的。BYDの予熱方式は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "BYD opens a flash-charging station in Mohe, China's northernmost town: 20→97% in about 12 minutes at around -30°C",
+    "summary": "BYD said on its official Weibo on 6 December that its flash-charging station in Mohe, Heilongjiang — China's northernmost — has begun operating, after winter fast-charging tests in real-world temperatures of nearly -30°C. Cars with the second-generation Blade Battery charged from 20% to 97% in about 12 minutes, roughly 3 minutes longer than at room temperature.",
+    "note": "Average charge rate: C = ΔSOC / t = 0.77 / (12/60 h) ≈ 3.9C. At room temperature (about 9 minutes, inferred) it would be 0.77/0.15 h ≈ 5.1C (estimate). In the cold, higher electrolyte viscosity lowers ionic conductivity and raises internal resistance R, increasing I²R heating at a given current; batteries are usually pre-heated to sustain charge acceptance without lithium plating. BYD's pre-heating method is not described — to be confirmed."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-geely-thailand-local-assembly-excise-35pct",
+   "date": "2026-12-05",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジーリー、タイで2027年後半から現地組立へ　タイは輸入完成車BEV/EREVの物品税を2027年1月から35%に引き上げ",
+    "summary": "ジーリーは11月30日、タイの輸入販売代理店トンブリ・ノイシュテルンと契約し、2027年後半からサムットプラカーン県で車両の現地組立を始める計画を明らかにした。背景には、タイ政府が完成車輸入（CBU）のBEVの物品税を10%から、EREVを15%から、いずれも35%に引き上げる決定（2027年1月1日施行）がある。組立先のTAAP工場は1979年からメルセデス・ベンツ車を組み立てている。",
+    "note": ""
+   },
+   "en": {
+    "title": "Geely to start local assembly in Thailand from H2 2027 as Thailand raises excise tax on imported BEVs/EREVs to 35% from January 2027",
+    "summary": "Geely signed an agreement on 30 November with its Thai importer and distributor Thonburi Neustern to begin assembling cars in Samut Prakan province from the second half of 2027. The move follows the Thai government's decision to raise the excise tax on completely built-up (CBU) imported BEVs from 10% and EREVs from 15% to a uniform 35%, effective 1 January 2027. The TAAP plant that will do the assembly has built Mercedes-Benz cars since 1979.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/05/thailand-geely-confirms-plans-for-local-assembly-operations/"
     }
    ]
   }
