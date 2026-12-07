@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:58:23+09:00",
+ "updated": "2026-12-08T08:59:12+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13341,6 +13341,134 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/05/thailand-geely-confirms-plans-for-local-assembly-operations/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-tesla-spacex-merger-talks-ended",
+   "date": "2026-12-07",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "テスラとスペースX、経営統合協議を打ち切り　企業価値算定で合意できず、テスラ株は寄り前に約10%下落",
+    "summary": "テスラは12月7日、SEC提出の8-K（Item 8.01）でスペースXとの経営統合交渉の終了を開示した。両社の特別委員会が企業価値を含む条件で折り合わなかったことが理由。テスラ株は寄り付き前に約10%下がり、時価総額で1,500億ドル超が失われた。前週末の時価総額はテスラ1.62兆ドル、スペースX1.79兆ドルで、成立していれば史上最大の合併だった。",
+    "note": "統合協議はマスク氏が10月の決算説明会で公表していたもの。AI・ロボット等への経営資源集約の狙いは報道ベース（読売・日経経由のResponse記事）。"
+   },
+   "en": {
+    "title": "Tesla and SpaceX call off merger talks after failing to agree on valuation; Tesla shares fall about 10% premarket",
+    "summary": "On 7 December Tesla disclosed in an 8-K filing (Item 8.01) that its merger talks with SpaceX have ended, after the two companies' special committees could not agree on terms including valuation. Tesla stock fell roughly 10% in premarket trading, wiping out more than $150 billion of market value. At last week's close Tesla was valued at $1.62 trillion and SpaceX at $1.79 trillion, so the deal would have been the largest corporate merger ever.",
+    "note": "Musk had disclosed the merger talks at the October earnings call. The aim of concentrating resources on AI, robotics and similar areas is based on press reports (Yomiuri/Nikkei via Response)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/817998/tesla-spacex-merger-dead-sec/"
+    },
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/08/419914.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-us-house-vote-chinese-car-ban-15yr",
+   "date": "2026-12-07",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "米下院、中国車を15年間締め出す「Connected Vehicle Security Act」を今週採決へ　米国内生産も禁止対象",
+    "summary": "米下院は12月7日の週に、中国系自動車メーカーによる米国での販売・輸入・現地生産を2027年1月1日から15年間禁じる法案（H.R. 8730）を採決する予定。12月1日付の58ページの修正版が対象で、修正不可・3分の2の賛成が必要な「規則の停止」手続きで審議され、可決後も上院の審議が残る。中国などに関係するコネクティビティや自動運転ソフト（AIモデルを含む）も2027年モデルイヤーの車両から禁止となる。",
+    "note": "現行の商務省コネクテッドカー規則（ソフト・ハード調達の制限）より範囲が広く、米国内工場での生産まで禁止する点が違い。上院の日程・成立見込みは要確認。法案提出者はMoreno・Slotkin上院議員、Moolenaar・Dingell下院議員（12月2日発表）。"
+   },
+   "en": {
+    "title": "US House to vote this week on the Connected Vehicle Security Act, a 15-year ban on Chinese cars that also covers US-built vehicles",
+    "summary": "The US House is scheduled to vote in the week of 7 December on H.R. 8730, which would bar Chinese automakers from selling, importing or building cars in the US for 15 years starting 1 January 2027. The floor text is a 58-page amended version dated 1 December, taken up under suspension of the rules, which allows no amendments and requires a two-thirds majority; the Senate would still have to act afterwards. Connectivity and self-driving software tied to those countries, including AI models, would also be banned from model year 2027 vehicles.",
+    "note": "It goes further than the existing Commerce Department connected-vehicle rule (which restricts software and hardware sourcing) by also banning production at US plants. The Senate schedule and the chances of enactment need to be confirmed. Sponsors are Sens. Moreno and Slotkin and Reps. Moolenaar and Dingell (announced 2 December)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-lges-cyberattack-production-halt",
+   "date": "2026-12-07",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "KR",
+   "tags": [
+    "電池",
+    "品質",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "LGエナジーソリューションにサイバー攻撃、世界の電池生産を停止　15拠点中7拠点が再開",
+    "summary": "LGエナジーソリューションは12月6日（日）早朝に社内システムへのサイバー攻撃を検知し、ITシステムを遮断したうえで世界の電池生産を止めた。韓国メディアによると、12月7日朝までに世界15拠点のうち7拠点が稼働を再開した。同社幹部は、ESS用電池だけで1日あたり約440億ウォン（約3,100万ユーロ）の売上減を見込むとしている。",
+    "note": "OEM側の影響は、セル在庫日数 ≒ セル在庫数 ÷ 日当たりセル消費数 で見積もれる。停止日数がこれを超えると車両生産に波及する（推測。各OEMの在庫水準とEV向けラインの再開状況は要確認）。"
+   },
+   "en": {
+    "title": "Cyberattack on LG Energy Solution halts its battery production worldwide; 7 of 15 sites back online",
+    "summary": "LG Energy Solution detected a cyberattack on its corporate systems early on Sunday 6 December, disconnected its IT systems and stopped battery production worldwide. According to South Korean media, 7 of its 15 global sites had resumed operations by Monday morning. A company executive said it expects a revenue loss of about 44 billion won (about €31 million) per day from ESS batteries alone.",
+    "note": "The impact on carmakers can be estimated as cell inventory days ≈ cell stock ÷ daily cell consumption; if the outage lasts longer than this, vehicle production is affected (speculation; each OEM's inventory and the restart status of EV cell lines need to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/07/cyberattack-on-lg-energy-solution-sees-battery-production-grind-to-a-halt/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-mercedes-germany-7bn-plants-unpaid-hours",
+   "date": "2026-12-07",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "メルセデス、独国内工場に70億ユーロ超を投資し全工場を維持　代わりに従業員は週2.5時間の無給労働増",
+    "summary": "メルセデス・ベンツは中央労使協議会、IGメタル、南西金属産業使用者団体と、ドイツ国内の生産拠点に関する労働協約「投資と雇用」で合意した。組立・部品工場に70億ユーロ超を投資し、メルセデス・ベンツAGの国内全工場を維持する。従業員は週2.5時間を追加で無給で働き、T-ZUG Aは2027年から比例減額、T-ZUG Bは2027年1月1日に廃止され、措置は最長2031年12月31日まで続く。",
+    "note": "時間当たり人件費の削減率 ≈ 2.5 ÷ (h₀ + 2.5)。h₀=35時間と置くと約6.7%（h₀は仮定値、実際の協約労働時間は要確認）。T-ZUG減額分は別途上乗せされる。経営側の目標は年8億ユーロ削減（Handelsblatt報道）。"
+   },
+   "en": {
+    "title": "Mercedes to invest over €7 billion in German plants and keep them all open, in exchange for 2.5 extra unpaid hours per week",
+    "summary": "Mercedes-Benz reached a collective agreement titled 'Investment and Employment' with its General Works Council, IG Metall and Südwestmetall covering its German production sites. It will invest more than €7 billion in German assembly and component plants and keep all Mercedes-Benz AG plants in Germany. In return, employees will work 2.5 additional hours per week without pay, the T-ZUG A supplement will be reduced proportionally from 2027 and T-ZUG B will be abolished on 1 January 2027, with the measures lasting until 31 December 2031 at the latest.",
+    "note": "Hourly labour-cost reduction ≈ 2.5 ÷ (h₀ + 2.5). Taking h₀ = 35 hours gives about 6.7% (h₀ is an assumed value; the actual contractual hours need to be confirmed). The T-ZUG cuts come on top of this. Management was targeting annual savings of €800 million (per Handelsblatt)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/07/mercedes-pledges-billions-to-german-plants/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817946/mercedes-employees-longer-hours-same-pay/"
     }
    ]
   }
