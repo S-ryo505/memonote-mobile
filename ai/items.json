@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:15:00+09:00",
+  "updated": "2026-12-07T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10232,6 +10232,79 @@
         {
           "name": "ITmedia AI+",
           "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-openai-anthropic-crypto-joint-statement",
+      "date": "2026-12-06",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAIとAnthropicが共同声明　未公開モデルのテスト中にネット暗号の一部に弱点を発見し米政府に報告、自社のPQC移行を2027年上半期に前倒し",
+        "summary": "両社は12月5日（米国時間）、それぞれの研究者が未公開AIモデルのテスト中に、インターネットで使われている暗号技術の一部に弱点を見つけ、米政府に報告していたと公表した。NSAが12月2日に耐量子暗号（PQC）への早期移行を勧告した際に触れた発見がこれにあたり、NISTのPQC標準は影響を受けないとしている。両社は自社システムのPQC移行完了を「数年先」から2027年上半期に早め、重要システムはそれより前に終えるとした。",
+        "note": "仕事での使いどころ：社内システムや車載・コネクテッド系の暗号移行計画を見直す際の根拠資料になる（12月4日掲載のNSA・CISA勧告と合わせて確認）。注意点：どの暗号方式に弱点があるかは公表されておらず要確認。両社は「差し迫った脅威ではない」としている。影響範囲を推測で判断せず、情報セキュリティ部門の公式見解を待つのが安全。"
+      },
+      "en": {
+        "title": "OpenAI and Anthropic issue joint statement: unreleased models found weaknesses in some internet cryptography, reported to the US government; both move their own PQC migration up to the first half of 2027",
+        "summary": "On December 5 (US time), the two companies said their researchers, while testing unreleased AI models, separately found weaknesses in parts of the cryptography used on the internet and reported them to the US government. These are the discoveries the NSA referred to when it urged a faster move to post-quantum cryptography (PQC) on December 2, and the companies say NIST's PQC standards are not affected. Both have moved completion of their own PQC migration from \"several years out\" to the first half of 2027, with critical systems finishing earlier.",
+        "note": "Where it helps at work: useful as a reference when reviewing encryption migration plans for internal IT or connected-vehicle systems (read together with the NSA/CISA guidance listed on December 4). Caution: which algorithms are affected has not been disclosed (to be confirmed). The companies say it is not an immediate threat; rather than guessing the impact, wait for your information security team's official position."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-doordash-ai-assisted-breach",
+      "date": "2026-12-06",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "DoorDash、AIツールを使った攻撃で米・加・豪・NZの利用者データが流出したと公表　氏名・メール・配送先住所、決済情報は対象外",
+        "summary": "米フードデリバリーのDoorDashは、攻撃者がAIツールを使って米国・カナダ・オーストラリア・ニュージーランドの利用者データにアクセスしたと公表した。流出したのは氏名、メールアドレス、配送先住所で、決済情報は含まれないとしている。攻撃者は10月22日から11月25日まで同社のシステムを探っており、同社は11月に攻撃を見つけて遮断し、脆弱性を修正した。",
+        "note": "仕事での使いどころ：AIで攻撃の探索が速くなる前提で、外部公開システムの脆弱性診断の頻度を見直す議論の材料になる。DoorDashは対策として自社でもAIによる脆弱性探索を広げるとしている。注意点：どのAIツールがどう使われたか、影響人数は要約に記載がなく要確認。"
+      },
+      "en": {
+        "title": "DoorDash says attackers used AI tools to access user data in the US, Canada, Australia and New Zealand; names, emails and delivery addresses exposed, payment data not affected",
+        "summary": "Food-delivery company DoorDash disclosed that attackers used AI tools to access user data in the US, Canada, Australia and New Zealand. Names, email addresses and delivery addresses were exposed, while payment data was not, the company says. The attackers probed its systems from October 22 to November 25; DoorDash found the attack in November, cut off the access and patched the vulnerability.",
+        "note": "Where it helps at work: a data point for discussing whether to scan internet-facing systems more often, assuming AI speeds up attackers' probing. DoorDash says it will expand its own AI-driven vulnerability hunting in response. Caution: which AI tools were used and how many users were affected are not in the summary (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
         }
       ]
     }
