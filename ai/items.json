@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:05:00+09:00",
+  "updated": "2026-12-08T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10305,6 +10305,94 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-interoperable-context-agents",
+      "date": "2026-12-08",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "エージェント",
+        "仕事で使える"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "OpenAI・Nvidia・Microsoft・Notion、AIエージェント間でスキルやプラグインを共有する「Interoperable Context」標準の採用を表明",
+        "summary": "OpenAI、Nvidia、Microsoft、Notionの4社が、異なるプラットフォームのAIエージェントをつなぐ取り組みを支持すると12月7日（米国時間）に発表した。各社は既存・新規の「Interoperable Context」標準を採用し、スキル、プラグイン、指示（インストラクション）を別のエージェント間で共有できるようにするとしている。最初の報道はBloombergで、The Vergeが続報した。",
+        "note": "仕事での使いどころ：社内で作ったプロンプト集やエージェント用スキルを、将来ChatGPT・Copilotなど複数ツールで使い回せる可能性があり、ツール選定時に「標準対応の有無」を確認項目に加える材料になる。注意点：標準の仕様、対応時期、Google・Anthropicが参加するかは要約に記載がなく要確認。"
+      },
+      "en": {
+        "title": "OpenAI, Nvidia, Microsoft and Notion commit to 'Interoperable Context' standards for sharing skills and plugins across AI agents",
+        "summary": "OpenAI, Nvidia, Microsoft and Notion announced on December 7 (US time) that they back an initiative to connect AI agents across platforms. The companies commit to adopting new and existing 'Interoperable Context' standards so that skills, plugins and instructions can be shared between different AI agents. Bloomberg reported it first, followed by The Verge.",
+        "note": "Where it helps at work: in-house prompt libraries and agent skills might become reusable across tools such as ChatGPT and Copilot, so 'supports the standard' can become a checklist item when choosing tools. Caution: the spec details, timing, and whether Google or Anthropic will join are not in the summary (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-nsa-ai-crypto-research-limits",
+      "date": "2026-12-08",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制",
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "米NSA、暗号解読につながりうるAI研究の制限を検討　米政府はAI各社に作業の一時停止を要請と報道",
+        "summary": "Anthropic、OpenAI、Googleが暗号を破りうる数学的手法で想定より速い進展を報告したことを受け、米国家安全保障局（NSA）がAIを使った暗号研究の制限を検討しているとThe Decoderが報じた。Axiosによると、米政府と主要AI企業は夏から非公開で協議しており、政府は各社に作業の一時停止を求めたが、全社が従ったかは不明。OpenAIとAnthropicの共同声明では、差し迫った脅威はなく、耐量子暗号の標準には影響しないとしている。",
+        "note": "仕事での使いどころ：12月6日に掲載した共同声明の続報。車載通信やOTA更新で使う暗号の耐量子化計画を、社内の情報セキュリティ部門と確認する際の背景情報になる。注意点：制限の内容・時期は未決定で、報道ベースの情報（要確認）。"
+      },
+      "en": {
+        "title": "NSA weighs limits on AI research that could help break encryption; US government reportedly asked AI labs to pause the work",
+        "summary": "After Anthropic, OpenAI and Google reported unexpectedly fast progress on mathematical methods that could break encryption, the US National Security Agency is considering restrictions on AI-assisted cryptography research, The Decoder reports. According to Axios, the government and leading AI labs have held confidential talks since the summer, and the government asked the labs to pause the work, though it is unclear whether all did. OpenAI and Anthropic's joint statement says there is no immediate threat and quantum-resistant standards are not affected.",
+        "note": "Where it helps at work: a follow-up to the joint statement covered on December 6. Useful background when checking plans to move in-vehicle communication and OTA update encryption to quantum-resistant schemes with your information security team. Caution: the scope and timing of any restrictions are undecided, and this is based on press reports (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-arena-200usd-sub-tasks",
+      "date": "2026-12-08",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "料金",
+        "モデル",
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "月200ドル級AIサブスクの処理件数を試算、Google AI Ultraが最多　Gemini 4 NeonはGPT-6.2 Astraの約4倍、Claude Fable 5.2の約26倍",
+        "summary": "米Arena Intelligenceは米SemiAnalysisと協力し、ベンチマーク「Agent Arena Index」のスコアと実際のセッションでのタスク1件当たりコストを使って、Claude Ultra、ChatGPT Pro 200、Google AI Ultra（いずれも200ドル、約3万2000円クラス）の範囲内で処理できるタスク数を試算した。最先端モデルではGemini 4 Neon、日常タスク向けではGemini 4 Hydrogenが最も多くのタスクをこなせた。Neonはベンチマーク2位で、処理件数はGPT-6.2 Astraの約4倍、Claude Fable 5.2の約26倍としている。",
+        "note": "仕事での使いどころ：部内で上位プランを契約する際、性能だけでなく「定額内で何件処理できるか」を比較する観点の参考になる。注意点：1社の試算で、タスクの種類や利用上限の条件で結果は変わる（推測）。日本での価格・条件は要確認。"
+      },
+      "en": {
+        "title": "Estimate of how many tasks $200-tier AI subscriptions can handle puts Google AI Ultra on top; Gemini 4 Neon does about 4x GPT-6.2 Astra and about 26x Claude Fable 5.2",
+        "summary": "US-based Arena Intelligence, working with SemiAnalysis, used scores from its 'Agent Arena Index' benchmark and per-task costs from real user sessions to estimate how many tasks fit within Claude Ultra, ChatGPT Pro 200 and Google AI Ultra (all in the $200, roughly 32,000 yen, tier). Gemini 4 Neon handled the most tasks among frontier models, and Gemini 4 Hydrogen among everyday models. Neon ranks second on the benchmark and handles about 4 times as many tasks as GPT-6.2 Astra and about 26 times as many as Claude Fable 5.2, the company says.",
+        "note": "Where it helps at work: when buying top-tier plans for a team, it suggests comparing not just performance but how many tasks the flat fee covers. Caution: this is one company's estimate, and results will vary with task types and usage-limit conditions (speculation). Pricing and terms in Japan are to be confirmed."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/"
         }
       ]
     }
