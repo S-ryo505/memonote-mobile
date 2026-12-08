@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:59:12+09:00",
+ "updated": "2026-12-09T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13469,6 +13469,133 @@
     {
      "name": "Motor1",
      "url": "https://www.motor1.com/news/817946/mercedes-employees-longer-hours-same-pay/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-audi-12500-job-cuts-us-plant-approved",
+   "date": "2026-12-08",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "アウディ、独国内で最大1万2,500人の追加削減と基本給20%減を提示と報道　監査役会は米国工場を全会一致で承認",
+    "summary": "IGメタルと労使協議会によると、アウディ経営陣はインゴルシュタットの従業員集会で緊縮策を示し、ドイツ国内で最大1万2,500人分の雇用が新たに対象となる。2025年合意済みの最大7,500人と合わせると計約2万人で、基本給20%減、業績連動賞与10%減、昇給停止、最大20%の労働時間短縮、2031年までの国内新規採用停止も含まれる。同じ日にアウディ監査役会は約40億ドルの米国SUV組立工場（ジョージア州）を全会一致で承認した。",
+    "note": "人件費削減の概算：基本給20%減と労働時間20%減が同時適用なら時間当たり単価は(0.8)/(0.8)=1.0で不変、総額は0.8倍（推測・適用範囲は要確認）。数値は労組側の説明で、会社側の確定値ではない。"
+   },
+   "en": {
+    "title": "Audi reportedly proposes up to 12,500 more German job cuts and a 20% base-pay cut; supervisory board unanimously approves US plant",
+    "summary": "According to IG Metall and the works council, Audi management presented an austerity programme at a works meeting in Ingolstadt that puts up to 12,500 additional jobs in Germany at risk. Together with the up to 7,500 cuts agreed in 2025, that totals about 20,000, and the plan also includes a 20% cut in base pay, a 10% cut in performance bonuses, a wage-increase freeze, working-hour reductions of up to 20%, and no new hiring in Germany until 2031. On the same day, Audi's supervisory board unanimously approved a roughly $4 billion US SUV assembly plant in Georgia.",
+    "note": "Rough labour-cost estimate: if a 20% base-pay cut and a 20% hours cut applied together, the hourly rate would stay at 0.8/0.8 = 1.0 while total pay would fall to 0.8× (speculation; scope of application needs confirmation). Figures come from the union side, not confirmed company numbers."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/08/operation-clear-cut-works-council-hits-back-at-audis-cost-cutting-drive/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818045/audi-job-cuts-lower-wages/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2339676/audi-approves-us-plant/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-tsmc-samsung-halt-china-auto-chips",
+   "date": "2026-12-08",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "TSMCとサムスン、米輸出規制強化を受け中国自動車メーカー向けチップ案件の一部を停止と報道",
+    "summary": "米国の輸出規制強化を受け、TSMCとサムスンが中国の自動車向け半導体プロジェクトの一部を止めたと報じられた。対象には開発中の新規チップに加え、テープアウト・パッケージング・テスト段階に入っていた製品も含まれる。一部の中国メーカーは、NVIDIAやQualcomm、または承認済みの国内サプライヤーのチップへ切り替える可否の検討を始めた。",
+    "note": "影響を受けやすいのは自社設計のADAS/中央計算機SoC（推測）。テープアウト後の切替はソフト移植・再認証が必要で、量産計画への影響期間は要確認。対象となる規制条文・閾値は記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "TSMC and Samsung reportedly halt some Chinese automotive chip projects as US tightens export controls",
+    "summary": "Following tighter US export controls, TSMC and Samsung have reportedly stopped some automotive chip projects for Chinese customers. The affected work includes new chips still in development as well as products already in tape-out, packaging or testing. Some Chinese automakers have started assessing whether they can switch to chips from Nvidia, Qualcomm or approved domestic suppliers.",
+    "note": "In-house ADAS / central-compute SoCs are likely the most exposed (speculation). Switching after tape-out requires software porting and re-qualification; the impact on production timelines needs confirmation. The specific regulation and thresholds are not stated in the article (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-amg-c53-electric-671hp",
+   "date": "2026-12-08",
+   "kind": "flash",
+   "cat": "new",
+   "region": "Global",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "メルセデスAMG「C53 Electric」発表　2モーター671hp・797lb-ft、0-60mph 3.1秒、WLTP航続666km",
+    "summary": "メルセデスAMGは電動Cクラスの高性能版「C53 Electric」を公開した。2モーターで合計671hp（約500kW）・797lb-ft（約1,081Nm）を発生し、0-60mph加速は推定3.1秒、最高速は仕様により155mph。WLTP航続は413マイル（666km）で、米国では2028年モデルとして2027年後半に発売、AMG直6風の音と疑似変速も備える。",
+    "note": "平均加速度 a ≈ Δv/t = 26.8 m/s ÷ 3.1 s ≈ 8.6 m/s² ≈ 0.88 g。全輪駆動で路面μ≈1.0なら上限は約1gなので、発進域はトルクではなくタイヤ摩擦で制限され、トラクション制御の比重が大きい（推測）。前後モーター配置・トルク配分は記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Mercedes-AMG reveals C53 Electric: two motors, 671 hp and 797 lb-ft, 0-60 mph in 3.1 s, 666 km WLTP range",
+    "summary": "Mercedes-AMG has unveiled the C53 Electric, a performance version of the electric C-Class. Two motors deliver a combined 671 hp (about 500 kW) and 797 lb-ft (about 1,081 Nm), with an estimated 0-60 mph time of 3.1 seconds and a top speed of 155 mph when suitably equipped. It is rated at 413 miles (666 km) WLTP and goes on sale in the US in the second half of 2027 as a 2028 model, with simulated AMG six-cylinder sound and fake gearshifts.",
+    "note": "Average acceleration a ≈ Δv/t = 26.8 m/s ÷ 3.1 s ≈ 8.6 m/s² ≈ 0.88 g. With AWD and road μ ≈ 1.0 the ceiling is about 1 g, so launch is limited by tyre friction rather than torque, making traction control critical (speculation). Motor layout and front/rear torque split are not given in the articles (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/818128/c53-amg-launch-ev-sedan/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-accenture-iav-70pct-vw",
+   "date": "2026-12-08",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "アクセンチュア、VW傘下のエンジニアリング会社IAVの株式70%取得で合意　VWは30%の少数株主に",
+    "summary": "VWグループとアクセンチュアは、独エンジニアリング会社IAVの株式70%をアクセンチュアが取得し合弁会社を主導することで合意した。VWは30%を保有し続ける。合弁はSDV/ソフトウェア定義製品（SDP）開発を軸に、自動車以外に航空宇宙・産業機器・エネルギー・防衛へも顧客を広げる計画で、対象市場はアクセンチュアの委託調査で2026年698億ドル、2030年1,058億ドル（年11.0%成長）とされる。",
+    "note": "成長率の検算：698×(1.11)^4 ≈ 1,060億ドルで記事の1,058億ドルとほぼ一致。IAVはパワートレイン・制御開発の受託大手であり、VW以外のOEMとの取引条件への影響は要確認。"
+   },
+   "en": {
+    "title": "Accenture agrees to take 70% of VW's engineering firm IAV; Volkswagen keeps a 30% minority stake",
+    "summary": "Volkswagen Group and Accenture have agreed that Accenture will acquire 70% of German engineering company IAV and lead the joint venture, with VW retaining 30%. The JV will focus on software-defined vehicle and software-defined product (SDP) development and plans to extend beyond automotive to aerospace, industrial equipment, energy and defence customers. An Accenture-commissioned study puts the target market at $69.8 billion in 2026, growing 11.0% a year to $105.8 billion in 2030.",
+    "note": "Growth check: 69.8 × 1.11^4 ≈ $106.0 billion, consistent with the stated $105.8 billion. IAV is a major contract developer of powertrain and control systems; the effect on its work for non-VW OEMs needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/08/419946.html"
     }
    ]
   }
