@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:05:00+09:00",
+ "updated": "2026-12-10T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13596,6 +13596,131 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/08/419946.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-lucid-midsize-atlas-drive-unit",
+   "date": "2026-12-09",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "US",
+   "tags": [
+    "PT",
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "Lucid、中型EV用「Midsize」プラットフォームと駆動ユニット「Atlas」を公開　800V超・LFP/NMC両対応、5万ドル未満",
+    "summary": "Lucidは12月8日、中型車「Cosmos」「Earth」の基盤となるMidsizeアーキテクチャと新駆動ユニット群Atlasを明らかにした。システム電圧は800V超の見込みで、パワートレインは重量23%減、電池はNMCとLFPの両方を搭載できる設計とされる。両車は2027年前半に公開（electriveは第1四半期と報道）、Cosmosの量産は2027年後半で、価格は5万ドル（約4.6万ユーロ）未満から。",
+    "note": "高電圧化の効果：充電電力 P = V·I より、P=250kW（仮定値）なら400Vで625A、800Vで約313A。ケーブル・端子の損失は P_loss = I²R なので、同じ抵抗なら損失は1/4、または同じ損失なら導体断面を小さくでき、軽量化に寄与する。LFP/NMC両対応は、LFPはセル電圧が低く（約3.2V対約3.7V、一般値）同じ800V系でも直列セル数が増えるため、パック設計の共通化方法は要確認。電池容量・航続距離・モーター配置は記事に記載なし。"
+   },
+   "en": {
+    "title": "Lucid reveals 'Midsize' platform and 'Atlas' drive units for mid-size EVs: above 800 V, LFP or NMC, under $50,000",
+    "summary": "On December 8, Lucid revealed its Midsize architecture and a new family of Atlas drive units, which underpin the upcoming Cosmos and Earth models. System voltage is expected to exceed 800 V, the powertrain is 23% lighter, and the platform is designed to take either NMC or LFP cells. Both cars will be unveiled in the first half of 2027 (electrive says Q1), Cosmos production starts in the second half of 2027, and prices will start below $50,000 (about €46,000).",
+    "note": "Why higher voltage helps: from P = V·I, a 250 kW charge (assumed value) needs 625 A at 400 V but only about 313 A at 800 V. Cable and connector loss is P_loss = I²R, so with the same resistance the loss drops to a quarter, or the conductor cross-section can shrink for the same loss, saving weight. LFP cells have a lower nominal voltage than NMC (about 3.2 V vs 3.7 V, typical values), so an 800 V pack needs more cells in series; how Lucid shares one pack design across both chemistries needs confirmation. Battery capacity, range and motor layout were not disclosed."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/09/lucid-unveils-architecture-and-powertrain-for-mid-size-models/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818146/lucid-atlas-affordable-evs/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/818131/lucid-cosmos-earth-midsize-platform-battery-motors-details/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-nhtsa-closes-tesla-unintended-accel",
+   "date": "2026-12-09",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "品質",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "NHTSA、テスラ約220万台の「意図しない加速」申し立てを根拠なしとして調査終了",
+    "summary": "NHTSAの欠陥調査局（ODI）は、2023年6月29日に請願を受けて開始した、テスラ車が電子系の不具合で急加速するという申し立ての分析を終了した。対象は2013〜2023年式モデルS、2017〜2023年式モデル3、2019〜2023年式モデルY、2015〜2023年式モデルXの推定約220万台。米国で336件（衝突250件、負傷94人、死亡3人）が報告されていたが、NHTSAは電子系不具合とする請願の主張に根拠がないと判断した。",
+    "note": "一般にEVの駆動トルク指令は、アクセルペダル位置センサー（APPS）を2系統で持ち、両信号の差が閾値を超えたらトルクを制限する冗長設計が用いられる（一般論、テスラ固有の仕様は要確認）。また、ブレーキ信号とアクセル信号が同時に入った場合に駆動トルクを抑える「ブレーキオーバーライド」が米国で普及している。NHTSAが事故原因をどう結論づけたか（ペダル踏み間違い等）は記事の抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "NHTSA closes probe into 'unintended acceleration' claims covering about 2.2 million Teslas, finding no basis",
+    "summary": "NHTSA's Office of Defects Investigation has closed its analysis of claims that an electronics flaw could make Tesla vehicles suddenly accelerate, opened after a petition on June 29, 2023. The review covered an estimated 2.2 million vehicles: 2013-2023 Model S, 2017-2023 Model 3, 2019-2023 Model Y and 2015-2023 Model X. There were 336 reported incidents in the US, including 250 crashes, 94 injuries and three deaths, but NHTSA found no basis for the petition's claim of an electronic defect.",
+    "note": "EV torque requests are generally built on dual-channel accelerator pedal position sensors (APPS), with torque limited if the two signals disagree beyond a threshold (general practice; Tesla's specific design needs confirmation). Brake override, which cuts drive torque when brake and accelerator inputs arrive together, is also widespread in the US. What NHTSA concluded caused the incidents (e.g., pedal misapplication) is not in the article excerpts and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2340765/tesla-nhtsa-unintended-acceleration/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-vw-sprint-bonus-50000-eur",
+   "date": "2026-12-09",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "VW、早期退職の上乗せ「スプリントボーナス」最大5万ユーロ　2027年2月末までの合意が条件",
+    "summary": "フォルクスワーゲンAGは現在進めている構造改革の一環として、既存の退職パッケージに加えて最大5万ユーロ（約5.43万ドル、税引前）を支給する制度を始めた。満額の対象は2027年2月28日までに退職合意した従業員で、それ以降は最大2.5万ユーロに半減し、制度全体は2027年6月30日に終了する。",
+    "note": ""
+   },
+   "en": {
+    "title": "VW offers a 'sprint bonus' of up to €50,000 for leaving, for deals signed by end of February 2027",
+    "summary": "As part of its ongoing restructuring, Volkswagen AG is offering up to €50,000 (about $54,300) gross on top of existing termination packages. The full amount goes to employees who agree to a termination deal by February 28, 2027; after that it falls to up to €25,000, and the programme closes entirely on June 30, 2027.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818169/volkswagen-ag-sprint-bonus-program/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-mazda-cx50-hybrid-2027-236hp",
+   "date": "2026-12-09",
+   "kind": "flash",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "マツダ、2027年型CX-50ハイブリッドを17hp向上の236hpに　オフロード仕様「Meridian Edition」追加",
+    "summary": "マツダは米国向け2027年型CX-50ハイブリッドの出力を219hpから236hpへ17hp引き上げ、新グレード「Hybrid Meridian Edition」を追加した。パワートレインはトヨタ由来で、2.5L自然吸気直4エンジンに3つの電気モーターと電池を組み合わせる。外観の大きな変更はない。",
+    "note": "モーター3基の構成は、トヨタ系の動力分割式HV（遊星歯車でエンジン・発電機MG1・駆動用MG2を結合）に後輪用モーターを加えた電気式4WDと推測される（記事抜粋には配置の記載なし、要確認）。遊星歯車の回転数関係は (1+ρ)·ω_c = ω_r + ρ·ω_s（ω_c:キャリア=エンジン、ω_s:サン=MG1、ω_r:リング=MG2/出力、ρ=Zs/Zr 歯数比）で、MG1回転数でエンジン回転数を車速と独立に制御できる。出力向上率は 17/219 ≈ 7.8%。"
+   },
+   "en": {
+    "title": "Mazda raises 2027 CX-50 Hybrid output by 17 hp to 236 hp and adds an off-road 'Meridian Edition'",
+    "summary": "Mazda has raised the output of the US-market 2027 CX-50 Hybrid from 219 hp to 236 hp, a gain of 17 hp, and added a new Hybrid Meridian Edition trim. The Toyota-derived powertrain pairs a naturally aspirated 2.5-litre four-cylinder engine with three electric motors and a battery pack. There are no major exterior changes.",
+    "note": "The three-motor layout is presumably Toyota's power-split hybrid (a planetary gear linking the engine, generator MG1 and traction motor MG2) plus a rear-axle motor for electric AWD (speculation; the excerpts do not describe the layout). The planetary speed relation is (1+ρ)·ω_c = ω_r + ρ·ω_s (ω_c: carrier = engine, ω_s: sun = MG1, ω_r: ring = MG2/output, ρ = Zs/Zr tooth ratio), so MG1 speed sets engine speed independently of road speed. The output gain is 17/219 ≈ 7.8%."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818185/2027-mazda-cx50-specs-price/"
     }
    ]
   }
