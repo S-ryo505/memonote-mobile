@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:05:00+09:00",
+  "updated": "2026-12-09T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10393,6 +10393,116 @@
         {
           "name": "ITmedia AI+",
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-anthropic-claude-cryptanalysis-ban",
+      "date": "2026-12-09",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "規制",
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "Anthropic、Claudeでの暗号解読研究を利用規約で禁止　Opus 5.5・Fable 5.2・Mythos 5.2で保護措置を開始",
+        "summary": "Anthropicは12月8日（米国時間）に利用規約を改定し、広く使われる暗号を破る手法の新規開発・改良や、暗号の安全性の前提となる数学問題の解決にClaudeを使うことを禁止した。拡大した保護措置はClaude Opus 5.5、Fable 5.2、Mythos 5.2で既に動いており、Cyber Verification Program参加者を含む全顧客が対象。Opusで影響を受けるのは全セッションの0.006％未満の見込みとしている。",
+        "note": "仕事での使いどころ：アプリへの暗号機能の組み込み、既存の暗号コードのバグ修正、暗号以外の量子アルゴリズムの作業は引き続き認められる（The Decoder報道）。注意点：暗号と重なる整数論などの数学研究が誤ってブロックされる可能性を同社自身が認めている。社内のセキュリティ評価・鍵管理関連の作業で拒否が出た場合の代替手段は要確認。"
+      },
+      "en": {
+        "title": "Anthropic bans using Claude for cryptanalysis research; safeguards live on Opus 5.5, Fable 5.2 and Mythos 5.2",
+        "summary": "On December 8 (US time), Anthropic updated its usage policy to prohibit using Claude to develop new or improved methods for breaking widely used encryption, or to solve the mathematical problems that encryption security relies on. The expanded safeguards are already active on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including Cyber Verification Program members. Anthropic expects fewer than 0.006% of Opus sessions to be affected.",
+        "note": "Where it helps at work: adding encryption to apps, fixing bugs in existing cryptographic code, and non-cryptographic quantum algorithm work remain allowed (per The Decoder). Caution: Anthropic admits some math research that overlaps with cryptography, such as number theory, may be blocked by mistake. Fallback options if in-house security or key-management tasks get refused are to be confirmed."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-microsoft-ai-safety-whitepaper",
+      "date": "2026-12-09",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "規制",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Microsoft、65ページの白書「AI Safety Can't Wait」で最先端AIの公開前政府審査を提言　2027年上半期の法制化を米議会に要請",
+        "summary": "Microsoftは12月8日（米国時間）、AI安全性に関する65ページの白書を公開し、米連邦議会に2027年上半期中の超党派の包括的AI安全法成立を求めた。提言は5項目で、最先端モデルの公開前の政府評価義務化、暗号解読目的のAI民間利用の制限、自律的な自己改良の禁止などを含む。The Vergeによると、高リスク機能へのアクセスでクラウド事業者に本人確認（KYC）を課すことや、政府機関がリスク評価中に特定の活動を停止させる権限も挙げている。",
+        "note": "仕事での使いどころ：米国で規制が具体化した場合、クラウド経由で使う高性能モデルの利用時に本人確認や用途申告が求められる可能性があり、海外拠点を含むAI利用規程の見直し時期の目安になる。注意点：あくまで一企業の提言で、特定法案への支持は限定的（The Verge）。成立の見通しは未確定で要確認。"
+      },
+      "en": {
+        "title": "Microsoft's 65-page white paper 'AI Safety Can't Wait' calls for pre-release government review of frontier AI and a law by mid-2027",
+        "summary": "On December 8 (US time), Microsoft published a 65-page AI safety white paper urging the US Congress to pass a bipartisan, comprehensive AI safety law in the first half of 2027. Its five recommendations include mandatory government evaluation of frontier models before release, limits on private use of AI for code-breaking, and a ban on autonomous self-improvement. According to The Verge, it also proposes know-your-customer (KYC) rules for cloud providers offering high-risk model capabilities and giving a government authority power to halt certain activities while risks are evaluated.",
+        "note": "Where it helps at work: if US rules take shape, using powerful cloud-hosted models may require identity checks or declared use cases, which is a useful timeline marker for revising AI usage policies, including at overseas sites. Caution: this is one company's proposal and it largely stops short of backing specific bills (The Verge). Whether a law will pass is uncertain (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-google-nano-banana-3",
+      "date": "2026-12-09",
+      "kind": "flash",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "画像・動画",
+        "モデル",
+        "資料作成",
+        "仕事で使える"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Google、画像モデル「Nano Banana 3」を公開　画像を3〜6レイヤーに分解、透過PNG・編集可能なSVG出力に対応",
+        "summary": "Googleは12月8日（米国時間）、画像生成・編集モデル「Nano Banana 3」を公開し、Geminiアプリや検索などで世界展開を始めた。画像を3〜6枚のレイヤーに分解でき、透過背景（RGBA PNG）や編集可能なSVGを出力し、標準1K・ネイティブ2K・8Kへのアップスケールに対応する。料金は据え置きで、Google AI Pro／Ultra契約者はDocs、Slides、Driveでも使える。",
+        "note": "仕事での使いどころ：資料用の図やアイコンを透過背景・SVGで作れば、PowerPointやSlidesに貼ってから色や文字を直せる。オブジェクト単位で色（HEX指定）やフォントを変更できる。注意点：生成画像にはすべてSynthIDの透かしが入る。Geminiアプリと検索での利用は18歳以上が対象。社外公開物への利用可否は社内規程を要確認。"
+      },
+      "en": {
+        "title": "Google releases Nano Banana 3 image model: splits images into 3-6 layers, exports transparent PNG and editable SVG",
+        "summary": "On December 8 (US time), Google released Nano Banana 3, an image generation and editing model, rolling it out globally in the Gemini app, Search and other services. It can split an image into three to six layers, output transparent backgrounds (RGBA PNG) and editable SVG files, and supports 1K by default, native 2K and upscaling to 8K. Prices are unchanged, and Google AI Pro and Ultra subscribers can also use it in Docs, Slides and Drive.",
+        "note": "Where it helps at work: creating diagrams and icons with transparent backgrounds or as SVG lets you paste them into PowerPoint or Slides and still adjust colors and text. You can change an individual object's color with a hex code or switch text to a specific font. Caution: every generated image carries a SynthID watermark, and access in the Gemini app and Search is limited to users 18 and older. Check internal rules before using output in external materials."
+      },
+      "src": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
         }
       ]
     }
