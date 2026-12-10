@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:05:00+09:00",
+ "updated": "2026-12-11T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13721,6 +13721,154 @@
     {
      "name": "Motor1",
      "url": "https://www.motor1.com/news/818185/2027-mazda-cx50-specs-price/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-us-house-passes-connected-vehicle-security-act",
+   "date": "2026-12-10",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "米下院、中国など4か国に関係する車両を排除する「Connected Vehicle Security Act of 2026」を可決　規制は2042年まで、上院審議へ",
+    "summary": "米下院は12月9日、中国・ロシア・イラン・北朝鮮に関係する車両、ソフトウェア、通信ハードウェアを米国市場から締め出す超党派法案を可決した。車両の制限は2027年1月1日から、ソフトウェアは2027年モデル以降の車両に適用され、規制は少なくとも2042年まで続く可能性がある。メーカーへの適用基準はこれら4か国の企業の持株比率が2029年末までは20%超、2030年からは15%超で、成立には上院の承認が必要。",
+    "note": "持株比率の基準により、中国系大株主を持つメルセデス・ベンツの米国事業にも影響が及ぶ可能性があると報じられている。支持派は2027会計年度の国防権限法（NDAA）への組み込みも目指している。上院での成否と最終条文は要確認。"
+   },
+   "en": {
+    "title": "US House passes the 'Connected Vehicle Security Act of 2026' to exclude vehicles tied to China and three other countries; restrictions could run to 2042, Senate next",
+    "summary": "On December 9 the US House passed a bipartisan bill that would keep vehicles, software and connectivity hardware tied to China, Russia, Iran and North Korea out of the US market. Vehicle restrictions would begin on January 1, 2027, software rules would apply to model-year 2027 and later vehicles, and the restrictions could stay in place until at least 2042. A manufacturer is covered if companies from those countries hold more than 20% of its shares through the end of 2029, falling to more than 15% from 2030; the bill still needs Senate approval.",
+    "note": "Because of the ownership threshold, reports say Mercedes-Benz's US business, which has major Chinese shareholders, could be affected. Supporters are also trying to fold the provisions into the FY2027 National Defense Authorization Act (NDAA). The Senate outcome and final text need confirmation."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818295/house-chinese-car-ban-bill/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-eu-council-postpones-co2-2035-relaxation",
+   "date": "2026-12-10",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "EU加盟国、2035年CO2規制（エンジン車実質禁止）の緩和で再び合意できず　議長国アイルランドが12月16日に再協議",
+    "summary": "EU加盟国は12月9日（水）、乗用車・小型商用車の新車CO2基準を緩和する欧州委員会の改正案について、共通の立場をまとめられなかった。現行法は2035年に2021年比100%削減を求めるが、欧州委員会は2025年12月の「Auto Package」で90%削減に引き下げることを提案している。議長国アイルランドは12月16日に再び合意を目指す。",
+    "note": "フリート平均の目標値は E_2035 = (1 − r)·E_2021（r：削減率、E_2021：2021年基準値）。記事では r=0.9 のとき約11 g/km とされ、ここから逆算すると E_2021 ≈ 11/0.1 = 110 g/km（逆算値・推測）。同じ基準値なら欧州議会委員会案の r=0.875 では 0.125×110 ≈ 14 g/km となる（推測）。r=1.0 では 0 g/km で、CO2を出すエンジン車の新規登録が実質できなくなる。"
+   },
+   "en": {
+    "title": "EU member states again fail to agree on relaxing the 2035 CO2 rule (effective combustion-engine ban); Irish presidency to try again on December 16",
+    "summary": "On Wednesday, December 9, EU member states failed to reach a common position on the European Commission's proposal to soften CO2 standards for new cars and light commercial vehicles. Current law requires a 100% cut from 2021 levels by 2035, while the Commission's December 2025 Auto Package proposed lowering that to 90%. The Irish Council presidency will try again to reach agreement on December 16.",
+    "note": "The fleet-average target is E_2035 = (1 − r)·E_2021 (r: reduction rate, E_2021: 2021 baseline). The article says r = 0.9 corresponds to about 11 g/km, which implies E_2021 ≈ 11/0.1 = 110 g/km (back-calculated, speculative). With the same baseline, the Parliament committee's r = 0.875 would give 0.125 × 110 ≈ 14 g/km (speculative). At r = 1.0 the target is 0 g/km, which effectively ends new registrations of CO2-emitting combustion cars."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-stellantis-maserati-hima-jac-yinwang",
+   "date": "2026-12-10",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "ステランティス、マセラティ再建でファーウェイ主導のHIMA・JAC・引望（Yinwang）と戦略提携　中国ではBEV/EREVを「尊界（Maextro）」ブランドで展開",
+    "summary": "ステランティスは12月10日（木）、ファーウェイ主導の鴻蒙智行（HIMA）、安徽江淮汽車（JAC）、引望（Yinwang）と戦略協力契約を結んだと発表した。マセラティは中国本土でBEVとEREVにMaextroブランドを使い、完全新規の第1弾モデルは2028年投入予定。マセラティはこの提携で必要投資を50%減らし、高級車市場のカバー率を35%から75%に広げると見込む。",
+    "note": "JACは9月30日に協議の存在を認めており、今回の発表はそれを正式化したもの。Maextroの現行車種はS800セダンとEREVミニバンのV680・V800。共同開発の範囲（プラットフォーム、電子アーキテクチャ、ADAS）は記事抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Stellantis signs strategic pact with Huawei-led HIMA, JAC and Yinwang to revive Maserati; BEVs and EREVs to use the Maextro brand in China",
+    "summary": "On Thursday, December 10, Stellantis announced a strategic cooperation agreement with Huawei-led Harmony Intelligent Mobility Alliance (HIMA), Anhui Jianghuai Automobile Group (JAC) and Yinwang. Maserati will use the Maextro brand for BEV and EREV models in mainland China, with the first all-new model due in 2028. Maserati expects the partnership to halve its investment needs and widen its coverage of the luxury car market from 35% to 75%.",
+    "note": "JAC confirmed the talks on September 30, so this announcement formalizes them. Maextro's current lineup is the S800 sedan and the V680 and V800 EREV MPVs. The scope of joint development (platform, E/E architecture, ADAS) is not stated in the excerpts and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/10/stellantis-new-maserati-strategy-taps-maextro-brand-china/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-renault-geely-distribution-brazil-korea-argentina",
+   "date": "2026-12-10",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ルノー、ジーリー系3ブランドの販売を受託　ブラジルでZeekr・Lynk & Co、韓国でジーリー、アルゼンチンでジーリーの電動車",
+    "summary": "ルノー・グループは12月10日、ジーリー・オート・グループとの新たな契約で、ブラジルでZeekrとLynk & Co、韓国でジーリーブランド、アルゼンチンでジーリーの電動車を販売すると発表した。ジーリーは2022年にルノーコリアの株式34.02%を約2億700万ドルで取得し、2025年11月にはルノー・ド・ブラジルの26.4%を取得している。両社は2027年までにルノー・ジーリー・ド・ブラジルへ58億レアル（約11億ドル）を投じる計画。",
+    "note": "既存の協業では、釜山工場でジーリーのCMAプラットフォームを使う「グラン・コレオス」が2025年のルノーコリア国内販売52,271台のうち40,877台（約78%）を占めた。ブラジルのサン・ジョゼ・ドス・ピニャイス工場は9月からジーリーEX5 EM-i（PHEV）を生産し、EX2（BEV）が年末までに続く予定。"
+   },
+   "en": {
+    "title": "Renault to distribute three Geely group brands: Zeekr and Lynk & Co in Brazil, Geely in South Korea, and Geely's electrified models in Argentina",
+    "summary": "Under new agreements with Geely Auto Group announced on December 10, Renault Group will sell Zeekr and Lynk & Co in Brazil, Geely-branded cars in South Korea and Geely's electrified lineup in Argentina. Geely bought 34.02% of Renault Korea in 2022 for about $207 million and acquired 26.4% of Renault do Brasil in November 2025. The partners plan to invest 5.8 billion reais (about $1.1 billion) in Renault Geely do Brasil through 2027.",
+    "note": "In the existing tie-up, the Busan-built Grand Koleos on Geely's CMA platform accounted for 40,877 of Renault Korea's 52,271 domestic sales in 2025 (about 78%). The São José dos Pinhais plant in Brazil began building the Geely EX5 EM-i plug-in hybrid in September, with the EX2 electric hatchback due by year-end."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-mercedes-gla-48v-8f-edct",
+   "date": "2026-12-10",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "メルセデス新型「GLA」に48Vハイブリッド、欧州受注開始　8速DCT内蔵モーター「8F-eDCT」・回生最大25kW・1.3kWh電池",
+    "summary": "メルセデス・ベンツは新型GLAに48Vの電動化パワートレインを設定し、欧州で受注を始めた（ドイツ価格48,195ユーロから）。新開発の1.5L直4ターボ「M252」（ミラーサイクル、圧縮比12:1）に、8速DCT「8F-eDCT」へ直接組み込んだモーターと最大1.3kWhの48Vリチウムイオン電池を組み合わせ、GLA 180〜220の5グレードで前輪駆動と4MATICを選べる。モーターは8段すべてで加速を補助し、回生は最大25kW、条件によって最大110km/hまでエンジンを切り離した電動走行ができる。",
+    "note": "48V系の電流は I = P/V で、回生25kWなら 25,000/48 ≈ 520 A（公称電圧48Vでの概算）。電池容量との比 P/E = 25 kW / 1.3 kWh ≈ 19C で、高出力型セルが必要になる（推測）。空の状態から最大回生を続けた場合の満充電時間は 1.3/25 h ≈ 3.1 分（SOC使用幅と損失を無視した理論値）。モーターがDCT内にあるため、変速比 i_n を介して車輪トルク T_w = T_m·i_n·i_f·η となり、低速段ほど補助トルクが増える（i_f：最終減速比、η：伝達効率）。モーター位置（どの軸に結合するか）は要確認。"
+   },
+   "en": {
+    "title": "Mercedes' new GLA gets a 48V hybrid, orders open in Europe: motor integrated in the 8F-eDCT, up to 25 kW regen and 1.3 kWh battery",
+    "summary": "Mercedes-Benz has added a 48V electrified powertrain to the new GLA and opened orders in Europe, from €48,195 in Germany. The newly developed 1.5-litre turbo four 'M252' (Miller cycle, 12:1 compression) is paired with a motor built directly into the new 8-speed dual-clutch '8F-eDCT' and a 48V lithium-ion battery of up to 1.3 kWh, across five grades from GLA 180 to GLA 220 with front-wheel drive or 4MATIC. The motor can assist in all eight gears, regenerates up to 25 kW and, depending on conditions, allows engine-off electric driving up to 110 km/h.",
+    "note": "Current on a 48V system is I = P/V, so 25 kW of regen means about 25,000/48 ≈ 520 A (rough estimate at the nominal 48 V). The power-to-capacity ratio P/E = 25 kW / 1.3 kWh ≈ 19C implies high-power cells (speculative). Charging from empty at full regen would take 1.3/25 h ≈ 3.1 minutes (theoretical, ignoring SOC window and losses). Because the motor sits inside the DCT, wheel torque is T_w = T_m·i_n·i_f·η, so assist torque is larger in lower gears (i_n: gear ratio, i_f: final drive ratio, η: driveline efficiency). Which shaft the motor connects to needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420029.html"
     }
    ]
   }
