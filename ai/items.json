@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:05:00+09:00",
+  "updated": "2026-12-10T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10503,6 +10503,102 @@
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-gemini-agent-global-minis",
+      "date": "2026-12-09",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "エージェント",
+        "料金",
+        "モデル"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "Google、企業向け「Geminiエージェント」を日本含む世界に展開　Claude Opus 5.5／Sonnet 5.5も選択可、業務担当AI「minis」をプレビュー",
+        "summary": "Googleは12月9日、10月から一部企業に先行提供していた業務向けAIエージェント「Gemini agent」を日本を含む世界に広げた。Gemini 4 Neon向けに設計されているが、管理者が有効化すればClaude Opus 5.5とSonnet 5.5も使え、OpenAIのモデルは12月14日から試験提供される。個人用の「personal minis」とチーム共有の「team minis」は同日から10日間かけてプレビュー展開し、国内の従業員50人以下の新規顧客にはWorkspace Business各プランとGemini Enterprise Business editionを2027年3月31日まで15%割引する。",
+        "note": "仕事での使いどころ：Workspace・Microsoft 365・Salesforce・Slackにつないで、定型の集計や資料下書きをminisに継続担当させる用途。モデルを他社製に切り替えて比較できる。注意点：社外モデルを有効化すると扱うデータの送り先が変わるため、情報管理部門の確認が必要。Team Standardの無料試用（最大5人・30日）や従量課金の条件は自社契約で要確認。"
+      },
+      "en": {
+        "title": "Google rolls out its Gemini agent for business worldwide, including Japan, with Claude Opus 5.5 and Sonnet 5.5 options and 'minis' in preview",
+        "summary": "On December 9, Google expanded its work-focused Gemini agent, offered to some companies since October, to customers worldwide including Japan. It is built for Gemini 4 Neon, but admins can also enable Claude Opus 5.5 and Sonnet 5.5, and OpenAI models will be offered on a trial basis from December 14. 'Personal minis' and shared 'team minis' are rolling out in preview over 10 days, and new customers in Japan with 50 or fewer employees get 15% off Workspace Business plans and Gemini Enterprise Business edition until March 31, 2027.",
+        "note": "How to use it at work: connect it to Workspace, Microsoft 365, Salesforce or Slack and let a mini take ongoing ownership of routine reports or first drafts. You can switch to other vendors' models and compare results. Caveats: enabling outside models changes where your data is sent, so check with your information security team first. Details such as the Team Standard free trial (up to 5 people for 30 days) and usage-based billing should be confirmed against your own contract."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-dotnet-framework-critical-cve",
+      "date": "2026-12-09",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": ".NET Frameworkに深刻度「緊急」の脆弱性（CVSS 9.8）、Microsoftが修正公開　発見・対策にOpenAIのAIを活用",
+        "summary": "Microsoftは12月8日、.NET Frameworkの脆弱性CVE-2026-142748を修正する更新を公開した。ASP.NETの実行時コンパイル処理に問題があり、認証なしの細工したリクエストでWebアプリの権限による任意コード実行を許すおそれがあり、CVSS基本スコアは9.8。公開時点で悪用は確認されていないが、.NET 5以降と.NET Coreは対象外で、発見者のSearchlight Cyberの研究者はOpenAIのAIを使ったとOpenAIが説明している。",
+        "note": "仕事での使いどころ：社内のASP.NET（.NET Framework）製Webシステムや、それを載せたWindowsサーバの更新状況を情報システム部門に確認する。注意点：利用者の操作なしで攻撃が成立しうるため、外部公開サーバは優先して更新する。自社システムが.NET Frameworkか.NET 5以降かの切り分けは要確認。"
+      },
+      "en": {
+        "title": "Microsoft patches critical .NET Framework flaw (CVSS 9.8); OpenAI's AI used to find and fix it",
+        "summary": "On December 8, Microsoft released an update fixing CVE-2026-142748 in the .NET Framework. The flaw sits in ASP.NET's runtime compilation and could let an unauthenticated attacker run arbitrary code with the web app's privileges by sending a crafted request; its CVSS base score is 9.8. No exploitation was seen at release, .NET 5 and later and .NET Core are not affected, and OpenAI says the Searchlight Cyber researcher who found it used OpenAI's AI.",
+        "note": "How to use it at work: ask your IT team whether in-house ASP.NET (.NET Framework) web systems and the Windows servers running them have been patched. Caveats: the attack needs no user interaction, so internet-facing servers should be updated first. Whether each system runs on .NET Framework or .NET 5+ needs to be checked."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-wag-agent-authorization",
+      "date": "2026-12-10",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "エージェント",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "AIエージェントの権限管理標準「WAG」、Anthropicがサポート表明　共有APIキーをやめエージェントごとにIDと権限を付与",
+        "summary": "Anthropicは12月8日、AIエージェントに追跡可能なIDと範囲を限った権限を与えてシステムへアクセスさせるOAuthベースのオープン標準「Workload Authorization Grant（WAG）」のサポートを発表した。チームや組織の代理で動くエージェントが共有APIキーや単一のサービスアカウントに頼る状態をなくし、1つのエージェントだけを止める、操作をエージェント単位で追うといった管理を可能にする。ITmediaの見出しでは、OpenAIなども策定に参加している。",
+        "note": "仕事での使いどころ：社内でAIエージェントを複数動かす計画があれば、APIキーの共有運用をやめ、エージェント単位で権限と記録を分ける設計を情報システム部門と検討する材料になる。注意点：各社製品の対応時期や、OpenAIなど他社の関与の範囲は記事の要約からは読み取れず要確認。"
+      },
+      "en": {
+        "title": "Anthropic backs WAG, an open standard giving each AI agent its own identity and scoped permissions",
+        "summary": "On December 8, Anthropic announced support for Workload Authorization Grant (WAG), an OAuth-based open standard that lets AI agents access systems with traceable identities and limited permissions. It aims to end the practice of agents acting for a team or organization through shared API keys or a single service account, so that one agent can be blocked on its own and actions can be tracked per agent. According to ITmedia's headline, OpenAI and others helped develop it.",
+        "note": "How to use it at work: if you plan to run several AI agents internally, use this as a reason to discuss with IT moving away from shared API keys toward per-agent permissions and logs. Caveats: when products will support it, and how far OpenAI and others are involved, can't be confirmed from the summary and need checking."
+      },
+      "src": [
+        {
+          "name": "@IT",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
         }
       ]
     }
