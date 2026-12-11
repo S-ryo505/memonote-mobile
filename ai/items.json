@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:05:00+09:00",
+  "updated": "2026-12-11T09:00:29+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10599,6 +10599,129 @@
         {
           "name": "@IT",
           "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-gemini-transcribe-1",
+      "date": "2026-12-11",
+      "kind": "flash",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "会議",
+        "料金",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、音声文字起こしモデル「Gemini Transcribe 1」「同 Live 1」を公開　最大8時間の音声に対応、Live版は1,000分あたり6.40ドル",
+        "summary": "Googleは文字起こし専用モデル2種を公開し、Geminiアプリでも使えるとしている。バッチ用のGemini Transcribe 1は最長8時間の音声、単語単位のタイムスタンプ、15分未満の録音で最大8人の話者識別に対応し、専門用語を最大1,000語まで登録できる。リアルタイム用のLive 1は最終結果の単語誤り率が4.00%から2.58%に下がり、価格は1,000分あたり6.40ドルで前モデル比29%安い（The Decoder、Artificial Analysis調べ）。",
+        "note": "仕事での使いどころ：長時間の会議・設計レビューの録音を議事録化する際、部品名や社内略語を辞書登録して誤変換を減らせる。8kHzの電話音声にも対応するため、サプライヤーとの電話会議の記録にも使える。注意点：誤り率は英語中心のベンチマーク値と推測され、日本語での精度は要確認。社外秘の会議音声をアップロードする前に、契約プランのデータ利用条件を確認すること。"
+      },
+      "en": {
+        "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1: up to 8 hours of audio, Live priced at $6.40 per 1,000 minutes",
+        "summary": "Google released two dedicated transcription models and says they are available in the Gemini app. Gemini Transcribe 1, built for batch jobs, handles audio up to 8 hours long, gives word-level timestamps, identifies up to 8 speakers in recordings under 15 minutes, and accepts up to 1,000 custom terms. For the real-time Live 1 model, the final-transcript word error rate fell from 4.00% to 2.58%, and it costs $6.40 per 1,000 minutes, 29% less than its predecessor (according to The Decoder and Artificial Analysis).",
+        "note": "How to use it at work: when turning long meeting or design-review recordings into minutes, register part names and internal abbreviations to cut misrecognitions. It also supports 8kHz telephone audio, so it can record calls with suppliers. Caveats: the error rates are likely from English-focused benchmarks (an assumption); Japanese accuracy needs confirmation. Check your plan's data-use terms before uploading confidential meeting audio."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-claude-duet-ga-150-countries",
+      "date": "2026-12-11",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Anthropic、業務エージェント「Claude Duet」の順番待ちを撤廃し150か国以上で正式提供　EEA・英国・スイスは対象外",
+        "summary": "AnthropicはClaude Opus 5.5で動く単体アプリ「Claude Duet」を、iOS・Android・Mac・Webで150か国以上に正式提供した。専用のクラウドブラウザを内蔵し、Claude Marketplaceの15,000以上の連携機能や、任意で利用者のMacの直接操作を使って作業を進める。スタートアップや中小企業向けの試験期間を経て、自律的にこなせる手順が増えたとしている。欧州経済領域（EEA）、英国、スイスの利用者は現時点で対象外。",
+        "note": "仕事での使いどころ：Webでの情報収集や複数ツールにまたがる定型作業をまとめて任せる用途。注意点：Macの直接操作や外部連携を許可すると、社内システムや機密データにエージェントがアクセスできるため、会社のAI利用規程と情報システム部門の承認を先に確認すること。欧州拠点のメンバーは使えない点にも注意。日本向けの料金・法人プランの条件は要確認。"
+      },
+      "en": {
+        "title": "Anthropic drops the waitlist for its Claude Duet work agent, launching in 150+ countries; EEA, UK and Switzerland excluded",
+        "summary": "Anthropic officially launched Claude Duet, a standalone app running on Claude Opus 5.5, in more than 150 countries on iOS, Android, Mac and the web. It has its own built-in cloud browser and works through more than 15,000 integrations in the Claude Marketplace, or optionally by directly controlling the user's Mac. After a testing period with startups and small businesses, Anthropic says it can now complete more steps on its own. Users in the European Economic Area, the UK and Switzerland are excluded for now.",
+        "note": "How to use it at work: hand it web research and routine tasks that span several tools. Caveats: allowing Mac control or external integrations gives the agent access to internal systems and confidential data, so check your company's AI policy and get IT approval first. Colleagues at European sites cannot use it. Pricing and business-plan terms for Japan need confirmation."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-gemini-notebook-gemini4",
+      "date": "2026-12-11",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Gemini NotebookがGemini 4に移行、Google社内テストで誤回答（ハルシネーション）93%減・引用精度21%向上",
+        "summary": "GoogleはAIノートツール「Gemini Notebook」の基盤をGemini 4系モデルに切り替えた。同社の社内ベンチマーク「NotebookBench」では、ハルシネーションの総数が93%減り、引用の正確さが21%向上したとしている。基本機能はすでにGeminiアプリで新モデル対応済みだったが、Notebook本体への導入で追加機能も使えるようになる。",
+        "note": "仕事での使いどころ：仕様書・規格・社内報告書をまとめて読み込ませ、出典付きで要点を引き出す用途の信頼性が上がる。注意点：93%・21%はGoogle自身の社内テストの数値で、第三者検証ではない。出典箇所を必ず原文で確認する運用は続けること。追加機能の具体的な中身は要確認。"
+      },
+      "en": {
+        "title": "Gemini Notebook moves to Gemini 4; Google's internal test shows 93% fewer hallucinations and 21% better citation accuracy",
+        "summary": "Google switched its AI note tool Gemini Notebook to the Gemini 4 model family. On its internal NotebookBench benchmark, total hallucinations fell by 93% and citation accuracy improved by 21%, the company says. Basic notebook features already used the new models in the Gemini app, but bringing Gemini 4 to the core Notebook product unlocks additional features.",
+        "note": "How to use it at work: loading specs, standards and internal reports and pulling out key points with sources becomes more reliable. Caveats: the 93% and 21% figures come from Google's own internal test, not independent verification. Keep checking cited passages against the originals. The specific new features need confirmation."
+      },
+      "src": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-uk-getty-stability-appeal",
+      "date": "2026-12-11",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "規制",
+        "画像・動画"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "英控訴院、Getty Images対Stability AIの著作権訴訟でGettyの控訴を棄却　「モデルの重みは著作物の複製を含まない」",
+        "summary": "英国の控訴院は全員一致で、著作権のある写真で学習した画像生成AIのモデルの重みは学習データの複製を含まず、侵害品には当たらないと判断した。Arnold判事は、1988年英国著作権法の輸入・頒布の規定は原則として物理的な物に適用されると述べた。Getty側も、モデルに写真全体や実質的な部分の複製が含まれないという2025年11月の認定を受け入れていた。",
+        "note": "仕事での使いどころ：画像生成AIを社内資料や広報物で使う際の法的リスク評価の材料になる。注意点：裁判所は、モデルが著作物を保存していると示せる場合や、スマートフォンなどの機器にプリインストールされる場合は結論が変わりうるとしている。英国の判断であり、日本・EU・米国の扱いとは別。生成物そのものが既存作品に似ているかどうかの問題は残るため、法務部門への確認は引き続き必要。"
+      },
+      "en": {
+        "title": "UK Court of Appeal rejects Getty Images' appeal against Stability AI: model weights contain no copies of copyrighted works",
+        "summary": "The UK Court of Appeal ruled unanimously that the weights of an image model trained on copyrighted photos contain no copies of the training material and are therefore not an infringing copy. Lord Justice Arnold said the import and distribution provisions of the UK's 1988 copyright law generally apply only to physical objects. Getty had itself accepted a November 2025 finding that the model contains no copies of entire photos or substantial parts of them.",
+        "note": "How to use it at work: useful input when assessing the legal risk of using image-generation AI for internal documents or PR material. Caveats: the court said other cases could turn out differently, for example if a model demonstrably stores copyrighted works, or if it ships preinstalled on a device such as a smartphone. This is a UK ruling and separate from how Japan, the EU or the US treat the issue. Whether a generated image resembles an existing work is still a separate question, so keep consulting your legal team."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
         }
       ]
     }
