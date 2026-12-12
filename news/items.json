@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:05:00+09:00",
+ "updated": "2026-12-12T09:51:33+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -13869,6 +13869,752 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/10/420029.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-vw-troc-r-48v-torque-vectoring",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD",
+    "制御",
+    "シャシー"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "VW新型「T-Roc R」を欧州で発表　48VマイルドHVの2.0Lターボ245kW/420Nm、4MOTIONに「Rパフォーマンス・トルクベクタリング」",
+    "summary": "フォルクスワーゲンは新型T-Rocの最上位「T-Roc R」を欧州で発表した。エンジンは48V技術を組み込んだ「EA888 evo5」で245kW（333PS）・420Nm、7速DSGと4MOTIONが標準、0-100km/h 5秒、最高速度250km/h（リミッター）。4MOTIONにはRパフォーマンス・トルクベクタリング、DCCスポーツシャシー、プログレッシブステアリングが組み合わされ、48Vで駆動する電動コンプレッサーが低回転のトルクを補い、回生強化とコースティング時のエンジン停止も行う。",
+    "note": "後輪左右の駆動力差によるヨーモーメントは Mz = ΔT·t/(2·r_w)（ΔT：左右輪トルク差、t：トレッド、r_w：タイヤ動半径）。仮定値 ΔT=1,000Nm、t=1.55m、r_w=0.35m なら Mz ≈ 2,200Nm で、ブレーキで内輪を減速させるESC型と違い減速を伴わずに旋回を助けられる。0-100km/h 5秒は平均加速度 a = 27.8/5 ≈ 5.6m/s²（約0.57G）。トルクベクタリングの機構（後軸の左右2クラッチ式か）は記事に記載がなく要確認。プログレッシブステアリングは舵角に応じてラックのギア比が変わる可変ギア比ステアリング。"
+   },
+   "en": {
+    "title": "VW unveils the new T-Roc R in Europe: 48V mild-hybrid 2.0 turbo with 245 kW/420 Nm, plus 'R-Performance Torque Vectoring' on 4MOTION",
+    "summary": "Volkswagen has revealed the T-Roc R, the top version of the new T-Roc, in Europe. Its 'EA888 evo5' engine with 48V technology makes 245 kW (333 PS) and 420 Nm, with a 7-speed DSG and 4MOTION as standard, 0-100 km/h in 5 seconds and a 250 km/h limited top speed. 4MOTION is paired with R-Performance Torque Vectoring, DCC sport chassis and progressive steering, while a 48V electric compressor boosts low-rpm torque and the system adds stronger regen and engine-off coasting.",
+    "note": "The yaw moment from a left/right rear drive-force split is Mz = ΔT·t/(2·r_w) (ΔT: left-right wheel torque difference, t: track, r_w: rolling radius). With assumed values ΔT = 1,000 Nm, t = 1.55 m, r_w = 0.35 m, Mz ≈ 2,200 Nm; unlike brake-based ESC that slows the inner wheel, this helps rotation without decelerating the car. 0-100 km/h in 5 s means an average acceleration of 27.8/5 ≈ 5.6 m/s² (about 0.57 g). The torque-vectoring hardware (e.g. twin clutches on the rear axle) is not described and needs confirmation. Progressive steering is a variable-ratio rack whose gearing changes with steering angle."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420022.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-honda-zrv-ehev-rs-splus-shift",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ホンダ「ZR-V」に「e:HEV RS」を2027年1月追加　2.0L直噴のスポーツe:HEVに「Honda S+ Shift」を採用",
+    "summary": "本田技研工業は12月10日、ZR-Vの新グレード「e:HEV RS」の情報をWebサイトで先行公開した。発売は2027年1月の予定で、全国のHonda Carsでは12月7日から先行予約を受け付けている。2.0L直噴エンジンと2モーターのハイブリッドを組み合わせたスポーツe:HEVに、ハイブリッド制御技術「Honda S+ Shift」を組み合わせる。",
+    "note": "e:HEVは主にシリーズ走行で、エンジンは発電機を回し、車輪はモーターが駆動する（P_wheel ≈ η_gen·η_inv·η_mot·P_eng）。このためエンジン回転数を車速と切り離して決められ、S+ Shiftは車速と加減速に応じてエンジン回転を段付きで上下させ、有段変速のような音・加速感をつくる制御と説明されている（これは一般的な説明で、本記事に詳細の記載はない・要確認）。ZR-V RSでのモーター出力・駆動方式（FF/4WD）は記事に記載なし。"
+   },
+   "en": {
+    "title": "Honda adds the 'e:HEV RS' to the ZR-V in January 2027, combining the 2.0-litre direct-injection sport e:HEV with 'Honda S+ Shift'",
+    "summary": "On December 10 Honda posted advance information on its website for a new ZR-V grade, the e:HEV RS. It is due in January 2027, and Honda Cars dealers nationwide began taking pre-orders on December 7. It pairs the sport e:HEV, a 2.0-litre direct-injection engine with a two-motor hybrid system, with Honda's 'S+ Shift' hybrid control technology.",
+    "note": "e:HEV mostly runs in series mode: the engine spins a generator and a motor drives the wheels (P_wheel ≈ η_gen·η_inv·η_mot·P_eng). Engine speed can therefore be decoupled from road speed, and S+ Shift is described as stepping engine rpm up and down with speed and acceleration to create the sound and feel of a stepped gearbox (this is a general explanation; the article gives no detail, needs confirmation). Motor output and drive layout (FWD/AWD) for the ZR-V RS are not stated."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2163521.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-subaru-e-outback-280kw-awd-drive",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "スバル「E-Outback」欧州試乗：前後2モーターのAWDでシステム280kW、0-100km/h 4.5秒　スバル量産車で最強",
+    "summary": "electriveがスバルE-Outback 75 AWD Platinum（56,990ユーロから）をオン／オフロードで試乗した。前後に167kWのモーターを1基ずつ持ち、システム出力280kW、トルクはモーター1基あたり268Nm、0-100km/h 4.5秒、最高速度180km/hで、スバルの量産車で最も出力が高い。プラットフォームはトヨタC-HR+、bZ4X、bZ4X Touringと共通。",
+    "note": "モーター合計 2×167 = 334kW に対しシステム出力は280kW。差は主に電池の最大放電電力 P_batt で上限が決まるためと考えられる（P_sys ≤ η·P_batt、推測）。0-100km/h 4.5秒の平均加速度は 27.8/4.5 ≈ 6.2m/s²（0.63G）。4WDでは駆動力上限が F ≤ μ·m·g（全輪）となるのに対し、2WDでは駆動軸の荷重 W_drive のみで F ≤ μ·W_drive となる。この差が加速性能と悪路走破で効く。前後のトルク配分制御の内容は記事に記載なし。"
+   },
+   "en": {
+    "title": "Subaru E-Outback driven in Europe: twin-motor AWD with 280 kW system output and 0-100 km/h in 4.5 s, the most powerful series-production Subaru",
+    "summary": "electrive drove the Subaru E-Outback 75 AWD Platinum (from €56,990) on and off road. It has one 167 kW motor on each axle, 280 kW of system output, 268 Nm per motor, 0-100 km/h in 4.5 seconds and a 180 km/h top speed, making it the most powerful series-production Subaru. The platform is shared with Toyota's C-HR+, bZ4X and bZ4X Touring.",
+    "note": "The two motors add up to 2×167 = 334 kW, but system output is 280 kW, most likely because the battery's maximum discharge power caps it (P_sys ≤ η·P_batt; speculative). 0-100 km/h in 4.5 s is an average of 27.8/4.5 ≈ 6.2 m/s² (0.63 g). With AWD the traction limit is F ≤ μ·m·g over all wheels, versus F ≤ μ·W_drive (load on the driven axle only) for 2WD, which matters for both acceleration and off-road ability. The front/rear torque-split control is not described in the article."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/subaru-e-outback-test-drive-from-tarmac-to-trails/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-skoda-kodiaq-phev-268hp-5seat",
+   "date": "2026-12-12",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "シュコダ「コディアック」に268hpの新PHEV　1.5Lターボ＋24.6kWh電池、EV走行100km超・DC50kW、電池搭載で3列目なし",
+    "summary": "シュコダはコディアックの新しい最上位PHEV（欧州名Laurin & Klement、英国名vRS iV）を設定した。1.5L直4ターボとモーター、24.6kWhの電池でシステム268hp・400Nmとなり、従来の最上位PHEVより67hp・50Nm増えた。EV走行距離は100km超、AC11kW・DC50kW充電に対応し、DC50kWで10→80%は26分。0-100km/hは7.5秒、最高速度215km/hで、電池の搭載により3列目の2席がなくなり、ブレーキも大型化された。",
+    "note": "10→80%の充電量は 0.7×24.6 ≈ 17.2kWh（総容量基準、実際は使用可能容量で少なくなる）。26分で割ると平均 17.2/(26/60) ≈ 40kW で、最大50kWに対する平均/最大比は約0.8。PHEVの電池は充電Cレートが EVより低めに抑えられ、ここでは 50/24.6 ≈ 2.0C が上限。EV走行100kmから逆算すると電費の上限は 24.6kWh/100km ≈ 246Wh/km（総容量をすべて使う仮定で、実際の電費はこれより良い）。"
+   },
+   "en": {
+    "title": "Skoda Kodiaq gains a 268 hp PHEV: 1.5 turbo plus 24.6 kWh battery, over 100 km EV range and 50 kW DC, but the battery removes the third row",
+    "summary": "Skoda has added a new top PHEV to the Kodiaq (Laurin & Klement in Europe, vRS iV in the UK). A 1.5-litre turbo four, an electric motor and a 24.6 kWh battery give 268 hp and 400 Nm, up 67 hp and 50 Nm on the previous top PHEV. EV range exceeds 100 km, it supports 11 kW AC and 50 kW DC charging, and 10-80% at 50 kW takes 26 minutes. 0-100 km/h takes 7.5 seconds and top speed is 215 km/h; the battery takes the place of the two third-row seats, and the brakes are larger.",
+    "note": "10-80% is about 0.7×24.6 ≈ 17.2 kWh (based on gross capacity; usable is smaller). Over 26 minutes that averages 17.2/(26/60) ≈ 40 kW, about 0.8 of the 50 kW peak. PHEV packs charge at lower C-rates than EVs; here the cap is 50/24.6 ≈ 2.0C. Working back from 100 km of EV range, consumption is at most 24.6 kWh/100 km ≈ 246 Wh/km (assuming the full gross capacity is used; real consumption is better)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2344040/skoda-kodiaq-phev-europe/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-nissan-us-1-4bn-epower-rogue-infiniti",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "日産、米国3工場に14億ドル投資　スマーナで2028年夏からe-POWERの新型「ローグ ハイブリッド」生産、インフィニティにもe-POWER SUV",
+    "summary": "日産は12月11日、テネシー州スマーナ・デカード工場とミシシッピ州キャントン工場に計14億ドルを投資し、日産・インフィニティの次世代SUV、ピックアップ、ハイブリッド車を生産すると発表した。うち約7億ドルはローグ ハイブリッド向けで、スマーナでは2028年夏からe-POWER搭載の新型ローグ ハイブリッドの生産を始め、次世代ローグ（エンジン車）やインフィニティの中型ハイブリッドSUVも計画する。2030年までに両州で約1,500人の新規雇用を見込む。Carscoopsによると、インフィニティ版はローグのe-POWERを基にAWD・225hpで、EPA複合燃費は40mpg前後が見込まれ、ほかにラダーフレームのSUV 2車種も加わる。",
+    "note": "燃費換算：km/L = mpg × 1.609/3.785 ≈ mpg × 0.425 なので、40mpg ≈ 17.0km/L（米国ガロン、EPA複合。40mpgは記事の見込み値）。e-POWERはシリーズHVで、エンジンは発電専用、車輪はモーターのみが駆動する。総合効率は η = η_eng·η_gen·η_inv·η_mot で、高速巡航ではエンジン直結（パラレル）方式に対し発電→駆動の変換損失が残る。AWDは後輪側にもモーターを置く電動4WD（e-4ORCE系か）と推測、要確認。"
+   },
+   "en": {
+    "title": "Nissan invests $1.4 billion in three US plants: e-POWER Rogue Hybrid at Smyrna from summer 2028, plus an e-POWER Infiniti SUV",
+    "summary": "On December 11 Nissan announced a combined $1.4 billion investment in its Smyrna and Decherd plants in Tennessee and Canton in Mississippi to build next-generation Nissan and Infiniti SUVs, pickups and hybrids. About $700 million goes to the Rogue Hybrid: Smyrna will start building the new e-POWER Rogue Hybrid in summer 2028 and also plans the next ICE Rogue and a future Infiniti midsize hybrid SUV. Around 1,500 new jobs are expected across the two states by 2030. According to Carscoops, the Infiniti version uses the Rogue's e-POWER with AWD and 225 hp and is expected to return about 40 mpg combined, alongside two new body-on-frame SUVs.",
+    "note": "Conversion: km/L = mpg × 1.609/3.785 ≈ mpg × 0.425, so 40 mpg ≈ 17.0 km/L (US gallon, EPA combined; 40 mpg is an expected figure). e-POWER is a series hybrid: the engine only generates electricity and only the motor drives the wheels. Overall efficiency is η = η_eng·η_gen·η_inv·η_mot, so at highway cruise it keeps conversion losses that a direct-drive (parallel) mode avoids. The AWD is probably an electric rear motor setup (possibly e-4ORCE-type); speculative, needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164242.html"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2342799/infiniti-e-power-body-on-frame/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-toshiba-tb9085ftg-48v-gate-driver",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "制御",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "東芝デバイス＆ストレージ、同社初の車載48V向け製品　三相BLDCモーター用ゲートドライバーIC「TB9085FTG」のサンプル出荷",
+    "summary": "東芝デバイス＆ストレージは、車載48Vシステム向けの三相ブラシレスDCモーター用ゲートドライバーIC「TB9085FTG」のエンジニアリングサンプル提供を始めた。外付けのNチャネルMOSFET 6個で構成する三相インバーターを駆動でき、MCUと組み合わせて使う。電源電圧範囲は10〜70V。同社は用途として、EPSや電動ブレーキなどの高出力モーター、連続駆動のファン・ポンプを挙げ、電力損失の低減とハーネスの細径・軽量化のため12V→48V化が広がっているとしている。",
+    "note": "同じ電力 P を送るとき電流は I = P/V なので、48V化で電流は12Vの1/4、同じ配線抵抗 R での損失 I²R は1/16になる。仮定値でEPSの1kW出力なら、12Vで約83A、48Vで約21A。逆に損失を同じに保つなら配線断面積を約1/16まで減らせる（実際は機械強度や電圧降下の制約がある）。10〜70Vの範囲は、48V系の通常の変動と過渡電圧を含めて動作させるための幅と考えられる（規格上の上限値は要確認）。ステア／ブレーキbyWireでは冗長化のため複数系統のインバーターが要り、ゲートドライバーの診断機能が重要になる（一般論）。"
+   },
+   "en": {
+    "title": "Toshiba Electronic Devices & Storage ships its first automotive 48V product: samples of the TB9085FTG three-phase BLDC gate-driver IC",
+    "summary": "Toshiba Electronic Devices & Storage has begun supplying engineering samples of the TB9085FTG, a gate-driver IC for three-phase brushless DC motors in automotive 48V systems. It drives a three-phase inverter built from six external N-channel MOSFETs and is used together with an MCU, with a supply range of 10-70 V. Toshiba cites high-power motors such as EPS and electric brakes, plus continuously running fans and pumps, as targets, noting the shift from 12 V to 48 V to cut power loss and make wiring thinner and lighter.",
+    "note": "For the same power P, current is I = P/V, so 48 V needs a quarter of the 12 V current and I²R loss in the same wiring falls to 1/16. As an assumed example, a 1 kW EPS draws about 83 A at 12 V but about 21 A at 48 V. Alternatively, keeping the same loss allows roughly 1/16 of the wire cross-section (in practice limited by mechanical strength and voltage drop). The 10-70 V range presumably covers normal 48V-bus variation plus transients (standard limits need confirmation). Steer- and brake-by-wire need redundant inverter channels, which makes gate-driver diagnostics important (general point)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420063.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-bmw-electric-m3-touring-4motor-spy",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "BMW、電動「M3ツーリング」の試作車をスクープ　ノイエクラッセ基盤で4輪個別モーター、2028年公開か",
+    "summary": "Responseのスクープ班が、ドイツのBMW開発拠点周辺で電動M3ツーリングとみられる試作車を撮影した。次期i3ツーリングの試作車より前後フェンダーが張り出し、バンパー中央にアクティブフラップ付きの大型インテーク、ボンネット中央にダクトがあり、4本出しの排気管はない。パワートレインは第6世代eDriveを基にした「M eDrive」で4輪をそれぞれのモーターで駆動するとみられ、先行公開された電動M3セダンのシステム出力の開発目標は625kW（約850ps）。世界初公開は2028年が有力としている。",
+    "note": "4輪独立駆動では左右差を前後両軸で使えるため、ヨーモーメントは Mz = (t_f/(2r_w))·(T_FR − T_FL) + (t_r/(2r_w))·(T_RR − T_RL)。機械式LSDやトルクベクタリングデフが不要になり、応答はモーターのトルク応答（数ms〜数十ms級、一般論）で決まる。前後配分と左右配分を同時に決めるため、各輪のスリップ率 λ_i とタイヤ力の余裕（摩擦円）を見ながら配分する統合制御が必要になる。試作車の観察と目標値による情報で、量産仕様は未確定。"
+   },
+   "en": {
+    "title": "BMW electric M3 Touring prototype spotted: Neue Klasse base with one motor per wheel, debut likely in 2028",
+    "summary": "Response's scoop team photographed what appears to be an electric M3 Touring prototype near BMW's development centre in Germany. Compared with next i3 Touring prototypes it has wider front and rear fenders, a large central intake with active flaps, a central bonnet duct and no quad exhaust. The powertrain is expected to be 'M eDrive', based on sixth-generation eDrive, with each wheel driven by its own motor; BMW's development target for the electric M3 sedan is 625 kW (about 850 PS). A world debut in 2028 is considered likely.",
+    "note": "With four independent motors, left/right differences can be used on both axles, so Mz = (t_f/(2r_w))·(T_FR − T_FL) + (t_r/(2r_w))·(T_RR − T_RL). Mechanical LSDs or torque-vectoring diffs are no longer needed, and response is set by motor torque response (milliseconds to tens of milliseconds, general figure). Because front/rear and left/right splits are chosen together, an integrated controller has to allocate torque while watching each wheel's slip ratio λ_i and its remaining tyre force (friction circle). This is based on prototype sightings and targets; production specs are not confirmed."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/11/420095.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-subaru-ebozer-belt-tensioner-recall-179k",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "品質",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "スバル、e-BOXER搭載のフォレスター・クロストレック・インプレッサ・XV計17万9,658台をリコール　ベルトテンショナー破損でエンジン停止のおそれ",
+    "summary": "スバルは11月26日、e-BOXER搭載の4車種計17万9,658台のリコールを国土交通省に届け出た（11月27日開始）。補機ベルトの張りを保つテンショナーの部品強度が不足し、エンジン始動時にベルトから力がかかると破損することがある。ベルトが外れるとウォーターポンプが止まって水温警告灯が点き、最悪の場合エンジンが止まって再始動できなくなる。内訳は2020年6月12日〜2026年9月21日製作の17万8,007台と、交換用テンショナーを付けた可能性のある1,651台で、不具合240件、事故0件。",
+    "note": "発生率は 240/179,658 ≈ 0.13%（約750台に1台）。「始動時にベルトから力がかかる」との記載から、ベルト経由で始動トルクを伝える構成（ベルト駆動のスタータージェネレーター等）と推測され、始動のたびにテンショナーへ逆向きの張力変動が入ることが疲労の要因と考えられる（推測、要確認）。ベルト張力の関係は、伝達トルク T = (F_tight − F_slack)·r_p（r_p：プーリー半径）で、伝達トルクが大きいほど張り側と緩み側の張力差が大きくなる。"
+   },
+   "en": {
+    "title": "Subaru recalls 179,658 e-BOXER Forester, Crosstrek, Impreza and XV models: broken belt tensioner can stall the engine",
+    "summary": "On November 26 Subaru filed a recall with Japan's transport ministry for 179,658 e-BOXER vehicles across four models (starting November 27). The accessory-belt tensioner has insufficient component strength and can break when the belt loads it during engine start. If the belt comes off, the water pump stops and the coolant warning light comes on; in the worst case the engine stops and cannot be restarted. The total covers 178,007 vehicles built from June 12, 2020 to September 21, 2026 plus 1,651 that may have a replacement tensioner; 240 failures and no accidents have been reported.",
+    "note": "The failure rate is 240/179,658 ≈ 0.13% (about 1 in 750). Since the belt loads the tensioner at start-up, the layout probably transmits starting torque through the belt (e.g. a belt-driven starter-generator), so each start reverses tension on the tensioner and drives fatigue (speculative, needs confirmation). Belt tension relates to torque by T = (F_tight − F_slack)·r_p (r_p: pulley radius), so higher transmitted torque means a larger tight/slack tension difference."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420027.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-honda-accord-2027-lx-hybrid",
+   "date": "2026-12-09",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "ホンダ米国、2027年型「アコード」に初の「LX Hybrid」を30,995ドルで追加　第4世代2モーターHV、複合48mpg",
+    "summary": "ホンダの米国部門は2027年型アコードを発売し、ハイブリッドの「LX Hybrid」とターボの「SE-L」を追加した。LX Hybridは30,995ドルからで、第4世代の2モーターハイブリッドを積み、システム204hp・247lb-ft、EPA燃費は市街地51mpg・複合48mpg（LX/EX-L Hybrid）。ハイブリッドは5グレードに広がり、1.5Lターボの「LX」は28,695ドルから。",
+    "note": "燃費換算：48mpg × 0.425 ≈ 20.4km/L、51mpg ≈ 21.7km/L（米国ガロン）。トルク換算：247lb-ft × 1.356 ≈ 335Nm。2モーター方式は変速機やCVTを持たず、低中速は発電用と走行用の2モーターでシリーズ走行し、高速巡航ではクラッチでエンジンを車輪に直結する（ホンダe:HEVの一般的な構成）。"
+   },
+   "en": {
+    "title": "Honda adds the Accord's first 'LX Hybrid' for the 2027 model year at $30,995: fourth-generation two-motor hybrid, 48 mpg combined",
+    "summary": "Honda's US arm has launched the 2027 Accord, adding the 'LX Hybrid' and the turbocharged 'SE-L'. The LX Hybrid starts at $30,995 and uses the fourth-generation two-motor hybrid with 204 hp and 247 lb-ft, rated by the EPA at 51 mpg city and 48 mpg combined (LX and EX-L Hybrid). Hybrids now span five grades, and the 1.5-litre turbo 'LX' starts at $28,695.",
+    "note": "Conversion: 48 mpg × 0.425 ≈ 20.4 km/L, 51 mpg ≈ 21.7 km/L (US gallon). Torque: 247 lb-ft × 1.356 ≈ 335 Nm. The two-motor system has no gearbox or CVT: at low and medium speeds it runs in series with a generator motor and a traction motor, and at highway cruise a clutch links the engine directly to the wheels (the usual Honda e:HEV layout)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/09/419984.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-tein-tas2027-new-damper-4x4-demo",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "シャシー"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "テイン、東京オートサロン2027で新型ダンパーを初公開　シビック タイプR（FL5）に装着、H.B.S.・エアレーション可視化・4×4ダンパーのデモ機も",
+    "summary": "サスペンションメーカーのテインは、2027年1月15〜17日の東京オートサロン2027にBP・カストロールと共同出展し、新型ダンパーなどを初公開する。展示車は新型ダンパー装着のホンダ シビック タイプR（FL5）デモカーと、2026年全日本ラリーに出たシュコダ ファビアR5。技術展示では、独自のハイドロ・バンプ・ストッパー（H.B.S.）の効果、エアレーション発生時のダンパー内部の可視化、4×4ダンパーの動きを再現したデモ機、電子減衰力調整「EDFC5」の体感機を出す。",
+    "note": "ダンパーの減衰力は概ね F = c·v（c：減衰係数、v：ピストン速度）。エアレーション（オイル中の気泡）が起きると作動油が圧縮性を持ち、同じ v でも発生力が下がり遅れる。H.B.S.はストローク終端付近で油圧による減衰を追加し、バンプラバーのばね力だけで受けるより反発を抑える仕組み。新型ダンパーの機能は当日公開とされ、記事に詳細はない。"
+   },
+   "en": {
+    "title": "TEIN to unveil a new damper at Tokyo Auto Salon 2027 on a Civic Type R (FL5), with demos of H.B.S., aeration and 4x4 dampers",
+    "summary": "Suspension maker TEIN will exhibit with BP/Castrol at Tokyo Auto Salon 2027 (January 15-17) and debut new products including a new damper. On display will be a Honda Civic Type R (FL5) demo car fitted with the new damper and the Skoda Fabia R5 that ran in the 2026 Japanese Rally Championship. Technical exhibits cover its Hydro Bump Stopper (H.B.S.), a rig visualising the inside of a damper during aeration, a new rig reproducing 4x4 damper motion and a hands-on demo of the EDFC5 electronic damping adjuster.",
+    "note": "Damping force is roughly F = c·v (c: damping coefficient, v: piston speed). Aeration (air bubbles in the oil) makes the fluid compressible, so force drops and lags at the same v. H.B.S. adds hydraulic damping near the end of travel, reducing rebound compared with relying only on a rubber bump stop's spring force. The new damper's function will be revealed at the show; the article gives no detail."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420070.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-dunlop-le-mans-suv-tire",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "シャシー"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "ダンロップ、ル・マン初のSUV専用タイヤ「LE MANS SUV」を2027年2月から全18サイズで発売　操縦安定性と乗り心地の両立をうたう",
+    "summary": "住友ゴム工業はダンロップ「LE MANS SUV」を2027年2月から順次発売する。全18サイズ、価格はオープン。ハンドル操作への応答性と、路面からの衝撃を和らげる乗り心地の両立を狙った、シリーズ初のSUV専用品。",
+    "note": "タイヤ横力は小スリップ角域で Fy ≈ Cα·α（Cα：コーナリングスティフネス、α：スリップ角）。SUVは重心が高く荷重移動が大きいため、同じ横G でも外輪荷重が増え、荷重に対するCαの非線形性が応答性に効く。乗り心地はタイヤの縦ばね定数・減衰に依存し、応答性（Cα↑）とはトレードオフになりやすい（一般論、本製品の数値は記事に記載なし）。"
+   },
+   "en": {
+    "title": "Dunlop launches the LE MANS SUV, the line's first SUV-specific tyre, in 18 sizes from February 2027, targeting both handling and comfort",
+    "summary": "Sumitomo Rubber will roll out the Dunlop 'LE MANS SUV' from February 2027 in 18 sizes at open pricing. It is the series' first SUV-specific tyre, aiming to combine crisp response to steering input with ride comfort that softens road impacts.",
+    "note": "In the small-slip range, lateral tyre force is Fy ≈ Cα·α (Cα: cornering stiffness, α: slip angle). SUVs have a high centre of gravity and large load transfer, so outer-wheel load rises at the same lateral g and the nonlinearity of Cα with load affects response. Ride comfort depends on the tyre's vertical stiffness and damping, which tends to trade off against response (higher Cα) (general point; the article gives no figures for this tyre)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164067.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-prius-phev-17in-19in-ev-range-gap",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "rumor",
+   "ja": {
+    "title": "トヨタ「プリウス」大幅改良は2028年か（スクープ）　現行PHEVのEV航続は19インチ86km・17インチ102kmで16km差",
+    "summary": "Responseのスクープ班は、5代目プリウスの大幅改良を国内発売5年目の2028年と予想した（トヨタは日程を公表していない）。現行PHEV（G/Z）は2.0L直4・システム223ps・電池13.59kWhで共通だが、WLTCの交流電力量消費率は19インチ車138Wh/km、17インチ車115Wh/km、EV走行換算距離は86kmと102kmで、17インチ車は20kg軽い。改良で19インチ車のEV航続が90kmに届くかが注目点としている。",
+    "note": "航続×電費で実際に使う電力量を逆算すると、19インチ：86×0.138 ≈ 11.9kWh、17インチ：102×0.115 ≈ 11.7kWh で、総容量13.59kWhの約86〜87%をEV走行に使っている計算（交流電力量なので充電損失を含む）。電費差は 138/115 ≈ 1.20 で約20%。転がり抵抗 F_r = C_rr·m·g と空力 F_a = ½ρC_dAv² のうち、19インチ化で C_rr や前面形状が変わることが主因と考えられる（20kgの重量差だけでは約1%、推測）。改良時期はスクープによる予想。"
+   },
+   "en": {
+    "title": "Toyota Prius major update expected in 2028 (scoop): current PHEV EV range is 86 km on 19-inch wheels vs 102 km on 17s",
+    "summary": "Response's scoop team expects a major update to the fifth-generation Prius in 2028, five years after its Japan launch (Toyota has not announced a date). The current PHEV (G/Z) shares a 2.0-litre four, 223 PS system output and a 13.59 kWh battery, yet WLTC AC energy consumption is 138 Wh/km on 19-inch wheels and 115 Wh/km on 17s, giving 86 km versus 102 km of EV range, and the 17-inch car is 20 kg lighter. Whether the 19-inch car's EV range reaches 90 km after the update is the point to watch.",
+    "note": "Range × consumption gives the energy actually used: 19-inch 86×0.138 ≈ 11.9 kWh, 17-inch 102×0.115 ≈ 11.7 kWh, i.e. about 86-87% of the 13.59 kWh gross capacity (AC figures include charging losses). The consumption gap is 138/115 ≈ 1.20, about 20%. Of rolling resistance F_r = C_rr·m·g and aero drag F_a = ½ρC_dAv², changes in C_rr and frontal shape with the 19-inch tyres are likely the main cause (20 kg alone would be about 1%; speculative). The update timing is a scoop prediction."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/10/420064.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-toyota-hilux-hybrid-phev-confirmed",
+   "date": "2026-12-07",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ「ハイラックス」に48Vマイルドを超えるHV/PHEVを設定へ　南アフリカ法人社長が言及",
+    "summary": "Motor1によると、南アフリカトヨタのアンドリュー・カービー社長がCars.co.zaの取材で、ハイラックスにハイブリッドまたはPHEVを設定すると述べた。ハイラックスはガソリン、ディーゼル、EVを販売中で、水素車は2028年に予定されている。現行の48Vマイルドハイブリッドは2.8Lターボディーゼルを小型モーター・ジェネレーターで補助するだけで、モーター単独では車輪を駆動しない。",
+    "note": "マイルドHV（P0/P1型）はエンジン補助と回生が主で、モーター単独走行ができない。ストロングHV/PHEVでは駆動用モーター出力 P_m が大きく、回生で回収できるエネルギー E = ½m(v₁² − v₂²)·η_regen の割合が増える。ピックアップは車重 m が大きいため回生の効果は大きい一方、けん引や悪路での連続高負荷では電池の熱管理が課題になる（一般論）。HV方式（シリーズ／パラレル）や4WD構成は記事に記載なし。"
+   },
+   "en": {
+    "title": "Toyota Hilux to get a hybrid or PHEV beyond its 48V mild hybrid, says Toyota South Africa's president",
+    "summary": "According to Motor1, Toyota South Africa Motors president Andrew Kirby told Cars.co.za that the Hilux will get a hybrid or plug-in hybrid. The Hilux is already sold with petrol, diesel and electric drivetrains, with a hydrogen model due in 2028. The current 48V mild hybrid only assists the 2.8-litre turbodiesel with a small motor-generator and cannot drive the wheels on its own.",
+    "note": "A mild hybrid (P0/P1) mainly assists the engine and regenerates, but cannot drive on the motor alone. A full hybrid or PHEV has a larger traction motor P_m and recovers more of E = ½m(v₁² − v₂²)·η_regen. A pickup's high mass makes regen worthwhile, but sustained high load when towing or off-road makes battery thermal management a challenge (general point). The hybrid type (series/parallel) and 4WD layout are not stated."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/817939/toyota-hilux-hybrid-confirmed-production/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-maserati-tridente-concept-v8-nettuno",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "マセラティ、ガルウイングのGTコンセプト「トリデンテ」を公開　新世代ツインターボV8「ネットゥーノ」開発を予告、2028年量産の可能性",
+    "summary": "マセラティは12月10日、モデナ本社の「マセラティ デイ」でコンセプトカー「トリデンテ」を公開した。トライデントロゴ誕生100周年に合わせた、新デザイン方向「エモーショナル・モダニティ」を示すモデルで、新世代V8「ネットゥーノ」の開発も予告した。Autocarは新しいツインターボV8を積み2028年に量産化される可能性があるとし、室内は現行車より物理スイッチを重視する。Motor1によると、同日発表の事業計画ではカバーするセグメントを現在の35%から75%に広げる目標を掲げた。",
+    "note": ""
+   },
+   "en": {
+    "title": "Maserati reveals the gull-winged Tridente GT concept and previews a new-generation twin-turbo V8 'Nettuno', with production possible in 2028",
+    "summary": "At 'Maserati Day' at its Modena headquarters on December 10, Maserati revealed the Tridente concept. Marking 100 years of the trident logo, it embodies the new 'Emotional Modernity' design direction, and Maserati also announced development of a new-generation 'Nettuno' V8. Autocar reports it uses a new twin-turbo V8 and could reach production in 2028, with more physical controls inside than current models. According to Motor1, the business plan presented the same day aims to expand segment coverage from 35% to 75%.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164165.html"
+    },
+    {
+     "name": "Autocar",
+     "url": "https://www.autocar.co.uk/car-news/new-cars/new-maserati-tridente-v8-gt-previews-brands-new-look"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818359/maserati-future-product-plan/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-eve-energy-100c-motorsport-cell",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "CN",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "EVE Energy、モータースポーツ用に100C超の充放電セルを発表　電極を約60%薄くし、使用温度上限を40℃引き上げ",
+    "summary": "中国の電池メーカーEVE Energyは、モータースポーツ向けに充放電レート100C超をうたうセルを公開した。理論上は36秒で満充電でき、放電レートは一般的なEV電池の全開加速時の約30倍とされる。電極は従来の高出力電池より約60%薄く、新しい電解液と合わせて使用温度範囲の上限を40℃引き上げたという（CarNewsChinaの報道を引用）。",
+    "note": "Cレートと時間の関係は t = 1/C [h]、100Cなら 3,600/100 = 36秒。電流は I = C·Q で、仮定値 Q=5Ahのセルなら500A。発熱は P = I²·R_int なので、電流を上げるほど内部抵抗の低減が必須になる。電極を薄くするとイオンの拡散距離 L が短くなり、拡散時間 τ ≈ L²/D（D：拡散係数）が2乗で短縮する一方、活物質の比率が下がりエネルギー密度は下がる（一般論）。"
+   },
+   "en": {
+    "title": "EVE Energy unveils a 100C+ cell for motorsport with electrodes about 60% thinner and a 40°C higher operating-temperature limit",
+    "summary": "Chinese battery maker EVE Energy has shown a motorsport cell said to charge and discharge at over 100C, which would theoretically allow a full charge in 36 seconds; its discharge rate is said to be about 30 times that of a typical EV battery at full acceleration. Its electrodes are about 60% thinner than conventional high-power cells, and together with a new electrolyte this raises the upper operating-temperature limit by 40°C (citing a CarNewsChina report).",
+    "note": "C-rate and time: t = 1/C [h], so 100C means 3,600/100 = 36 s. Current is I = C·Q; for an assumed 5 Ah cell that is 500 A. Heat is P = I²·R_int, so lower internal resistance becomes essential. Thinner electrodes shorten the ion diffusion length L, and diffusion time τ ≈ L²/D (D: diffusivity) falls with the square, but the share of active material drops and so does energy density (general point)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/eve-energy-unveils-100c-battery-cell-for-motorsports/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-bmw-gen6-46mm-cell-765whl",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "primary",
+   "ja": {
+    "title": "BMW、第6世代（Gen6）円筒セルの詳細を公開　直径46mm・高さ95/120mm、体積エネルギー密度は最大765Wh/L",
+    "summary": "BMWは自社開発の第6世代高電圧電池のセルについて、直径46mm・高さ95mmまたは120mm、NMC系の正極で、体積エネルギー密度は形状により最大765Wh/Lと公表した。開発はミュンヘンのBattery Cell Competence Center（2019年から）で行っている。Electrekによると、Gen6は前世代比で充電速度30%向上・航続30%増を掲げ、新型i3は8か国5,886.7kmを平均275kWで充電時間3時間未満で走り、iX3は1回の充電で1,000km超を走った。",
+    "note": "円筒セルの体積は V = π(d/2)²·h。46mm×95mm（4695）で約0.158L、46mm×120mm（46120）で約0.199L。765Wh/Lを当てはめると約121Whと約152Wh（どちらの形状が765Wh/Lかは記事で特定されず、仮定の計算）。直径を大きくすると1セルあたりの容量が増え、パック内のセル数と溶接点・BMS監視点が減る一方、セル中心部の放熱距離が伸びるため、タブレス電極などで内部抵抗と発熱を抑える必要がある（一般論）。"
+   },
+   "en": {
+    "title": "BMW details its Gen6 cylindrical cells: 46 mm diameter, 95/120 mm tall, up to 765 Wh/L",
+    "summary": "BMW said its in-house sixth-generation high-voltage cells are 46 mm in diameter and either 95 or 120 mm tall, use an NMC cathode and reach up to 765 Wh/L depending on format. They are developed at its Battery Cell Competence Center in Munich (since 2019). According to Electrek, Gen6 promises 30% faster charging and 30% more range than the previous generation; the new i3 covered 5,886.7 km across eight countries with under three hours of charging at an average of 275 kW, and the iX3 exceeded 1,000 km on one charge.",
+    "note": "Cylinder volume is V = π(d/2)²·h: about 0.158 L for 46×95 mm (4695) and 0.199 L for 46×120 mm (46120). At 765 Wh/L that is roughly 121 Wh and 152 Wh (the article does not say which format reaches 765 Wh/L; assumed calculation). A larger diameter raises capacity per cell and cuts cell count, weld points and BMS sense points per pack, but lengthens the heat path from the core, so tabless electrodes and similar are needed to limit resistance and heat (general point)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/bmw-shares-insights-into-gen6-battery-development/"
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07-bnef-battery-pack-price-up-5pct-2026",
+   "date": "2026-12-07",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BNEF調査：2026年の電池パック価格は世界平均で5%上昇　2010年の調査開始以来2度目の値上がり、定置用ラックは23%高の89ドル/kWh",
+    "summary": "BloombergNEFの年次調査で、2026年の電池パック価格は世界平均で5%上がった。値上がりは2010年の調査開始以来2022年に次ぐ2度目で、定置用蓄電の需要増、原材料コスト、通商政策が要因とされる。BNEFは2025年12月時点で2026年は3%下がり105ドル/kWhになると予想していた。前年は8%下がって108ドル/kWhだった。定置用はラック単位の平均価格が23%上がり89ドル/kWhと、上昇幅が最も大きかった。",
+    "note": "前年108ドル/kWhに5%を掛けると約113ドル/kWh（記事の数値からの計算値で、BNEFの公表値は要確認）。仮定値で75kWhのEVパックなら 75×(113−108) ≈ 375ドルのコスト増。予想（105ドル）との差は約8ドル/kWhで、75kWhでは約600ドル。"
+   },
+   "en": {
+    "title": "BNEF: battery pack prices rose 5% globally in 2026, only the second increase since 2010; stationary racks up 23% to $89/kWh",
+    "summary": "BloombergNEF's annual survey found battery pack prices rose 5% globally in 2026, only the second increase since the survey began in 2010 after 2022, driven by stationary-storage demand, raw material costs and trade policy. In December 2025 BNEF had forecast a 3% fall to $105/kWh for 2026; the previous year prices had dropped 8% to $108/kWh. Stationary storage saw the steepest rise, with average rack-level prices up 23% to $89/kWh.",
+    "note": "Applying 5% to last year's $108/kWh gives about $113/kWh (calculated from the article's figures; BNEF's published value needs confirmation). For an assumed 75 kWh EV pack that is 75×(113−108) ≈ $375 more. Versus the $105 forecast, the gap is about $8/kWh, or about $600 for 75 kWh."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/07/battery-prices-rise-by-five-per-cent-in-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-china-nov-caam-nev-2-05m-bev-overtakes-ice",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略",
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国11月のNEV販売は205万台で初の200万台超（CAAM、前年比12.5%増）　BEVは27.6%増の149.3万台、PHEVは14.5%減",
+    "summary": "中国汽車工業協会（CAAM）によると、11月のNEV販売は前年同月比12.5%増の205万台で、初めて200万台を超えた。BEVは27.6%増の149.3万台で過去最高、PHEVは14.5%減。1〜11月の自動車輸出は初めて1,000万台を超え、その半分以上がNEVだった。Electrekが紹介したEmberの分析では、2026年11月までの12か月の新車登録でBEVが41%となり、ガソリン・ディーゼル・従来型HVの合計40%を初めて上回った。",
+    "note": ""
+   },
+   "en": {
+    "title": "China's NEV sales hit 2.05 million in November, the first month above 2 million (CAAM, +12.5%); BEVs up 27.6% to 1.493 million, PHEVs down 14.5%",
+    "summary": "According to the China Association of Automobile Manufacturers (CAAM), NEV sales rose 12.5% year on year to 2.05 million in November, topping 2 million for the first time. BEV sales rose 27.6% to a record 1.493 million while PHEVs fell 14.5%. Vehicle exports in January-November exceeded 10 million for the first time, more than half of them NEVs. An Ember analysis cited by Electrek found BEVs took 41% of new registrations in the 12 months to November 2026, overtaking the 40% share of petrol, diesel and conventional hybrids combined for the first time.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/10/china-nov-2026-nev-sales-caam/"
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-volvo-ceo-critical-situation-layoffs",
+   "date": "2026-12-12",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ボルボ・カーズCEOが社内で「危機的状況」と説明と報道　大規模削減とEX60増産を計画、株価は14%下落し最安値",
+    "summary": "InsideEVsによると、スウェーデン紙の報道で、ボルボ・カーズのCEOが従業員に危機的な状況だと伝え、大規模な人員削減とEX60の増産を計画していることが明らかになった。報道後、株価は14%下がって上場来安値となった。第3四半期の調整後営業損益は37億スウェーデン・クローナ（3億5,400万ドル）の赤字で、前年同期は58億クローナ（5億5,500万ドル）の黒字だった。EVの販売は伸びているが、利益率の高いエンジン車の販売減が収益を圧迫している。",
+    "note": ""
+   },
+   "en": {
+    "title": "Volvo Cars CEO reportedly tells staff the situation is 'critical': mass layoffs and higher EX60 output planned, shares down 14% to a record low",
+    "summary": "According to InsideEVs, a Swedish newspaper reported that Volvo Cars' CEO told staff the company faces a critical situation, with mass layoffs and higher EX60 production planned. The shares fell 14% to a record low after the report. Third-quarter adjusted operating result was a SEK 3.7 billion ($354 million) loss, versus a SEK 5.8 billion ($555 million) profit a year earlier. EV sales are rising, but falling sales of more profitable combustion models are hurting earnings.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/818583/volvo-critical-situation-financially/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-audi-georgia-plant-vw-board-delay",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "アウディ初の米国工場（約40億ドル、ジョージア州ペリー）、VW監査役会の決議が12月10日からクリスマス前まで延期",
+    "summary": "Motor1によると、アウディQ9を生産する予定のジョージア州ペリー工場（約40億ドル）について、12月10日に予定されていたVWグループ監査役会の採決が延期され、クリスマス前のいずれかの日に行われる。アウディの監査役会は12月7日に全会一致で承認済みだが、VW監査役会（株主側と労働側が10人ずつの20人）で3分の2以上の賛成が必要で、承認は確実ではない。",
+    "note": ""
+   },
+   "en": {
+    "title": "Audi's first US plant (about $4 billion, Perry, Georgia): VW supervisory board vote pushed from December 10 to before Christmas",
+    "summary": "According to Motor1, the VW Group supervisory board vote on Audi's planned plant in Perry, Georgia (about $4 billion, to build the Q9), scheduled for December 10, has been postponed to sometime before Christmas. Audi's own board approved it unanimously on December 7, but VW's 20-member board, split evenly between shareholder and labour representatives, needs a two-thirds majority, and approval is not guaranteed.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818452/audi-q9-us-plant-decision/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-cpuc-decision-26-12-001-robotaxi-odd",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "カリフォルニア州CPUC、ロボタクシー規則の第1弾（Decision 26-12-001）を採択　運行可能な場所と時間の公開を義務化、テスラの営業秘密の主張を退ける",
+    "summary": "カリフォルニア州公益事業委員会（CPUC）は12月3日にDecision 26-12-001を採択し、今週正式に発行した。2025年8月に始めた自動運転配車の規制見直しの第1弾で、より多くの事業者に自動運転で走れる場所と時間の公開を求め、これを営業秘密とするテスラの主張を退けた。一方で、免除の年次再確認や、ODD拡大時の30日前の新たな確認手続きを廃止するなど、業界全体の事務負担を減らした。テスラは2025年3月にチャーター旅客運送の許可を得たが、州の4つの自動運転旅客プログラムのいずれにも入っておらず、現時点で公開義務の対象外（Electrek）。",
+    "note": ""
+   },
+   "en": {
+    "title": "California's CPUC adopts first robotaxi rules (Decision 26-12-001): operators must publish where and when they drive autonomously, rejecting Tesla's trade-secret claim",
+    "summary": "The California Public Utilities Commission adopted Decision 26-12-001 on December 3 and formally issued it this week. It is the first set of rules from the proceeding opened in August 2025 to rewrite autonomous ride-hailing regulation: more operators must publish where and when their vehicles can drive themselves, and Tesla's argument that this is a trade secret was rejected. It also cuts paperwork, ending annual re-attestation of exemptions and the new 30-day attestation when an operator expands its ODD. Tesla holds a charter-party carrier permit from March 2025 but is in none of the state's four AV passenger programs, so it does not yet have to publish anything (Electrek).",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-tier4-suzuyo-autonomous-truck-tomei",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "ADAS"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "ティアフォーと鈴与、東名高速と周辺一般道で自動運転トラックの実証を2027年1〜2月に実施　国交省の支援事業",
+    "summary": "ティアフォーは、国土交通省の「自動運転トラック実証支援事業」に採択された鈴与・鈴与自動車運送と組み、幹線輸送の自動化基盤づくりを始めた。Autowareを基にした自動運転ソフト「Pilot.Auto」と遠隔監視システム「Web.Auto」を載せたコンテナトレーラー1台で、東名高速の一部区間でのレベル2走行と、港湾・内陸拠点周辺の一般道を含む全ルートの走行データ計測・検証を2027年1〜2月に行う。",
+    "note": ""
+   },
+   "en": {
+    "title": "Tier IV and Suzuyo to test an autonomous truck on the Tomei Expressway and nearby local roads in January-February 2027 under a transport ministry programme",
+    "summary": "Tier IV has teamed up with Suzuyo and Suzuyo Jidosha Unso, selected for the transport ministry's autonomous-truck demonstration support programme, to build a base for automated trunk-line freight. Using one container trailer fitted with Tier IV's Autoware-based 'Pilot.Auto' driving software and 'Web.Auto' remote monitoring, they will run Level 2 driving on part of the Tomei Expressway and measure and verify driving data over the whole route, including local roads around port and inland hubs, in January-February 2027.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/11/420075.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-valeo-wayve-parking-l2plus",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "ADAS"
+   ],
+   "prio": 1,
+   "conf": "primary",
+   "ja": {
+    "title": "ヴァレオとWayveが提携、「Wayve AI Driver」をヴァレオの車載アーキテクチャと自動駐車機能に事前統合　L2++製品群として量産向けに提供",
+    "summary": "ヴァレオとWayveは12月10日、WayveのエンドツーエンドAI運転ソフト「Wayve AI Driver」を、ヴァレオの車載グレードのシステムアーキテクチャと自動駐車ソフトに事前統合する技術提携を発表した。シングルSoC／マルチSoC構成を選べるレベル2++の製品群として、世界のOEMに量産向けに提供する。両社はすでに大手OEMの複数の量産プログラムを支援しているという。",
+    "note": ""
+   },
+   "en": {
+    "title": "Valeo and Wayve partner to pre-integrate 'Wayve AI Driver' with Valeo's automotive architecture and automated parking, offered as an L2++ product family",
+    "summary": "On December 10 Valeo and Wayve announced a technical partnership to pre-integrate Wayve's end-to-end AI driving software, Wayve AI Driver, with Valeo's automotive-grade system architecture and automated parking software. It will be offered to global automakers as a production-ready Level 2++ product family with single-SoC or multi-SoC configurations. The two companies say they already support several major production programmes at large automakers.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/11/420077.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-ev-motors-japan-halts-business",
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略",
+    "品質"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "EVバスのEVモーターズ・ジャパンが事業停止、2027年1月ごろ破産手続きへ　スポンサーのイクヨが譲受を見送り",
+    "summary": "EVモーターズ・ジャパン（北九州市）は12月7日に事業を停止した。民事再生のスポンサーだったイクヨと8月10日に事業譲渡契約を結んでいたが、資産評価で債権者と折り合わず、東京地裁の評価で譲渡価格を大幅に上げる必要が出たため、イクヨは追加投資も含めて検討した結果、12月7日に譲受を見送った。東京地裁は12月中旬〜下旬に再生手続きの廃止を決め、約1か月後に破産手続きが始まる見通し。納入済み車両の修理・部品供給・リコール対応の引き継ぎ先は示されていない。",
+    "note": ""
+   },
+   "en": {
+    "title": "EV bus maker EV Motors Japan halts business, bankruptcy expected around January 2027 after sponsor Ikuyo pulls out",
+    "summary": "EV Motors Japan (Kitakyushu) stopped operating on December 7. It had signed a business-transfer agreement on August 10 with Ikuyo, its civil-rehabilitation sponsor, but creditors disagreed over asset valuation and a Tokyo District Court valuation required a much higher price, so Ikuyo, also weighing the extra investment needed, decided on December 7 not to proceed. The court is expected to end the rehabilitation in mid-to-late December, with bankruptcy proceedings starting about a month later. No successor has been named for repairs, parts supply or recall work on buses already delivered.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/11/420113.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-honda-shikama-ceo-official-april-2027",
+   "date": "2026-12-10",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "ホンダ、四竈真人取締役（49歳）の社長昇格を正式発表　2027年4月1日付、三部氏は代表権のない会長に　EV投入時期の見直しも表明",
+    "summary": "ホンダは12月10日に記者会見を開き、四竈真人取締役を2027年4月1日付で社長に昇格させると正式に発表した（12月5日の日経報道の続報）。三部敏宏社長は代表権のない取締役会長となり、執行から離れて対外活動を担う。40代の社長は1973年に45歳で就いた河島喜好氏以来。四竈氏は2013年にハイブリッドの駆動制御技術の共同発明者となった経歴を持ち、意思決定の高速化とEV投入時期の見直しを掲げた（Carscoops）。electriveはHandelsblattを引用し、2025/2026年度にEV関連の評価損で4,140億円の営業赤字になったと伝えている。",
+    "note": ""
+   },
+   "en": {
+    "title": "Honda officially names director Mahito Shikama (49) as president from April 1, 2027; Mibe becomes chairman without representative rights, and EV timing will be reviewed",
+    "summary": "At a press conference on December 10, Honda formally announced that director Mahito Shikama will become president on April 1, 2027 (following the Nikkei report of December 5). President Toshihiro Mibe becomes chairman without representative rights, leaving executive duties to focus on external roles. He is the first Honda president in his 40s since Kiyoshi Kawashima took over at 45 in 1973. Shikama co-invented hybrid powertrain control technology in 2013 and has pledged faster decision-making and a review of EV launch timing (Carscoops). electrive, citing Handelsblatt, reports that write-downs on EV projects led to an operating loss of 414 billion yen in fiscal 2025/2026.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/11/420081.html"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2343552/new-honda-ceo/"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/"
     }
    ]
   }
