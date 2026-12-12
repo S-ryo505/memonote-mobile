@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:00:29+09:00",
+  "updated": "2026-12-12T10:01:59+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -10722,6 +10722,531 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-gpt-6-3-astra",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "モデル",
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 1,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、新しい最上位モデル「GPT-6.3 Astra」を公開　音声・動画を文字起こしなしで直接処理、Plus・Pro・Businessは利用枠が6.2 Astraの3倍",
+        "summary": "OpenAIは12月11日、GPT-6.2 Astraの公開から1か月足らずで後継のGPT-6.3 Astraを出した。音声と動画を文字起こしを介さずに直接扱え、CodexとResponses APIでは数時間から1日以上自律的に作業を続ける「持続モード」が使える。OpenAIはTerminal-Bench 4.1でGemini 4 NeonとClaude Fable 5.2を上回り、タスク当たりコストはFable 5.2の10分の1としている。一方The DecoderによるとArtificial Analysisの総合指数は64点で、Fable 5.2の65点に次ぐ2位（タスク当たりコストは約4分の1）。",
+        "note": "仕事での使いどころ：会議の録画や試験車の車載動画をそのまま渡して要点を聞く用途が候補。ChatGPT Plus・Pro・Businessでは利用枠が3倍になるため、先月上限に当たっていた人は試しやすい。注意点：ベンチマークの順位は評価機関・指標で入れ替わる（OpenAI発表とArtificial Analysisで順位が異なる）。社内動画・音声の入力は社内ルールの確認が先。持続モードは長時間API課金が続く可能性があり、上限設定を要確認。日本での提供条件は要確認。"
+      },
+      "en": {
+        "title": "OpenAI releases GPT-6.3 Astra: native audio and video input, and 3x the GPT-6.2 Astra usage for Plus, Pro and Business",
+        "summary": "On December 11, less than a month after GPT-6.2 Astra, OpenAI released its successor, GPT-6.3 Astra. It processes audio and video directly without going through transcripts, and a new persistent mode in Codex and the Responses API lets it work autonomously for hours, sometimes more than a day. OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable 5.2's cost per task, while The Decoder reports it ranks second on the Artificial Analysis index with 64 points, behind Fable 5.2 at 65, at about a quarter of the cost per task.",
+        "note": "How to use it at work: try handing it meeting recordings or in-vehicle test videos directly and asking for the key points. Plus, Pro and Business users get 3x the usage, so those who hit limits last month have more room. Caveats: rankings differ by evaluator and benchmark (OpenAI's own claims and Artificial Analysis disagree). Check company rules before uploading internal video or audio. Persistent mode may keep API charges running for a long time, so confirm spending caps. Availability details for Japan need confirmation."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-mazda-openai-design-agents",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "エージェント",
+        "データ分析"
+      ],
+      "prio": 1,
+      "conf": "primary",
+      "ja": {
+        "title": "マツダとOpenAI、AIエージェントで車両設計を検討　CX-5の空力でエージェント16体がスポイラー形状を探索し、OpenFOAMで抗力9.3%減と推定",
+        "summary": "OpenAIは12月9日、マツダと進めるAIエージェントによる自動車設計の取り組みを公表した。衝突部品の検討では約24時間で数十案を試し、量産パネルより局所的な圧力欠損が12.8%小さい案を見つけた。空力では2017年型CX-5を対象に、OpenAIの社内モデルで動くエージェントを4体×4チーム編成して全抵抗の低減を狙い、選んだスポイラー形状をOpenFOAMで長時間計算した結果、基準形状より抗力9.3%減と推定された。",
+        "note": "仕事での使いどころ：「形状案の生成→CAE実行→結果比較→次の案」の反復をエージェントに回させる例として、自部門のシミュレーション業務（制御ではMILSの条件振りなど）に置き換えて検討できる。注意点：数値はシミュレーション上の推定で、風洞・実車での確認は記事の範囲では不明（要確認）。使われたのはOpenAIの社内モデルで、一般提供のモデルで同じ結果になるかは不明。設計データを社外AIに渡す場合は契約・情報管理の確認が必要。"
+      },
+      "en": {
+        "title": "Mazda and OpenAI test AI agents for vehicle design: 16 agents explore CX-5 spoiler shapes, OpenFOAM estimates 9.3% lower drag",
+        "summary": "On December 9, OpenAI described its work with Mazda on using AI agents for automotive design. For a crash component, the agents tested dozens of designs in about 24 hours and found one with a 12.8% smaller local pressure deficit than the production panel. For aerodynamics, four teams of four agents, each running an internal OpenAI model, worked on reducing total drag of a 2017 Mazda CX-5; a longer OpenFOAM run on the chosen spoiler shape estimated 9.3% lower drag than the baseline.",
+        "note": "How to use it at work: it is a template for letting agents loop through 'generate a design, run CAE, compare, propose the next one', which you could map onto your own simulation work (for control, sweeping MILS conditions). Caveats: the figures are simulation estimates; wind-tunnel or vehicle validation is not described in the article (needs confirmation). The agents ran on an internal OpenAI model, so results with public models are unknown. Sending design data to an external AI requires contract and information-security checks."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-mai-code-2-1",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "モデル",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Microsoftの「MAI Code 2.1」、GitHub Copilotとの組み合わせでGPT-6.2 Astra＋Codexと同じ53点　100万トークン当たり入力0.5ドル・出力2.5ドル",
+        "summary": "Artificial Analysisは12月10日、MicrosoftのMAI Code 2.1がコーディング評価でGPT-6.2 Astraと同水準だと報告した。MAI Code 2.1＋GitHub Copilotは53点でGPT-6.2 Astra＋Codexと同点、Gemini 4 Neon、Claude Fable 5.2、Claude Opus 5.5には届かない。料金は100万トークン当たり入力0.5ドル・出力2.5ドルで、タスク当たりコストはGPT-6.2 Astraの約10分の1とされた。",
+        "note": "仕事での使いどころ：GitHub Copilotを社内導入済みなら、解析スクリプトや試験ツールの作成でモデル選択肢として比べる価値がある。注意点：MAI Code 2.1は11月17日発表の「MAI Code 2」の更新版と見られる、と記事は推測として書いており、Microsoftの正式な位置づけは要確認。Copilotで選べるプラン・提供時期は要確認。"
+      },
+      "en": {
+        "title": "Microsoft's MAI Code 2.1 ties GPT-6.2 Astra + Codex at 53 points when paired with GitHub Copilot; $0.50 input / $2.50 output per million tokens",
+        "summary": "On December 10, Artificial Analysis reported that Microsoft's MAI Code 2.1 performs on par with GPT-6.2 Astra in coding. MAI Code 2.1 with GitHub Copilot scored 53 points, tied with GPT-6.2 Astra with Codex, though below Gemini 4 Neon, Claude Fable 5.2 and Claude Opus 5.5. Priced at $0.50 input and $2.50 output per million tokens, its cost per task is about one-tenth of GPT-6.2 Astra.",
+        "note": "How to use it at work: if your company already uses GitHub Copilot, compare it as a model option for writing analysis scripts or test tools. Caveats: the article only speculates that MAI Code 2.1 is an update to MAI Code 2, announced November 17; Microsoft's official positioning needs confirmation, as do the Copilot plans and timing in which it can be selected."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-mozilla-gpt6-cyber-firefox",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Mozilla、GPT-6 Cyberを組み込んだエージェント型の検査で約3週間にFirefoxのバグ146件を発見　うち17件が深刻度「高」",
+        "summary": "OpenAIは12月11日、Mozillaの事例を公開した。Mozillaは長年堅牢化してきたFirefoxの現行コードに対し、GPT-6 Cyberを使ったエージェント型のワークフローで約3週間検査し、146件のバグを報告、うち17件が深刻度の高いものだった。見つかった問題はMozillaのブラウザ技術者が評価し、修正も人がレビューしてから利用者に届ける体制をとっている。",
+        "note": "仕事での使いどころ：車載ソフトや社内ツールのコードレビューで、AIを「候補を大量に出す係」、人を「判定・修正承認の係」と分ける運用の参考になる。注意点：OpenAI自身の顧客事例であり、誤検出の件数や比率は記事に書かれていない（要確認）。AIのセキュリティ指摘には存在しない脆弱性を作り上げる例も報告されているため、人の判定は省けない。"
+      },
+      "en": {
+        "title": "Mozilla finds 146 Firefox bugs in about three weeks with an agentic GPT-6 Cyber workflow, 17 of them high-severity",
+        "summary": "On December 11, OpenAI published a Mozilla case study. Running an agentic workflow built on GPT-6 Cyber against current Firefox code, a browser hardened over decades, Mozilla reported 146 bugs in about three weeks of testing, 17 of them high-severity. Mozilla's browser engineers assess each finding and review fixes before they reach users.",
+        "note": "How to use it at work: a useful model for code review of in-vehicle software or internal tools, where AI generates many candidate findings and humans judge them and approve fixes. Caveats: this is OpenAI's own customer story and does not give false-positive counts or rates (needs confirmation). AI security reviewers have also been reported to invent nonexistent vulnerabilities, so human judgment cannot be skipped."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-openai-energy-water-per-query",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "モデル"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、ChatGPT・Codexの1クエリ当たり電力と水を初公表　中央値は0.33Wh・水0.002ml、平均は2.9Wh・0.97ml",
+        "summary": "OpenAIは12月9日、ChatGPTとCodexが1回の依頼に使う電力・水・排出量の推定を公表した。7月のクエリをデータセンターの記録から推定し、複数ステップ処理や検索、画像・音声処理、冷却・予備設備分も1クエリに含めた。電力は中央値0.33Wh・平均2.9Wh、データセンターでの水は中央値0.002ml・平均0.97mlで、3〜7月に1クエリ平均の電力は27%、水は49%減ったという。",
+        "note": "仕事での使いどころ：社内でAI利用の環境負荷を問われたときに、中央値・平均・90パーセンタイルの3つで示した一次資料として引用できる。注意点：OpenAIの自己算出で第三者検証の有無は記事からは不明（要確認）。平均が中央値の約9倍で、長い処理ほど大きく消費する分布である点に注意。他社サービスにはそのまま当てはまらない。"
+      },
+      "en": {
+        "title": "OpenAI publishes per-query electricity and water for ChatGPT and Codex: median 0.33 Wh and 0.002 ml, average 2.9 Wh and 0.97 ml",
+        "summary": "On December 9, OpenAI published estimates of the electricity, water and emissions used per ChatGPT and Codex query. Based on data-center records for July queries, it counts multi-step processing, web search, image and audio processing, plus cooling and backup equipment as part of one query. Electricity was 0.33 Wh at the median and 2.9 Wh on average; data-center water was 0.002 ml at the median and 0.97 ml on average. From March to July, average per-query electricity fell 27% and water 49%.",
+        "note": "How to use it at work: when asked about the environmental footprint of AI use, this is a primary source reporting median, average and 90th-percentile figures. Caveats: these are OpenAI's own estimates and the article does not say whether they were independently verified (needs confirmation). The average is about nine times the median, meaning long tasks consume far more. The figures do not apply directly to other providers."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-synthid-detector-c2pa",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "画像・動画",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Google「SynthID Detector」がC2PAの来歴情報も確認可能に　画像のAI判定をまとめた「Verify AI API」もGoogle Cloudで一般提供",
+        "summary": "Googleは12月10日、アップロードした画像・動画・音声について、SynthIDの電子透かしに加えてC2PA（コンテンツ来歴情報）も確認できるようSynthID Detectorを更新した。SynthIDの透かしはGoogleのほかOpenAI、NVIDIA、Kakao、Apple、新たに加わったHeyGenの生成物に入る。The VergeによるとC2PAはAdobe Photoshopや、Canon・Nikon・Sonyのカメラなどが対応しており、使ったアプリや編集履歴が表示される。",
+        "note": "仕事での使いどころ：社外から届いた写真・動画（不具合の証拠写真、SNSで出回る自社車両の画像など）がAIで作られたり編集されたりしていないかを確かめる1手段になる。注意点：透かしやC2PAが付いていない、または削除された画像は判定できないため「検出されない＝本物」ではない。Verify AI APIは画像のみ対応で、料金は要確認。"
+      },
+      "en": {
+        "title": "Google's SynthID Detector now checks C2PA content credentials; Verify AI API for image detection becomes generally available on Google Cloud",
+        "summary": "On December 10, Google updated SynthID Detector so that uploaded images, video and audio are checked for C2PA content credentials as well as SynthID watermarks. SynthID watermarks are embedded by Google and partners including OpenAI, NVIDIA, Kakao, Apple and new partner HeyGen. According to The Verge, C2PA is supported by tools such as Adobe Photoshop and cameras from Canon, Nikon and Sony, and the detector shows which apps were used and the editing history.",
+        "note": "How to use it at work: one way to check whether photos or videos received from outside (evidence photos of a defect, images of your vehicles circulating on social media) were generated or edited by AI. Caveats: images without watermarks or C2PA data, or with them removed, cannot be judged, so 'not detected' does not mean 'authentic'. Verify AI API covers images only; pricing needs confirmation."
+      },
+      "src": [
+        {
+          "name": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-claude-artifacts-explore-page",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Claude、同僚が作ったアーティファクトを探せる「探索ページ」を追加　公開アーティファクトの厳選ページも",
+        "summary": "TechCrunchによると、AnthropicはClaudeで作った文書・ダッシュボード・小さなアプリなど（アーティファクト）を、同じ組織の同僚の作成分から探せるページを追加し、あわせて公開アーティファクトを選んで並べたページも出した。アーティファクト機能は2024年に導入されたもの。同じ記事は、OpenAIがカスタムGPTの大半の提供を終了し、作成者に「プラグイン」への移行を勧めているとも伝えている。",
+        "note": "仕事での使いどころ：部内で誰かが作った集計ツールや報告書テンプレートを探して再利用でき、同じものを各自が作り直す手間を減らせる。注意点：同僚に見える範囲（共有設定）と、対象プラン（Team・Enterpriseか等）は記事から確認できず要確認。社外秘データを含むアーティファクトの共有範囲は作成前に決めておく。カスタムGPTを業務で使っている場合は停止時期と移行先を要確認。"
+      },
+      "en": {
+        "title": "Claude adds an explore page for finding artifacts made by colleagues, plus a curated page of public artifacts",
+        "summary": "According to TechCrunch, Anthropic added a page where Claude users can find artifacts, the documents, dashboards and small apps created in Claude, made by colleagues in their organization, along with a curated page of public artifacts. Artifacts were introduced in 2024. The same article reports that OpenAI is shutting down most custom GPTs and encouraging creators to move them to 'plugins'.",
+        "note": "How to use it at work: you can find and reuse tally tools or report templates someone in your department already built, instead of everyone rebuilding them. Caveats: what colleagues can see (sharing settings) and which plans are covered (Team or Enterprise, etc.) are not confirmed in the article. Decide the sharing scope before building artifacts that contain confidential data. If your team relies on custom GPTs, check the shutdown date and migration path."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-canva-cora-agent",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "資料作成",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Canva、AIエージェント「Cora」を発表　プレゼン・文書・表・Webサイト・動画をまたいでデザインを統一して作成、4月のAIアシスタントを置き換え",
+        "summary": "Canvaは12月8日、自社の全フォーマットとツールを扱うAIエージェント「Cora」を発表した。プレゼン、文書、表、Webサイト、SNS投稿、動画、ホワイトボードなどを作り、複数の成果物の間でデザインをそろえられるという。4月の「AI 2.0」で出したAIアシスタントの後継で、Canva側の運用コストは前のアシスタントより90%以上低いとしている。",
+        "note": "仕事での使いどころ：報告会の資料と配布用1枚紙、社内ポータル用ページを同じデザインでまとめて作るような場面で試せる。注意点：対象プラン・料金・日本語対応は記事から確認できず要確認。社内資料をCanvaに上げる場合は会社がCanvaの利用を認めているか確認する。"
+      },
+      "en": {
+        "title": "Canva launches Cora, an AI agent that designs across presentations, docs, sheets, websites and video, replacing its April assistant",
+        "summary": "On December 8, Canva announced Cora, an AI agent that understands all of its formats and tools. It can create presentations, docs, sheets, websites, social posts, videos and whiteboards while keeping the design consistent across them. Cora replaces the AI assistant launched in April as part of Canva's AI 2.0 update, and Canva says it is more than 90% cheaper to operate.",
+        "note": "How to use it at work: try it when you need a review deck, a one-page handout and an intranet page in one consistent design. Caveats: plans, pricing and Japanese support are not confirmed in the article. Before uploading internal material, check whether your company permits Canva."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-ai-chip-shortage-car-prices",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "料金"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "AIデータセンターがメモリなど半導体を吸い上げ、2027年の米新車平均価格は300ドル上昇の見通し　データセンター側は通常の最大10倍の価格を払うことも",
+        "summary": "Ars Technicaは、Wall Street Journalの報道として、Mobility Globalの試算で2027年の米国新車の平均価格が300ドル上がる見通しだと伝えた。半導体メーカーが生産能力を大手テック企業向けに振り向け、特にメモリチップの確保でAIデータセンター以外の買い手が不利になっている。WSJによると、データセンター開発側は半導体に通常の市場価格の最大10倍を払うこともある。",
+        "note": "仕事での使いどころ：ECUやADAS向けメモリの調達リスクとして、部品選定・世代切り替えの議論で購買部門と情報を合わせる材料になる。注意点：300ドルは米国市場の平均に対する一社の試算で、日本市場や個別車種への影響は記事からは不明（要確認）。"
+      },
+      "en": {
+        "title": "AI data centers soak up memory and other chips; average new-car price in the US seen rising $300 in 2027",
+        "summary": "Ars Technica, citing Wall Street Journal reporting, says automotive intelligence firm Mobility Global expects the average US new-car price to be $300 higher in 2027. Chip suppliers are shifting capacity to Big Tech, leaving buyers other than AI data centers at a disadvantage, especially for memory chips. According to the WSJ, data center developers are sometimes willing to pay up to 10 times the normal market price for semiconductors.",
+        "note": "How to use it at work: treat it as a procurement risk for memory used in ECUs and ADAS, and share it with purchasing when discussing part selection and generation changes. Caveats: the $300 is one firm's estimate for the US market average; the effect on Japan or specific models is not covered (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-coding-agent-credential-leaks",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "AIコーディングエージェント経由の認証情報漏えいが1か月で4件表面化　Claude Codeの設定ファイルにAPIキー等が残った公開リポジトリは1,122件",
+        "summary": "@ITのまとめによると、11月にコーディングエージェント由来の認証情報漏えいが4つの形で公表された。Apiiroは11月5日、Claude Codeの設定ファイルにAPIキーやパスワードが残った公開リポジトリが1,122件あると発表。11月13日にCursorが過去の作業履歴に残った認証情報が侵入に使われた経緯を、11月21日にTogether AIがエージェントがコミットした認証情報の悪用による顧客プロンプト流出を公表し、11月24日にはInfrawatchが外部公開されたエージェントの乗っ取りで77件の認証情報が収集された攻撃を報告した。",
+        "note": "仕事での使いどころ：部内でClaude CodeやCursorを使ってスクリプトを書いている場合、「.claude/settings.local.json」などの設定ファイルや作業履歴をGitに入れていないか、.gitignoreを点検する。注意点：共通の原因は、エージェントに渡した認証情報が設定・履歴・プロンプトに残り続けることで、ツールの脆弱性だけの問題ではない。「今後確認しない」で許可したコマンドの内容も設定に記録されるため、許可する前に中身を確認する。"
+      },
+      "en": {
+        "title": "Four credential leaks via AI coding agents surfaced in one month; 1,122 public repos had API keys left in Claude Code settings files",
+        "summary": "According to @IT's roundup, credential leaks tied to coding agents came to light in four ways in November. On November 5, Apiiro said 1,122 public repositories contained API keys or passwords in Claude Code settings files. On November 13, Cursor explained that credentials left in past agent work history were used in a breach; on November 21, Together AI said credentials committed by an agent were abused to leak stored customer prompts; and on November 24, Infrawatch reported an attack that hijacked publicly exposed agents and harvested 77 credentials.",
+        "note": "How to use it at work: if your team writes scripts with Claude Code or Cursor, check .gitignore and make sure settings files such as .claude/settings.local.json and work histories are not committed to Git. Caveats: the common cause is that credentials given to agents persist in settings, history and prompts, not just tool vulnerabilities. Commands approved with 'don't ask again' are also recorded in settings, so check what you approve."
+      },
+      "src": [
+        {
+          "name": "@IT（ITmedia）",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-harvard-ai-software-bottleneck",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "AIエージェント導入でコード追加量は増えても、レビュー待ちが平均3.56日から約2日延長　ハーバード大が655社・約72万人の作業履歴4億4,500万件を分析",
+        "summary": "ハーバード大の研究者らは、開発分析基盤Jellyfishを使う655社・約72万人の2021年1月〜2026年8月の作業履歴（GitHub・Jira・Googleカレンダー、計4億4,500万件）を分析した。導入12か月後、追加コード行数はAIアシスタントで30.4%増、エージェントでさらに44.0%増えたが、Jiraのタスク完了数はアシスタントで1.5%減、エージェントで13.7%増にとどまった。コード提出から統合までの日数は導入前の平均3.56日から56.1%延びており、レビューが詰まり所になっていた。",
+        "note": "仕事での使いどころ：部内でAIによるコード・資料作成を増やすときは、作る量よりレビュー担当の負荷と待ち時間を指標として見る根拠になる。注意点：見出しの「2031年に最大76%減」は研究内の試算で、前提条件は記事・論文で要確認。対象はソフトウェア企業中心で、自動車の制御開発にそのまま当てはまるかは不明（推測）。"
+      },
+      "en": {
+        "title": "AI agents raise code output but stretch review wait from 3.56 days by about two more: Harvard analyzes 445 million work events at 655 firms",
+        "summary": "Harvard researchers analyzed 445 million work events (GitHub, Jira and Google Calendar) from about 720,000 people at 655 companies using the Jellyfish platform, from January 2021 to August 2026. Twelve months after adoption, lines of code added rose 30.4% with AI assistants and a further 44.0% with agents, but Jira task completions fell 1.5% with assistants and rose only 13.7% with agents. The time from code submission to merge grew 56.1% from a pre-adoption average of 3.56 days, making review the bottleneck.",
+        "note": "How to use it at work: when your team produces more code or documents with AI, track reviewer load and waiting time rather than output volume. Caveats: the headline 'up to 76% fewer IT engineers by 2031' is a projection within the study; check its assumptions in the article or paper. The sample is mostly software companies, so applicability to automotive control development is unclear (speculation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-nyt-sues-spacexsi-grok",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "NYT、SpaceXのAI部門（旧xAI）を著作権侵害で提訴　Grokが記事冒頭から続きをほぼそのまま出力し、ペイウォールを回避したと主張",
+        "summary": "The New York Timesは12月7日、SpaceXのAI部門SpaceX Super Intelligence（SpaceXSI）を連邦地裁に提訴した。数百万件の記事がGrokの学習に無断で使われ、記事の冒頭を入力するとGrok 4.7などが続きをほぼそのまま出力した例を示し、損害賠償とモデルの破棄を求めている。SpaceXSIは2026年2月にSpaceXが買収したxAIの後身で、NYTは過去にOpenAIとMicrosoft（2023年）、Perplexity（2025年）も提訴している。",
+        "note": "仕事での使いどころ：AIの出力をそのまま社外文書に使う場合、既存記事・文献と酷似した文章が混じるリスクがある例として社内教育で使える。注意点：係争中で、侵害の有無は裁判所の判断待ち。日本の著作権法での扱いは別途確認が必要。"
+      },
+      "en": {
+        "title": "NYT sues SpaceX's AI unit (formerly xAI) for copyright infringement, saying Grok reproduced articles nearly verbatim and bypassed its paywall",
+        "summary": "On December 7, The New York Times sued SpaceX Super Intelligence (SpaceXSI), SpaceX's AI unit, in federal court. It alleges millions of articles were used without permission to train Grok, citing cases where Grok 4.7 and other models continued an article almost word for word from its opening lines, and seeks damages and destruction of the models. SpaceXSI is the successor to xAI, which SpaceX acquired in February 2026; the NYT previously sued OpenAI and Microsoft (2023) and Perplexity (2025).",
+        "note": "How to use it at work: a training example of the risk that AI output used directly in external documents may closely match existing articles or literature. Caveats: the case is ongoing and infringement has not been decided. Treatment under Japanese copyright law needs separate confirmation."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-cohere-transcribe-2",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "会議",
+        "モデル"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Cohere、公開重みの音声認識モデル「Transcribe 2」（20億パラメータ）と「Nano」（4.5億）を公開　英語の単語誤り率4.39%",
+        "summary": "Cohereは自動音声認識（ASR）の公開重みモデルTranscribe 2とTranscribe 2 Nanoを出した。Cohereによると、20億パラメータのTranscribe 2はHugging FaceのOpen ASR Leaderboardで英語・多言語とも公開モデル中1位、英語データセットの単語誤り率は4.39%。4.5億パラメータのNanoは初代Transcribeと同等の精度を4分の1のサイズで出し、英語ではElevenLabs Scribe v3やMistralのVoxtral Mini Transcribe 3を上回るとしている。",
+        "note": "仕事での使いどころ：公開重みなので、会議録音を社外クラウドに出せない場合に社内サーバーで文字起こしを動かす候補になる。注意点：順位はCohereの主張。日本語の精度は記事に記載がなく要確認。ライセンス条件（商用利用可否）も要確認。"
+      },
+      "en": {
+        "title": "Cohere releases open-weight speech recognition models Transcribe 2 (2B parameters) and Nano (450M); 4.39% English word error rate",
+        "summary": "Cohere released two open-weight automatic speech recognition models, Transcribe 2 and Transcribe 2 Nano. According to Cohere, the 2-billion-parameter Transcribe 2 ranks first among open models on Hugging Face's Open ASR Leaderboard in both English and multilingual tracks, with a 4.39% word error rate on English datasets. The 450-million-parameter Nano matches the original Transcribe's accuracy at a quarter of the size and, Cohere says, beats ElevenLabs Scribe v3 and Mistral's Voxtral Mini Transcribe 3 in English.",
+        "note": "How to use it at work: because the weights are open, it is a candidate for on-premise transcription when meeting recordings cannot go to external clouds. Caveats: the rankings are Cohere's claims. Japanese accuracy is not stated in the article, and license terms (commercial use) need confirmation."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-howto-transcript-glossary-fix",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "会議"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】会議の文字起こしは「用語・人名リスト」を先に渡してAIに直させる：「ヨーレート」「LSD」の誤変換を一括修正し、直した箇所を表で出させる",
+        "summary": "自動文字起こしは「ヨーレート→陽レート」「アンダーステア→アンダー捨て」のように専門用語や人名でつまずく。AIに直させるときは、まず部内の用語・略語・出席者名のリストを渡し、次に文字起こしを渡して「リストに基づいて修正し、修正前→修正後の一覧を表で出す」と頼む。例文：「次の用語リストを正とします（ヨーレート、横G、LSD、VSC、μスプリット、出席者：田中・佐藤…）。この文字起こしの誤変換を直し、①修正後の全文、②修正前・修正後・判断理由の表、③自信のない箇所（推測）を別に一覧にしてください。意味が通らない箇所は勝手に補わず【不明】と書いてください。」",
+        "note": "仕事での使いどころ：用語リストは一度作れば毎回使い回せる（例：ChatGPTのプロジェクトやClaudeのプロジェクト、NotebookLMのソースに置く）。「修正前→後」の表を出させると、AIが意味を書き換えていないかを数分で目視確認できる。注意点：会議録音・文字起こしを社外AIに入れてよいかは社内ルールを確認する。数値（車速・ゲイン値など）の聞き間違いはAIでは直せないので、数値は必ず資料や録音で確かめる。"
+      },
+      "en": {
+        "title": "[How-to] Fix meeting transcripts by giving AI a glossary first: correct misheard terms like 'yaw rate' and 'LSD' in bulk and list every change",
+        "summary": "Automatic transcription often stumbles on technical terms and names. When asking AI to fix it, first give it a list of your team's terms, abbreviations and attendee names, then the transcript, and ask it to correct based on the list and output a before/after table. Example: 'Treat this glossary as correct (yaw rate, lateral G, LSD, VSC, split-mu; attendees: Tanaka, Sato…). Fix misrecognitions in this transcript and give me (1) the corrected full text, (2) a table of before, after and reason, and (3) a separate list of fixes you are unsure about. Do not fill in parts that make no sense; mark them [UNCLEAR].'",
+        "note": "How to use it at work: build the glossary once and reuse it (for example, in a ChatGPT or Claude project, or as a NotebookLM source). The before/after table lets you check in a few minutes whether the AI changed any meaning. Caveats: confirm whether recordings and transcripts may be entered into external AI under company rules. AI cannot fix misheard numbers (speeds, gain values), so always verify numbers against documents or the recording."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-12-howto-signal-filter-consult",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "データ分析"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】試験データのフィルタ選びをAIに相談する：「カットオフ周波数・位相遅れ・オフライン/リアルタイム」を表にさせ、効果を図で確かめるスクリプトまで書かせる",
+        "summary": "加速度やヨーレートのノイズ除去でフィルタを選ぶとき、AIには信号の条件を先に伝えて候補を表で比べさせる。例文：「100Hzサンプリングの横加速度データ（見たい現象は0〜3Hz、路面ノイズは10Hz以上）を平滑化したい。用途はオフライン解析。移動平均、1次ローパス、2次バターワース、ゼロ位相（filtfilt）の4案について、カットオフ周波数の目安・位相遅れ・ピーク値への影響・注意点を表にし、最後にPythonで生データと4案を重ね描きするスクリプトを書いて。」参考に、1次ローパスの位相遅れはφ(f)=−arctan(f/fc)で、低周波ではおよそ時間遅れ1/(2πfc)になる（fc=5Hzなら約32ms）。",
+        "note": "仕事での使いどころ：「なぜこのフィルタか」を報告書に書くときの根拠表として使える。重ね描きの図で、ピークが削られていないか・時間がずれていないかを自分の目で確認してから採用する。注意点：リアルタイム制御（ECU実装）ではfiltfiltのような未来のデータを使う方法は使えないので、用途を必ず伝える。AIが出す計算式や係数は、上の位相遅れの式などで1点だけでも検算する。試験データの社外AI入力は社内ルールを確認し、必要なら数値を伏せてダミーデータで相談する。"
+      },
+      "en": {
+        "title": "[How-to] Consult AI on filtering test data: have it tabulate cutoff frequency, phase lag and offline vs. real-time use, then write a script to plot the effect",
+        "summary": "When choosing a filter to remove noise from acceleration or yaw-rate data, tell the AI the signal conditions first and have it compare candidates in a table. Example: 'I want to smooth lateral acceleration sampled at 100 Hz (the phenomenon of interest is 0–3 Hz; road noise is above 10 Hz) for offline analysis. For a moving average, a first-order low-pass, a second-order Butterworth and zero-phase filtering (filtfilt), tabulate a guide cutoff frequency, phase lag, effect on peak values and cautions, then write a Python script that overlays the raw data and all four.' For reference, a first-order low-pass has phase φ(f) = −arctan(f/fc), roughly a time delay of 1/(2πfc) at low frequency (about 32 ms for fc = 5 Hz).",
+        "note": "How to use it at work: use the table as justification for 'why this filter' in your report. Before adopting a filter, check the overlay plot yourself for clipped peaks or time shifts. Caveats: methods like filtfilt use future samples and cannot run in real-time ECU control, so always state the use case. Verify at least one formula or coefficient the AI gives, for example with the phase-lag formula above. Check company rules before entering test data into external AI; if needed, consult with dummy data."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-12-howto-team-goals-measurable",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】来年度のチーム目標をAIに「測れる形」に直させる：あいまいな目標文を「指標・現状値・目標値・測り方・期限」の表にし、測れない目標を指摘させる",
+        "summary": "年末年始に作るチーム目標は「適合工数を削減する」「品質を向上させる」のように測れない文になりがち。AIに下書きを渡し、指標に分解させる。例文：「以下はシャシー制御グループの来年度目標案です。各目標を『指標・現状値・目標値・測り方（データの出どころ）・期限・担当』の表に直してください。現状値が分からない項目は空欄にして【要調査】と書き、勝手に数値を作らないでください。最後に、測れない・達成判定ができない目標と、その理由を一覧にしてください。」",
+        "note": "仕事での使いどころ：表の【要調査】欄がそのまま年明けにメンバーへ頼む調べもののリストになる。部長報告の前に「この目標の弱点を3つ挙げて」と追加で聞くと、突っ込まれそうな点を先に潰せる。注意点：AIが数値例を出しても、それは根拠のない例なので必ず実データで置き換える。人事評価に直結する個人目標や評価情報を社外AIに入れてよいかは社内ルールを確認する。"
+      },
+      "en": {
+        "title": "[How-to] Turn next year's team goals into measurable ones with AI: convert vague goals into a table of metric, current value, target, measurement method and deadline, and flag unmeasurable goals",
+        "summary": "Team goals written at year end often read like 'reduce calibration effort' or 'improve quality', which cannot be measured. Give your draft to AI and have it break goals into metrics. Example: 'Below are next year's draft goals for the chassis control group. Convert each into a table with metric, current value, target value, measurement method (data source), deadline and owner. Leave unknown current values blank and mark them [TO INVESTIGATE]; do not invent numbers. Finally, list goals that cannot be measured or judged as achieved, with reasons.'",
+        "note": "How to use it at work: the [TO INVESTIGATE] cells become the list of research tasks to assign in January. Before presenting to your director, also ask 'name three weaknesses of these goals' to address likely pushback in advance. Caveats: any numbers the AI suggests are unsupported examples; replace them with real data. Check company rules before entering individual goals or evaluation information into external AI."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-12-tool-ai-policy-template-uravation",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "セキュリティ",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】無料の「生成AI・AIエージェント社内利用ガイドライン 2026年版」：規定ひな型（Word）・利用申請書・エージェント管理台帳（Excel）付き",
+        "summary": "生成AIの研修・開発を行うUravationが12月2日、社内利用ルール作りのための資料を自社サイトで無料公開した。横型39ページ・5章のPDFに、Wordファイル2本とExcelファイル1本が付く。中心はAIエージェント利用の4ステップ（申請→読むだけ→承認つき→記録と見直し）と、エージェントに許す操作の3区分で、AIへの入力情報は「公開」「社内」「社外秘」「入力しない」の4種類に分ける。",
+        "note": "仕事での使いどころ：部内でAIエージェントを使い始める前に、誰が何を申請し、どの操作まで任せるかを決めるたたき台になる。Excel台帳で、どのエージェントがどのシステムに接続しているかを一覧にできる。注意点：会社の情報セキュリティ規程が優先なので、そのまま採用せず情報システム部門と突き合わせる。入手方法（登録の要否など）は要確認。"
+      },
+      "en": {
+        "title": "[Worth a look] Free 'Generative AI and AI Agent Internal Use Guidelines 2026' with a policy template (Word), request form and agent register (Excel)",
+        "summary": "On December 2, Uravation, a generative AI training and development firm, released free materials for drafting internal AI use rules on its website: a 39-page, five-chapter landscape PDF plus two Word files and one Excel file. Its core is a four-step process for using AI agents (apply, read-only, with approval, record and review) and three categories of operations allowed to agents; information entered into AI is classified into four types: public, internal, confidential and never-enter.",
+        "note": "How to use it at work: a starting draft for deciding, before your team starts using AI agents, who applies for what and how far agents may act. The Excel register lists which agents connect to which systems. Caveats: your company's security policy takes precedence, so reconcile it with IT rather than adopting it as is. How to obtain it (e.g., whether registration is required) needs confirmation."
+      },
+      "src": [
+        {
+          "name": "@IT（ITmedia）",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-tool-aismiley-agent-case-map",
+      "date": "2026-12-12",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】他社のAIエージェント活用62事例を地域別にまとめた無料資料「全国AIエージェント活用事例マップ」（アイスマイリー）",
+        "summary": "AIポータル「AIsmiley」を運営するアイスマイリーが12月4日、全国の企業・自治体のAIエージェント導入・実証事例62件を北海道から九州・沖縄までの8地域に分けた資料の無料提供を始めた。製造、IT、行政、金融、小売り、物流などの業種を含み、用途と利用サービス名を整理している。",
+        "note": "仕事での使いどころ：上司や他部署に「他社はどう使っているか」を説明するときの事例集として使える。製造業の事例から、自部門の業務（試験計画、データ整理、問い合わせ対応など）に近いものを探す。注意点：収録事例は各社の発表ベースで、効果の数値の検証有無は不明（要確認）。入手条件（登録の要否）も要確認。"
+      },
+      "en": {
+        "title": "[Worth a look] AIsmiley's free 'Japan AI Agent Use Case Map': 62 corporate and municipal cases organized by region",
+        "summary": "On December 4, AIsmiley, which runs an AI portal of the same name, began offering a free document of 62 AI agent deployments and trials by companies and local governments across Japan, grouped into eight regions from Hokkaido to Kyushu-Okinawa. It covers manufacturing, IT, government, finance, retail, logistics and other sectors, listing uses and the services used.",
+        "note": "How to use it at work: a case collection to answer 'how are other companies using it?' for managers or other departments. Look for manufacturing cases close to your own work (test planning, data organization, handling inquiries). Caveats: the cases are based on company announcements and it is unclear whether reported effects were verified (needs confirmation). Access conditions (e.g., registration) also need confirmation."
+      },
+      "src": [
+        {
+          "name": "@IT（ITmedia）",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html"
         }
       ]
     }
