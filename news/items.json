@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:51:33+09:00",
+ "updated": "2026-12-14T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -14615,6 +14615,63 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-ornl-borgwarner-brushless-eesm",
+   "date": "2026-12-12",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "US",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ORNLとボルグワーナー、永久磁石もブラシも使わない電動モーターを開発　界磁巻線へ非接触給電、給電効率92〜95%",
+    "summary": "米オークリッジ国立研究所（ORNL）とボルグワーナーは、永久磁石と機械式ブラシ（スリップリング）を両方なくした巻線界磁同期モーター（EESM）を開発した。ボルグワーナーによると、ロータ界磁への非接触給電の効率は92〜95%で、同等の巻線界磁モーターよりサイズを約15%小さくできるとしている。EESM自体はBMW（第5世代eDrive：i4、iX、i7、新型iX3のリア軸）やルノーが既に量産採用しており、今回の差分はブラシレス化の部分である（electrive）。",
+    "note": "EESMのトルク（dq軸）：T = (3/2)·p·[ψf·iq + (Ld − Lq)·id·iq]、ψf = Lmd·if。第1項が界磁トルク、第2項がリラクタンストルク。PMSMではψfが磁石で固定だが、EESMは界磁電流ifで調整でき、高速域で弱め界磁用の負のidを減らせる（鉄損・銅損の低減が期待される）。代償はロータ側の銅損 if²·Rf と、界磁への給電経路。従来はスリップリング＋ブラシで給電しており摩耗・粉塵が課題だった。非接触給電（方式は誘導式か容量式か記事抜粋からは不明＝要確認）では給電効率ηが加わり、界磁給電の入力電力 ≈ if²·Rf / η。例えば界磁損失1 kW（仮定値）でη=0.93なら入力約1.08 kW、差の約75 Wが給電部損失（仮定値による試算）。ORNLが示した「精度0.2%」が何の測定・推定の精度かは抜粋からは判断できない（要確認）。"
+   },
+   "en": {
+    "title": "ORNL and BorgWarner develop an electric motor with neither permanent magnets nor brushes; contactless field power transfer reaches 92–95% efficiency",
+    "summary": "Oak Ridge National Laboratory (ORNL) and BorgWarner have developed an electrically excited synchronous motor (EESM) that eliminates both permanent magnets and mechanical brushes (slip rings). According to BorgWarner, the contactless power transfer to the rotor field is 92–95% efficient, and the motor can be about 15% smaller than a comparable externally excited machine. EESMs are already in production at BMW (fifth-generation eDrive in the i4, iX and i7, and on the rear axle of the new iX3) and at Renault, so the new element here is the brushless field supply (electrive).",
+    "note": "EESM torque in the dq frame: T = (3/2)·p·[ψf·iq + (Ld − Lq)·id·iq], with ψf = Lmd·if. The first term is field torque and the second is reluctance torque. In a PMSM, ψf is fixed by the magnets; in an EESM it can be adjusted with the field current if, which reduces the negative id needed for field weakening at high speed (lower iron and copper losses are expected). The costs are rotor copper loss if²·Rf and the need to feed power to the field. Conventionally this is done with slip rings and brushes, which wear and generate dust. With contactless transfer (inductive or capacitive is not clear from the excerpt — to be confirmed), the transfer efficiency η adds in: field input power ≈ if²·Rf / η. For example, with an assumed 1 kW field loss and η = 0.93, input is about 1.08 kW, so roughly 75 W is lost in the transfer stage (estimate based on assumed values). What ORNL's '0.2% accuracy' refers to cannot be determined from the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/12/ornl-and-borgwarner-develop-brushless-magnet-free-electric-motor/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12-china-summons-us-automakers-cvsa",
+   "date": "2026-12-12",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国当局、GMなど米自動車メーカーを呼び出し　米下院の「コネクテッド車両安全法2026」可決を受け",
+    "summary": "中国の省庁は、GMをはじめとする米自動車メーカーと面談したと公式サイトで発表した。目的は「Connected Vehicle Security Act of 2026」の内容を聴取することと、米中の経済・貿易関係の安定を損なう行動をとらないよう各社に求めることとされる。同法案は米下院が12月9日（水）に可決したもので、中国・ロシア・イラン・北朝鮮由来の車両の米国市場参入を少なくとも2042年まで禁じる内容（CnEVPost）。",
+    "note": "呼び出した省庁名は抜粋に記載がなく要確認。上院委員会で先行した案は「中国資本15%超の自動車メーカー」を規制対象とする内容で、BAICと吉利の李書福氏がそれぞれメルセデス・ベンツ株を約10%保有している点が論点として挙げられている。成立には上院可決と大統領署名が必要（一般的な米国の立法手続き）。"
+   },
+   "en": {
+    "title": "Chinese authorities summon GM and other US automakers after the US House passes the Connected Vehicle Security Act of 2026",
+    "summary": "A Chinese ministry announced on its official website that it held talks with GM and other US automakers. The stated aims were to learn the details of the Connected Vehicle Security Act of 2026 and to remind the companies not to undermine the stability of US-China economic and trade relations. The US House passed the bill on Wednesday, December 9; it bars vehicles from China, Russia, Iran and North Korea from the US market at least through 2042 (CnEVPost).",
+    "note": "The excerpt does not name the ministry (to be confirmed). An earlier version advanced by a Senate committee would have restricted automakers with more than 15% Chinese ownership, and it was noted that BAIC and Geely founder Eric Li each hold nearly 10% of Mercedes-Benz. To become law, the bill still needs Senate passage and the President's signature (standard US legislative process)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/"
     }
    ]
   }
