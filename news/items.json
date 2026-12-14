@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:05:00+09:00",
+ "updated": "2026-12-15T09:10:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -14672,6 +14672,131 @@
     {
      "name": "CnEVPost",
      "url": "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-nissan-skyline-v6-fr-6mt",
+   "date": "2026-12-14",
+   "kind": "flash",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "シャシー",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "日産、14代目「スカイライン」を先行公開　3.0L V6ツインターボ・FR、9速ATと6速MTを設定、正式発表は2027年春",
+    "summary": "日産は12月14日、約13年ぶりに全面刷新する新型スカイラインの内外装を東京・KK線で公開した。パワートレインは3.0L V6ツインターボで後輪を駆動し、変速機は9速ATと6速MTの2種類。出力などの数値と価格は未公表で、新しい開発プロセスにより開発期間は約26か月（従来50〜57か月→30〜37か月へ約40%短縮の初適用車）。北米ではこの車と関連する「Q50S」（V6ツインターボ・FR・6MT/9AT）をインフィニティが予告している。",
+    "note": "FRの駆動力は F_x = T_e·i_g·i_f·η / r_w（T_e：エンジントルク、i_g：変速比、i_f：終減速比、η：伝達効率、r_w：タイヤ動半径）。後輪駆動では後輪が駆動力と横力を同時に負担するため、摩擦円 √(F_x²+F_y²) ≤ μF_z,r の制約から、旋回中の大トルク入力が後輪横力余裕を減らしオーバーステア側に働く。9AT/6MTの段数差はi_gの刻み（段間比）に現れる。出力値・ギア比・LSDの有無は未公表のため要確認。Q50SのV6がフェアレディZ用3.0L V6と近いという見方はCarscoopsの推測。"
+   },
+   "en": {
+    "title": "Nissan previews the 14th-generation Skyline: 3.0L twin-turbo V6, rear-wheel drive, 9-speed AT or 6-speed manual; official launch in spring 2027",
+    "summary": "On December 14, Nissan showed the exterior and interior of the new Skyline, its first full redesign in about 13 years, on Tokyo's KK Line. It uses a 3.0-liter twin-turbo V6 driving the rear wheels, paired with either a 9-speed automatic or a 6-speed manual. Output figures and prices have not been released; it is the first model developed under Nissan's new process, which took about 26 months (cutting the typical 50–57 months to 30–37 months, roughly 40% shorter). In North America, Infiniti has previewed the related Q50S with a twin-turbo V6, RWD and a 6MT/9AT choice.",
+    "note": "Rear-wheel drive force is F_x = T_e·i_g·i_f·η / r_w (T_e: engine torque, i_g: gear ratio, i_f: final drive ratio, η: driveline efficiency, r_w: rolling radius). Because the rear tires carry both drive and lateral force, the friction circle √(F_x²+F_y²) ≤ μF_z,r means high torque mid-corner eats into rear lateral grip and pushes toward oversteer. The 9AT vs 6MT difference shows up in the step between gear ratios i_g. Output, ratios and whether an LSD is fitted are undisclosed (to be confirmed). The idea that the Q50S V6 is closely related to the Fairlady Z's 3.0L V6 is Carscoops' speculation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/14/420198.html"
+    },
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164743.html"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2343913/infiniti-q50s-manual-transmission-sports-sedan/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-honda-nbox-rear-axle-beam-recall",
+   "date": "2026-12-15",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "シャシー",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ホンダ、N-BOX・N-WGN・N-ONEの計1万1,085台をリコール　リヤアクスルビームの溶接強度不足で破断のおそれ",
+    "summary": "ホンダは12月10日、2026年2〜6月製造のN-BOX（CUSTOM・JOY含む）、N-WGN（CUSTOM含む）、N-ONEの3型式6車種、計1万1,085台のリコールを国交省に届け出た。溶接設備の管理不備でリヤアクスルビームの溶接部強度が足りないものがあり、走行振動で亀裂・破断すると右後輪が傾き走行安定性を損なうおそれがある。不具合は12件報告済みで事故はなく、シリアル番号で該当品を特定し良品に交換する。",
+    "note": "リヤアクスルビーム（緩衝装置）の溶接部が破断すると、右後輪のキャンバ角γ・トー角δ_rが崩れる。後輪横力は線形域で F_y,r ≈ C_r·α_r + C_γ·γ（C_r：コーナリングスティフネス、C_γ：キャンバスティフネス）、後輪スリップ角は α_r = δ_r − β + l_r·r/V（β：車体横すべり角、r：ヨーレート、l_r：重心〜後軸距離、V：車速）で、トー・キャンバの異常は直進時でも左右非対称な横力（流れ）と旋回時の後輪横力変化を生む。溶接管理の不備が設備起因である点から、対象範囲は製造期間とシリアル番号で限定されたと読める（推測）。対象に4WD車が含まれるかは記事に記載なく要確認。"
+   },
+   "en": {
+    "title": "Honda recalls 11,085 N-BOX, N-WGN and N-ONE units: insufficient weld strength on the rear axle beam may lead to fracture",
+    "summary": "On December 10, Honda filed a recall with Japan's transport ministry for 11,085 vehicles across three type designations and six models — the N-BOX (including CUSTOM and JOY), N-WGN (including CUSTOM) and N-ONE — built from February to June 2026. Poor control of the welding equipment left some rear axle beam welds too weak; vibration while driving could crack and break them, tilting the right rear wheel and degrading stability. Twelve failures have been reported with no accidents, and Honda will check serial numbers and replace affected beams.",
+    "note": "If a weld on the rear axle beam (part of the suspension) breaks, the right rear wheel's camber γ and toe δ_r shift. In the linear range, rear lateral force is F_y,r ≈ C_r·α_r + C_γ·γ (C_r: cornering stiffness, C_γ: camber stiffness), with rear slip angle α_r = δ_r − β + l_r·r/V (β: body slip angle, r: yaw rate, l_r: CG-to-rear-axle distance, V: speed). Abnormal toe or camber thus creates an asymmetric side force (pulling) even when driving straight and changes rear grip in corners. Since the cause is equipment control, the scope appears limited by build period and serial number (inference). Whether 4WD versions are included is not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/15/420213.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-china-auto-consumption-tax-retail-2027",
+   "date": "2026-12-14",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国、自動車消費税の徴収段階を生産・輸入から小売へ移行　2027年1月1日から",
+    "summary": "中国は2027年1月1日から、自動車の消費税を生産段階・輸入段階ではなく小売段階で徴収する方式に切り替える。目的は税制の整備と消費拡大で、消費税の調整機能を強め、地方政府が消費環境の改善に力を入れるよう誘導するとされる（CnEVPost）。乗用車市場情報連席会（CPCA）の崔東樹氏も、地方政府の重点を消費喚起へ移す効果があるとコメントしている。",
+    "note": "徴収段階が変わると税収の帰属地も工場所在地から販売地側へ移る方向になり、地方政府にとっては「生産誘致」より「販売・消費の促進」が税収に直結する構造になる（記事の趣旨からの解釈）。税率体系（排気量別税率、NEVの扱い）や地方への配分比率が変わるかは抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "China to move collection of the auto consumption tax from production and import to retail, starting January 1, 2027",
+    "summary": "From January 1, 2027, China will collect the consumption tax on cars at the retail stage instead of at production or import. The stated aims are to refine the tax system and boost consumption, strengthening the tax's regulatory role and steering local governments toward improving the consumption environment (CnEVPost). Cui Dongshu of the China Passenger Car Association (CPCA) also said the change will help shift local governments' focus to stimulating consumption.",
+    "note": "Changing the collection point tends to shift where the revenue lands, from the factory location toward the point of sale, so local governments gain more tax from promoting sales than from attracting production (interpretation of the article's point). Whether rates (displacement-based tiers, treatment of NEVs) or the central/local revenue split change is not stated in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-catl-changan-battery-swap-1m",
+   "date": "2026-12-14",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "CN",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "CATLと長安汽車、電池交換で戦略提携を拡大　長安車100万台を交換エコシステムに組み込む目標",
+    "summary": "CATLと長安汽車は長安本社のある重慶で協定に署名し、電池交換のエコシステム全体で協業して長安車100万台を取り込むことを目標に掲げた。100万台到達の時期は示されておらず、当面は「長安啓源（Nevo）Q05」などの主力車種を交換対応の中心にする。CATLは今月、上汽通用五菱（SAIC-GM-Wuling）とも乗用・商用車100万台規模の同種の提携を結んでおり、北汽（BAIC）とも類似の提携がある。",
+    "note": "充電時間は t ≈ E·ΔSOC / P（E：電池容量、ΔSOC：充電幅、P：平均充電電力）。仮定値 E=50kWh、ΔSOC=0.6、P=100kW なら t≈18分で、交換方式はこの時間を電池の着脱時間に置き換える。代わりに車体側は電池パックを着脱できる構造（締結・コネクタ・冷却配管の脱着）が必要で、パックがボディ剛性部材を兼ねるセル・トゥ・ボディ型とは設計が両立しにくい点が一般的な論点（推測）。交換規格の名称は抜粋に記載なく要確認。"
+   },
+   "en": {
+    "title": "CATL and Changan expand their battery-swap partnership, targeting one million Changan vehicles",
+    "summary": "CATL and Changan signed an agreement in Chongqing, Changan's home city, to work across the whole battery-swapping ecosystem with a goal of bringing one million Changan vehicles into it. No date was given for reaching that number; models such as the Changan Nevo Q05 will be the initial focus. Earlier this month CATL signed a similar one-million-vehicle deal covering passenger and commercial vehicles with SAIC-GM-Wuling, and it has a comparable partnership with BAIC.",
+    "note": "Charging time is roughly t ≈ E·ΔSOC / P (E: pack capacity, ΔSOC: charge window, P: average charging power). With assumed values E=50 kWh, ΔSOC=0.6 and P=100 kW, t≈18 minutes; swapping replaces this with the time to remove and fit a pack. The trade-off is that the vehicle needs a detachable pack (fasteners, connectors, coolant lines), which is hard to reconcile with cell-to-body designs where the pack is a structural part of the body — a common point of debate (inference). The name of the swap standard is not stated in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/14/catl-and-changan-join-forces-on-battery-swapping/"
     }
    ]
   }
