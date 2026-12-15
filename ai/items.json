@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:00:03+09:00",
+  "updated": "2026-12-15T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -11306,6 +11306,143 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-chatgpt-chat-work-merge",
+      "date": "2026-12-15",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "エージェント",
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ廃止で1つの会話からエージェント作業まで、Codexと利用枠を共通化",
+        "summary": "OpenAIは12月14日（米国時間）、ChatGPTの通常対話「Chat」とエージェント機能を持つ「Work」の個別タブを廃止し、1つの会話の中で質問から資料作成・ブラウザ操作まで行えるようにすると発表した。入力欄のスライダーで「GPT-6.2 Sol」「GPT-6.3 Astra」などのモデルと推論レベルを選び、複雑な依頼では推論レベルの引き上げを自動で行うか提案する。Plus・Pro・Businessでは利用枠がCodexと共通になり、高い推論レベルはその枠を消費するが、「Instant」でのテキスト対話は枠を使い切っても無制限のまま。",
+        "note": "仕事での使いどころ：調べもの→資料化→Web操作をタブを切り替えずに1つの会話で続けられるため、定型的な調査・資料作成の手順を短くできる。注意点：Codexを使う開発者とChatGPTで資料作成をする人が同じ契約の場合、枠の消費が合算される（Business契約での具体的な枠の量は記事に記載がなく要確認）。推論レベルの自動引き上げで枠が早く減る可能性がある（推測）。"
+      },
+      "en": {
+        "title": "OpenAI merges ChatGPT's \"Chat\" and \"Work\" modes: one conversation for everything, with a usage allowance shared with Codex",
+        "summary": "On December 14 (US time), OpenAI announced it is removing the separate \"Chat\" and agent-based \"Work\" tabs in ChatGPT, so users can go from a question to building documents and operating a browser within a single conversation. A slider in the input box lets users pick models such as GPT-6.2 Sol or GPT-6.3 Astra and a reasoning level, and for complex requests ChatGPT raises the reasoning level automatically or suggests doing so. On Plus, Pro, and Business, the allowance is now shared with Codex and higher reasoning levels draw from it, but text chats in \"Instant\" stay unlimited even after the allowance runs out.",
+        "note": "How to use it at work: research, document drafting, and web tasks can now continue in one conversation without switching tabs, which shortens routine research-and-report workflows. Caveats: if developers using Codex and staff using ChatGPT share a plan, their usage now counts against the same allowance (the exact allowance for Business plans is not in the article; needs confirmation). Automatic increases in reasoning level may use up the allowance faster (speculation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-openai-skydive",
+      "date": "2026-12-15",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "エージェント",
+        "仕事で使える",
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、声でMacを操作する「Skydive」を発表　画面のライブ映像を直接入力し従来比最大26倍速、日本のPro・Business Premiumから提供",
+        "summary": "OpenAIは、音声や文字の指示でChatGPTがMacの画面を見ながらクリック・入力・アプリ操作を行う「Skydive」を発表した。スクリーンショットを順に解釈する方式ではなく、画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力し、同じモデルの従来機能比で応答が標準モード17倍・最速モード26倍、OSWorld 2.1の1タスク所要時間は約11分から約2分になったという。対象は日本を含むChatGPT Pro（月額100/200/500ドル）とBusinessのPremiumシート（月額100ドル）で、利用枠を全て充てた場合の目安は週約5時間（100ドル）・約10時間（200ドル）・約25時間（500ドル）、Windows版は近く公開予定。",
+        "note": "仕事での使いどころ：社内システムへの転記や複数アプリをまたぐ定型操作を声で指示しながら確認できる。注意点：画面全体の映像がOpenAIに送られるため、機密情報や顧客情報を表示した状態での利用は社内規程の確認が必要。誤クリックによる誤送信・誤登録のリスクもあり、承認操作は人が行う運用が望ましい（推測）。Windows版の時期は未定（要確認）。"
+      },
+      "en": {
+        "title": "OpenAI unveils \"Skydive,\" voice-driven Mac control that feeds live screen video to the model, up to 26x faster; available to Pro and Business Premium users including in Japan",
+        "summary": "OpenAI announced Skydive, which lets ChatGPT watch a Mac screen and click, type, and move through apps based on spoken or typed instructions. Instead of interpreting a series of screenshots, it feeds a live video of the screen and the user's voice directly into GPT-6.1 Terra; compared with the earlier feature using the same model, response speed is 17x faster in Default mode and 26x in Fastest mode, and time per task on the OSWorld 2.1 benchmark dropped from about 11 minutes to about 2. It is available to ChatGPT Pro ($100/$200/$500 per month) and Business Premium seats ($100 per month) in supported regions including Japan; using the whole allowance gives roughly 5, 10, and 25 hours per week on the $100, $200, and $500 plans, and a Windows version is coming soon.",
+        "note": "How to use it at work: you can direct and watch routine cross-app tasks, such as copying data into internal systems, by voice. Caveats: video of your whole screen is sent to OpenAI, so check company rules before using it while confidential or customer data is visible. Mis-clicks could cause wrong submissions or entries, so it is safer to keep final approvals in human hands (speculation). The Windows release date is not set (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-pfn-breach-pfcp",
+      "date": "2026-12-15",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "PFNに不正アクセス、ソースコードと顧客情報を含むファイルが漏えいの可能性　法人向けAIクラウド「PFCP」と「プリロカ」を停止",
+        "summary": "Preferred Networks（PFN）は12月14日、開発者向けシステムのアカウントが第三者に不正取得され、顧客情報を含むソースコードとファイルの一部が漏えいした、またはその可能性があると発表した。侵入が確認された商用サービスは法人向けAIクラウド「Preferred Computing Platform（PFCP）」とAIローカライズ基盤「プリロカ」の2つ。経緯は、8日20時9分にアカウント取得、9日19時7分に不正アクセス開始、10日23時ごろから情報取得、11日7時24分にアラートを認識し、同日正午からシステムの緊急停止を始めた。",
+        "note": "仕事での使いどころ：PFCPやプリロカ、PFNのモデル・APIを利用している部署は、自社データの預け先と連絡状況を確認し、APIキーや認証情報の再発行を検討する材料になる。注意点：漏えいした顧客情報の範囲・件数は記事情報からは不明（要確認）。アカウント取得から検知まで約2日半かかっており、委託先評価で検知体制を確認する観点として参考になる。"
+      },
+      "en": {
+        "title": "PFN hit by unauthorized access; source code and files containing customer data may have leaked, and its enterprise AI cloud \"PFCP\" and \"Puriloca\" are suspended",
+        "summary": "Preferred Networks (PFN) announced on December 14 that a third party took over an account on its developer system, and that part of its source code and files containing customer information were or may have been leaked. The two commercial services confirmed as breached are the enterprise AI cloud Preferred Computing Platform (PFCP) and the AI localization platform Puriloca. According to the timeline, the account was taken over at 20:09 on the 8th, unauthorized access began at 19:07 on the 9th, data theft began around 23:00 on the 10th, staff noticed an alert at 07:24 on the 11th, and emergency shutdown of the systems began at noon that day.",
+        "note": "How to use it at work: teams using PFCP, Puriloca, or PFN's models and APIs should check what data they have entrusted to PFN and whether they have been contacted, and consider reissuing API keys and credentials. Caveats: the scope and number of leaked customer records are not stated in the article (needs confirmation). It took about two and a half days from the account takeover to detection, which is a useful point to check when assessing vendors' monitoring."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-gemini-app-agent-consumer",
+      "date": "2026-12-15",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "beginner",
+      "tags": [
+        "エージェント",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、Geminiアプリに無料の「Gemini Agent」を順次提供　まず米・加・豪・韓の4か国、Gemini Liveは70以上の言語で強化",
+        "summary": "Googleは個人向けGeminiアプリに、質問・計画・バックグラウンド作業を1つの継続した会話で扱う「Gemini Agent」の提供を始めた。新しい「Agent」タブからCalendar・Gmail・Driveなどと連携し、毎朝のブリーフィング作成や、指示または設定価格まで下がった時点でのGoogle Payによる購入も行える。提供はまず米国・カナダ・オーストラリア・韓国の4か国で、モバイル・Web・macOS・Windowsで使え、Gemini Liveの新機能はiOS/Androidで70以上の言語向けに全世界で展開中。",
+        "note": "仕事での使いどころ：12月9日に掲載した企業向け「Geminiエージェント」とは別の個人向け機能で、日本は現時点で提供対象外。将来の個人利用の参考情報として扱う。注意点：Gmailや決済と連携するため、会社アカウントや業務データを個人向けアプリにつながない運用が必要。日本での提供時期は記事に記載なし（要確認）。"
+      },
+      "en": {
+        "title": "Google begins rolling out a free \"Gemini Agent\" in the Gemini app, first in the US, Canada, Australia, and South Korea; Gemini Live upgraded in 70+ languages",
+        "summary": "Google has started rolling out Gemini Agent in its consumer Gemini app, which keeps questions, plans, and background tasks in one continuous conversation. From a new \"Agent\" tab it connects to Calendar, Gmail, Drive, and other apps, prepares a briefing each morning, and can even buy things with Google Pay when told to or when a price falls to a set level. It launches first in the US, Canada, Australia, and South Korea across mobile, web, macOS, and Windows, while new Gemini Live features are rolling out worldwide on iOS and Android in more than 70 languages.",
+        "note": "How to use it at work: this is a consumer feature separate from the enterprise \"Gemini agent\" covered on December 9, and it is not yet available in Japan. Treat it as background for future personal use. Caveats: because it links to Gmail and payments, avoid connecting company accounts or work data to the consumer app. The article gives no date for Japan (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
         }
       ]
     }
