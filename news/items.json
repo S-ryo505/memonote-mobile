@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:10:00+09:00",
+ "updated": "2026-12-16T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -14797,6 +14797,134 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/14/catl-and-changan-join-forces-on-battery-swapping/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-eu-tcmv-approves-tesla-tad",
+   "date": "2026-12-15",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "ADAS",
+    "規制"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "EU加盟国、テスラ「Tesla Assisted Driving（旧FSD監視付き）」のEU全域承認を可決　オランダRDWの暫定承認から8か月",
+    "summary": "EUの技術委員会（TCMV）は12月15日、オランダ型式認証当局RDWが2026年4月に規則(EU)2018/858第39条で出した例外承認をEU全域で認めることを特定多数（15か国以上・人口65%以上）で可決し、27か国での提供が可能になった。承認に向けテスラは名称を「Tesla Assisted Driving」に変更し、設定可能な制限速度超過幅を50%から最大10%に縮小、ドライバー監視も強化した。130km/h超ではステアリングに手を添えることが求められ、欧州での価格は月額99ユーロのサブスクリプション。",
+    "note": "第39条は、既存の技術基準に適合しない新技術を個別審査で認める例外手続き（EU全域の効力には加盟国の承認が必要）。速度超過幅の制限は v_set ≤ v_limit·(1+k) で表せ、k を0.5→0.1に変更した。例：制限100km/hで上限が150→110km/h。手離しが許される速度域・道路種別の詳細は抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "EU member states approve Tesla Assisted Driving (formerly FSD Supervised) EU-wide, eight months after the Dutch RDW's provisional approval",
+    "summary": "On 15 December the EU technical committee (TCMV) voted by qualified majority (at least 15 states representing at least 65% of the population) to recognise EU-wide the exemption that the Dutch type-approval authority RDW granted in April 2026 under Article 39 of Regulation (EU) 2018/858, allowing the system in all 27 countries. To get there Tesla renamed it 'Tesla Assisted Driving', cut the adjustable speed margin over the limit from 50% to a maximum of 10%, and tightened driver monitoring. Above 130 km/h the driver must keep hands on the wheel, and in Europe it is sold as a €99-per-month subscription.",
+    "note": "Article 39 is an exemption route that lets new technology not covered by existing technical rules be approved case by case (EU-wide effect needs member-state approval). The speed cap can be written v_set ≤ v_limit·(1+k), with k changed from 0.5 to 0.1; e.g. on a 100 km/h road the ceiling drops from 150 to 110 km/h. The exact speed ranges and road types where hands-off driving is allowed are not in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/"
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/818943/tesla-fsd-approved-in-eu/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-ep-co2-2035-90-95pct",
+   "date": "2026-12-15",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "規制"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "欧州議会、乗用車CO2規制の緩和案を可決　2035年目標を2021年比100%減から95%減へ、エンジン新車の登録継続に道",
+    "summary": "欧州議会は12月15日の本会議で、新車乗用車・小型商用車のCO2基準見直しについて、EPP・S&D・Renew Europeの3会派が事前に交渉した案を多数で可決し、議会の立場とした。案では2035年のフリート平均CO2削減目標を2021年比100%から95%に引き下げ、ゼロ排出車のみ登録可能とする目標を撤回する。今後はEU理事会（加盟国）との交渉に入る。",
+    "note": "フリート平均は E_fleet = Σ(n_i·e_i)/Σn_i（n_i：販売台数、e_i：車両ごとのCO2 g/km）。95%減なら2021年基準値の5%が上限で、仮定値として2021年基準を約95g/km（WLTP換算値は要確認）とすると約4.75g/km。BEV（e=0）比率をxとし残りを平均e_ICE=100g/km（仮定値）とすると、(1−x)·100 ≤ 4.75 より x ≥ 約95%。エンジン車の枠は数%規模にとどまる計算（推測、クレジット等の扱いで変わる）。"
+   },
+   "en": {
+    "title": "European Parliament votes to soften car CO2 rules, cutting the 2035 target from a 100% to a 95% reduction and opening the door to new combustion cars",
+    "summary": "In its plenary on 15 December the European Parliament adopted, by majority, a compromise negotiated beforehand by the EPP, S&D and Renew Europe groups as its position on revised CO2 standards for new cars and vans. The text lowers the 2035 fleet-average CO2 reduction target from 100% to 95% versus 2021, dropping the goal that only zero-emission cars could be registered. Parliament now enters negotiations with the Council of the EU (member states).",
+    "note": "Fleet average is E_fleet = Σ(n_i·e_i)/Σn_i (n_i: units sold, e_i: CO2 per vehicle in g/km). A 95% cut caps the fleet at 5% of the 2021 baseline; assuming a baseline of about 95 g/km (WLTP equivalent to be confirmed) that is about 4.75 g/km. With BEV share x (e=0) and the rest averaging an assumed 100 g/km, (1−x)·100 ≤ 4.75 gives x ≥ about 95%, so combustion cars would stay at a few percent of sales (inference; credits and other mechanisms would change this)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/15/eu-parliament-to-permit-new-combustion-engine-vehicles-post-2035/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818945/eu-parliament-relaxation-combustion-engine-out/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-bmw-m3-bev-ces2027-quad-motor",
+   "date": "2026-12-15",
+   "kind": "flash",
+   "cat": "new",
+   "region": "Global",
+   "tags": [
+    "PT",
+    "4WD",
+    "制御"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "BMW、M初のBEV「M3」をCES 2027で世界初公開と発表　前後ユニットに各輪独立の計4モーター、システム最高出力約850HP",
+    "summary": "BMWは12月14日（現地時間）、第7世代となる新型M3をBMW M初のBEVとして、2027年1月6日（日本時間1月7日0時15分）にCES 2027（米ラスベガス）で世界初公開すると発表した。駆動系「BMW M eDrive」はノイエ・クラッセ技術を採用し、前後アクスルに1基ずつ置いた駆動ユニットの中に各輪独立のモーターを計4基収め、システム最高出力は約850HP。会場ではM3のコクピットを組み込んだシミュレーター展示や、1月6〜9日の同乗試乗も行う。",
+    "note": "各輪独立駆動では左右トルク差ΔT=T_R−T_Lでヨーモーメント M_z ≈ (ΔT/r)·(t_w/2)（r：タイヤ動半径、t_w：トレッド）を直接発生でき、機械式LSDやブレーキ式トルクベクタリングと異なり減速損失なしで加速・減速両方向に配分できる。仮定値 ΔT=1000Nm、r=0.35m、t_w=1.6m なら M_z≈2,290Nm。各モーターの定格・減速比・制御の詳細は抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "BMW to unveil the M3, M's first BEV, at CES 2027 — four motors, one per wheel, in front and rear units, about 850 hp",
+    "summary": "BMW announced on 14 December (local time) that the seventh-generation M3, the first BEV from BMW M, will make its world premiere at CES 2027 in Las Vegas on 6 January 2027 (00:15 on 7 January JST). Its 'BMW M eDrive' powertrain uses Neue Klasse technology and houses four individually driven wheel motors inside one drive unit on each axle, with system output of about 850 hp. At the show BMW will also run a simulator built around the M3 cockpit and passenger rides from 6 to 9 January.",
+    "note": "With independent wheel drive, a left-right torque difference ΔT=T_R−T_L directly produces a yaw moment M_z ≈ (ΔT/r)·(t_w/2) (r: tyre rolling radius, t_w: track width). Unlike a mechanical LSD or brake-based torque vectoring, it can distribute torque in both drive and regen without braking losses. With assumed ΔT=1000 Nm, r=0.35 m and t_w=1.6 m, M_z≈2,290 Nm. Motor ratings, gear ratios and control details are not in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164971.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-astemo-alv-damper-lexus-nx",
+   "date": "2026-12-15",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "シャシー"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "Astemo、「極微低速バルブ付ショックアブソーバー（ALV）」がレクサス新型NXの一部グレードに採用",
+    "summary": "Astemoは12月11日、レクサス新型NXの一部グレードに同社のALV（Adjustable Low-velocity Valve）付きショックアブソーバーが採用されたと発表した。ALVはサスペンションが動き始める極微低速域で、伸び側と縮み側の減衰力を別々に調整できる同社独自技術（特許第7801414号）を用いる。",
+    "note": "ダンパー力は F = c(v)·v で、ピストン速度vが小さい領域（一般に0.1m/s未満程度、推測）の減衰係数c_lowは、ばね上の動き出し（ロール・ピッチの立ち上がり）と微小入力のゴツゴツ感の両方に効く。伸び側・縮み側を独立に設定できると、例えば縮み側c_lowを下げて路面の細かな入力を吸収しつつ、伸び側c_lowを上げてばね上の戻りを抑える、といった非対称設定が可能になる（推測）。具体的な特性値は抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Astemo's ultra-low-speed valve damper (ALV) adopted on some grades of the new Lexus NX",
+    "summary": "Astemo announced on 11 December that its shock absorbers with ALV (Adjustable Low-velocity Valve) have been adopted on some grades of the new Lexus NX. ALV uses Astemo's own technology (Japanese Patent No. 7801414) that allows rebound and compression damping to be tuned separately in the very-low-speed range where the suspension starts to move.",
+    "note": "Damper force is F = c(v)·v; the damping coefficient c_low at small piston speeds (typically below about 0.1 m/s, inference) affects both how the sprung mass begins to move (onset of roll and pitch) and harshness over small inputs. Tuning rebound and compression independently allows asymmetric settings, for example lower compression c_low to absorb fine road inputs while raising rebound c_low to control body return (inference). Specific characteristic values are not in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164879.html"
     }
    ]
   }
