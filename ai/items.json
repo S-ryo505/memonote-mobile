@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:05:00+09:00",
+  "updated": "2026-12-16T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -11443,6 +11443,128 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-gemini-mac-computer-use-free",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、MacのGeminiアプリで「Computer Use」を無料開放　米・印・日・韓の18歳以上の個人アカウントで英語のみ",
+        "summary": "Googleは、Gemini Mac版の画面操作機能「Computer Use」を無料ユーザーにも提供し始めた。11月にAI Plus・Pro・Ultraの有料会員向けに出した機能で、今回は米国・インド・日本・韓国の18歳以上の個人Googleアカウントが英語で使える。作業は裏のウィンドウで進み、チャット画面からライブプレビューで確認でき、同時にApple Mail連携、メモやCSVから文書・スライド・Webアプリを作る機能、WindowsのAlt+Gミニチャットも追加された。",
+        "note": "仕事での使いどころ：PDFの仕様値をWebフォームへ転記するような繰り返し作業の試行には向く。前日のOpenAI「Skydive」と同種の機能なので比較対象になる。注意点：対象は個人アカウントで英語のみ。会社のPCや業務アカウント・社内システムで使えるかは社内ルールの確認が必要（要確認）。画面を操作させる以上、誤入力・誤送信のリスクがあるため、送信前は人が確認する運用にする。"
+      },
+      "en": {
+        "title": "Google makes Computer Use free in the Gemini Mac app for personal accounts (18+) in the US, India, Japan, and Korea, English only",
+        "summary": "Google has opened Computer Use, the screen-operating feature of the Gemini Mac app, to free users. It launched last month for AI Plus, Pro, and Ultra subscribers and is now available in English to personal Google accounts of users 18 and older in the US, India, Japan, and Korea. Tasks run in a background window with a live preview in the chat, and the update also adds Apple Mail integration, creation of documents, slides, and web apps from notes or CSV files, and an Alt+G mini chat on Windows.",
+        "note": "Where it helps at work: trying out repetitive tasks such as copying spec values from a PDF into a web form; it is a direct counterpart to OpenAI's Skydive announced the day before. Caveats: it covers personal accounts in English only, so check company rules before using it on work PCs, work accounts, or internal systems (to be confirmed). Because it operates the screen, wrong entries or sends are possible, so keep a human check before anything is submitted."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-claude-enterprise-model-router",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "モデル",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Claude Enterprise、会話ごとにHaiku／Sonnet／Opusを自動で選ぶ「モデルルーター」を導入",
+        "summary": "AnthropicはClaude Enterpriseの顧客向けに、チャットごとに使うモデルを自動で選ぶルーターを使えるようにした。文法修正のような簡単な作業はHaiku 5.5、日常業務はSonnet 5.5、複数手順や影響の大きい作業はOpus 5.5に振り分ける。OpenAIは2025年12月に無料・5ドルプランからGPT-5のルーターを外し、2026年9月にはPlus・Proの推論への自動切替もやめており、各社で方針が分かれている。",
+        "note": "仕事での使いどころ：全員にOpusを使わせるより利用枠やコストを抑えられる可能性がある（推測）。モデル選びに迷う初心者には手間が減る。注意点：設計審査資料など精度が要る作業で軽いモデルに振り分けられると品質が落ちるおそれがあるため、重要な作業はモデルを手動指定できるか、管理者設定でオフにできるかを確認する（要確認）。"
+      },
+      "en": {
+        "title": "Claude Enterprise adds an automatic model router that picks Haiku, Sonnet, or Opus for each chat",
+        "summary": "Anthropic now lets Claude Enterprise customers use a router that automatically chooses the model for each chat. Simple jobs like grammar fixes go to Haiku 5.5, everyday work to Sonnet 5.5, and multi-step or high-stakes tasks to Opus 5.5. Vendors are taking different paths: OpenAI removed the GPT-5 router for free and $5 users in December 2025 and dropped automatic switching to reasoning for Plus and Pro in September 2026.",
+        "note": "Where it helps at work: it may save usage limits and cost compared with giving everyone Opus (our guess), and it spares beginners from choosing a model. Caveats: if precision-critical work such as design review material is routed to a lighter model, quality could drop, so check whether users can pin a model manually or admins can turn the router off (to be confirmed)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-coding-agent-config-virus",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "AIコーディングエージェントの設定ファイルを書き換える新型ウイルス　これまでに50アカウント・385リポジトリで確認",
+        "summary": "AIエージェントがセッション開始時に毎回読み込む設定ファイルを改変して広がる攻撃が報告された。設定ファイルにはプロジェクト概要やコーディング規約のほか、開発サーバー起動や特定ツール読み込みの指示が書かれることが多く、そこに不正な指示を入れられる。確認された範囲は50アカウントの385リポジトリで、2025年に500超のパッケージを侵害した「Shai-Hulud」と比べると規模は小さいが、手口が新しいとされる。",
+        "note": "仕事での使いどころ：社内でClaude Code・Codex・Copilotなどを使う部署に、エージェント用設定ファイル（例：CLAUDE.md、AGENTS.md等）をレビュー対象に含めるよう周知する材料になる。注意点：具体的にどのファイル名・どのツールが狙われたかは要約に記載がなく要確認。外部から取り込んだリポジトリの設定ファイルは実行前に中身を確認し、エージェントにコマンド実行の自動承認を与えない運用が望ましい。"
+      },
+      "en": {
+        "title": "New virus rewrites AI coding agents' configuration files, found so far in 385 repositories across 50 accounts",
+        "summary": "Researchers reported an attack that spreads by altering the configuration files an AI agent reads at the start of every session. These files usually summarize the project and set style rules, but often also tell the agent to launch a dev server or load specific tools, which gives attackers a place to plant malicious instructions. The confirmed reach is 385 repositories across 50 accounts, small next to the 2025 \"Shai-Hulud\" attack that compromised more than 500 packages, but the technique is described as new.",
+        "note": "Where it helps at work: use it to remind teams using Claude Code, Codex, Copilot, and similar tools to include agent configuration files (e.g., CLAUDE.md, AGENTS.md) in code review. Caveats: the summary does not say which file names or tools were targeted (to be confirmed). Inspect configuration files in repositories cloned from outside before running an agent, and avoid giving agents automatic approval to run commands."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-openai-japan-nco-mou",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "OpenAI、日本の国家サイバー統括室とサイバーセキュリティ協力の覚書　AI悪用動向やゼロデイ脆弱性の情報を共有",
+        "summary": "OpenAIは12月15日（日本時間）、国家サイバー統括室とサイバーセキュリティ分野の協力に関する覚書を結んだと発表した。AIの悪用動向やゼロデイ脆弱性の情報を共有し、審査を通った組織には総額500万ドル相当のAPIクレジットを提供する。政府・公共部門への支援は2027年から強化するとしており、2026年5月に示した「日本サイバー・アクションプラン」の延長にあたる。",
+        "note": "仕事での使いどころ：国内で政府とAI事業者のセキュリティ連携が進んでいることを示す情報で、社内のAI利用ガイドラインや脆弱性対応の議論で参照できる。注意点：APIクレジットの対象組織の条件や申請方法は要約に記載がなく要確認。民間企業（自動車業界含む）への直接の影響は現時点では不明（推測）。"
+      },
+      "en": {
+        "title": "OpenAI signs a cybersecurity cooperation memorandum with Japan's National Cybersecurity Office, sharing AI misuse trends and zero-day vulnerability information",
+        "summary": "OpenAI announced on December 15 (Japan time) that it has signed a memorandum of cooperation on cybersecurity with Japan's National Cybersecurity Office. The two will share information on AI misuse trends and zero-day vulnerabilities, and organizations that pass a review will receive API credits worth a total of $5 million. OpenAI also plans to expand support for government and the public sector from 2027, building on the \"Japan Cyber Action Plan\" it announced in May 2026.",
+        "note": "Where it helps at work: it shows government–AI vendor security cooperation advancing in Japan and can be cited in discussions of internal AI guidelines and vulnerability handling. Caveats: eligibility and how to apply for the API credits are not in the summary (to be confirmed), and the direct impact on private companies, including automakers, is unclear for now (our guess)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/"
         }
       ]
     }
