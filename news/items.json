@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:00:00+09:00",
+ "updated": "2026-12-17T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -14925,6 +14925,154 @@
     {
      "name": "Car Watch",
      "url": "https://car.watch.impress.co.jp/docs/news/2164879.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-gm-hyundai-ev-van-collab-ended",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "GMと現代自動車、共同開発EV計画を打ち切りと報道　2028年米国生産予定だった電動商用バンの開発組織を解散",
+    "summary": "韓国紙・毎日経済の報道として、GMと現代自動車が2024年の覚書で合意した共同プラットフォーム計画（両社合計で年80万台規模、2028年に生産開始予定）を取りやめると伝えられた。現代が開発を主導し2028年にも米国で生産する予定だった北米向け電動商用バンの開発ユニットは、12月15日に解散したと韓国の業界関係者が述べている。GM側は「協業契約に基づく案件で引き続き協力している」とコメントし、打ち切りを明言していない。",
+    "note": "一次情報は韓国紙の独自報道で、両社は公式に終了を発表していない（要確認）。乗用・商用の他の共同開発案件（覚書には乗用・商用の両方が含まれていた）がどこまで止まるかは記事抜粋に記載がない。"
+   },
+   "en": {
+    "title": "GM and Hyundai reportedly end joint EV plan, disbanding the electric commercial van unit slated for US production in 2028",
+    "summary": "According to an exclusive report by Korea's Maeil Business Newspaper, GM and Hyundai are dropping the joint platform plan agreed in their 2024 memorandum of understanding, which targeted combined volumes of 800,000 vehicles a year with production from 2028. Korean industry insiders said the unit developing an electric commercial van for North America, which Hyundai was to lead and build in the US as early as 2028, was dissolved on 15 December. GM said the companies \"continue to work together on projects under our collaboration agreement\" and did not confirm the termination.",
+    "note": "The primary source is an exclusive by a Korean newspaper; neither company has officially announced an end (to be confirmed). The excerpts do not say how far the other passenger and commercial projects covered by the MoU are affected."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/16/gm-and-hyundai-end-ev-partnership-before-it-bears-fruit/"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/16/general-motors-and-hyundai-reportedly-scrap-joint-platform-collaboration/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-toyota-tundra-hybrid-sequoia-stall-recall",
+   "date": "2026-12-16",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "PT",
+    "品質"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ、米国で「タンドラ ハイブリッド」「セコイア」計約14.7万台をリコール　エンジン停止のおそれ、2件の別不具合",
+    "summary": "トヨタは12月15日、タンドラ ハイブリッドとセコイアについて、エンジンが停止するおそれのある2件の別々のエンジン不具合でリコールを発表した。大きい方は米国の2022〜2024年型（2025年型も少数含む）約12万2,000台、もう1件は2025〜2026年型の約2万5,000台が対象。一方は対策が準備済みで、もう一方は対策を開発中で、所有者への通知は2027年2月中旬までに行われる。",
+    "note": "対象はi-FORCE MAXハイブリッド系（3.4L V6ツインターボ＋変速機内蔵モーター、要確認）。走行中のエンジン停止はハイブリッドでもエンジン側の駆動トルクを失うため、出力は概ね P = T·ω のうちモーター分だけに落ちる（推測）。2件それぞれの具体的な故障部位は記事抜粋に記載がなく要確認。11月18日掲載の非ハイブリッド・タンドラのカムシャフト折損リコール（約6.2万台）とは別件。"
+   },
+   "en": {
+    "title": "Toyota recalls about 147,000 Tundra Hybrid and Sequoia vehicles in the US over engine-stall risk from two separate defects",
+    "summary": "On 15 December Toyota announced recalls for the Tundra Hybrid and Sequoia covering two separate engine defects that could cause the engine to stall. The larger campaign covers about 122,000 US vehicles from model years 2022–2024 plus a small number of 2025s, and the second covers about 25,000 vehicles from model years 2025 and 2026. A remedy is ready for one defect while the other is still being developed, and owners should receive letters by mid-February 2027.",
+    "note": "The affected models use the i-FORCE MAX hybrid system (3.4L twin-turbo V6 with a motor in the transmission, to be confirmed). If the engine stalls while driving, engine drive torque is lost even in a hybrid, so available power drops roughly to the motor's share of P = T·ω (inference). The specific failing parts for each campaign are not in the excerpts (to be confirmed). This is separate from the camshaft-fracture recall of about 62,000 non-hybrid Tundras posted on 18 November."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819051/toyota-tundra-hybrid-sequoia-recalls/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-advics-common-esc-lexus-nx",
+   "date": "2026-12-16",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "制御",
+    "シャシー"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "アドヴィックス、新開発の「普及型ESC」と新型回生協調ブレーキがレクサス新型NXに採用",
+    "summary": "アドヴィックスは、新たに開発したESCモジュレータ「普及型ESC」と新型の回生協調ブレーキシステムの2製品が、2026年12月に国内発売されたレクサスNX改良新型に採用されたと明らかにした。同社の回生協調ブレーキは、ブレーキ操作量を演算する上流ユニット（電子制御ブレーキ）と、その指令で各輪の制動力を制御する下流ユニット（ESCモジュレータ）で構成される。従来は車種ごとに上流・下流の組み合わせを変えていたため開発・評価工数が増えていたが、普及型ESCは数種類の上流ユニットに対して下流ユニットを1種類で共通化することを狙っている。",
+    "note": "回生協調の基本配分：要求制動力 F_req（ペダル操作から上流ユニットが算出）に対し、回生側 F_regen = min(F_req, F_regen,max(車速, SOC, モーター温度…)) を先に充て、残り F_fric = F_req − F_regen を摩擦ブレーキで補う。下流ESCは各輪のホイールシリンダ圧 P_i を制御し、1輪の摩擦制動トルクは T_i ≈ 2·μ_pad·P_i·A_cyl·r_eff（両面パッド、A_cyl：ピストン面積、r_eff：有効半径）。上流と下流のインターフェース（指令が総制動力か各輪液圧か）を標準化すれば下流を1種に共通化できる、という構成と読める（推測）。圧力応答や容量などの仕様は記事抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Advics' newly developed 'common ESC' and new regenerative cooperative braking system adopted on the updated Lexus NX",
+    "summary": "Advics said two products, its newly developed ESC modulator called the 'common ESC' and a new regenerative cooperative braking system, have been adopted on the updated Lexus NX launched in Japan in December 2026. Its regenerative cooperative braking consists of an upstream unit (electronically controlled brake) that calculates the driver's braking demand and a downstream unit (ESC modulator) that controls braking force at each wheel based on that command. Previously the upstream and downstream combination varied by model, raising development and validation workload, and the common ESC aims to use a single downstream unit with several types of upstream unit.",
+    "note": "Basic regenerative blending: for the required braking force F_req (computed by the upstream unit from pedal input), regeneration is applied first as F_regen = min(F_req, F_regen,max(speed, SOC, motor temperature...)), and friction brakes supply the remainder F_fric = F_req − F_regen. The downstream ESC controls each wheel-cylinder pressure P_i, and friction brake torque per wheel is T_i ≈ 2·μ_pad·P_i·A_cyl·r_eff (two pad faces, A_cyl: piston area, r_eff: effective radius). Standardizing the upstream–downstream interface (whether the command is total braking force or per-wheel pressure) is what would allow one common downstream unit (inference). Specifications such as pressure response and capacity are not in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/16/420306.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-japan-ev-weight-tax-surcharge-2028",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制",
+    "電池"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "政府・与党、EVの自動車重量税に年最大9,400円の「特例加算」を検討　2028年5月の車検から、2027年度税制改正に盛り込む方針",
+    "summary": "読売新聞（12月16日付）や朝日新聞（12月17日付1面）によると、政府・与党はEVの自動車重量税に重量別の上乗せを設け、2027年度税制改正に盛り込む方針。年額で1.5t以下4,200円、1.5t超〜2.0t 5,200円、2.0t超〜2.5t 7,600円、2.5t超9,400円、軽EVは3,000円とし、2028年5月の車検時から徴収する。ガソリン税を負担しないEVとの公平性が理由で、PHEVはガソリン税を一部負担しているためEVの半額とする。",
+    "note": "金額は年額表示で、車検時にまとめて納めるため、新車3年・継続2年の車検期間ならその年数分（例：2.5t超で2年なら9,400×2＝18,800円、単純計算）になると読める（推測、徴収方法の詳細は要確認）。報道段階で、税制改正大綱での正式決定は要確認。"
+   },
+   "en": {
+    "title": "Japan's government and ruling parties plan a 'special surcharge' of up to ¥9,400 a year on EV weight tax from vehicle inspections in May 2028",
+    "summary": "According to the Yomiuri (16 December) and the Asahi (front page, 17 December), the government and ruling parties plan to add a weight-based surcharge to the motor vehicle weight tax for EVs in the FY2027 tax reform. The annual amounts would be ¥4,200 up to 1.5 t, ¥5,200 over 1.5 t up to 2.0 t, ¥7,600 over 2.0 t up to 2.5 t, ¥9,400 over 2.5 t, and ¥3,000 for kei EVs, collected at vehicle inspections from May 2028. The stated reason is fairness because EVs pay no gasoline tax; PHEVs, which already pay some gasoline tax, would be charged half the EV rate.",
+    "note": "The amounts are per year and paid together at inspection, so for a 2-year inspection interval the payment would be that multiple (e.g. over 2.5 t for 2 years: 9,400 × 2 = ¥18,800, simple calculation; inference, collection details to be confirmed). This is at the reported stage; formal adoption in the tax reform outline is to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/17/420332.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-akebono-brake-indian-tob",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "戦略",
+    "シャシー"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "曙ブレーキ工業がインド大手の傘下へ、TOB実施と読売新聞が報道",
+    "summary": "読売新聞12月17日付7面が、ブレーキ部品メーカーの曙ブレーキ工業がインドの大手企業の傘下に入り、TOB（株式公開買い付け）が行われると報じた。今回確認できたのはレスポンスの新聞見出し紹介のみで、買い手の社名、買付価格、取得比率は把握できていない。",
+    "note": "見出しのみからの情報のため、買い手・条件・時期は要確認。国内ブレーキ（キャリパー・パッド）供給網に関わる案件のため、続報の確認が必要。"
+   },
+   "en": {
+    "title": "Akebono Brake to come under an Indian major via a tender offer, Yomiuri reports",
+    "summary": "The Yomiuri's 17 December edition (page 7) reported that brake maker Akebono Brake Industry will come under the umbrella of a major Indian company through a tender offer. Only the headline, cited in Response's newspaper roundup, was available, so the buyer's name, offer price and stake are not known.",
+    "note": "Based on a headline only; the buyer, terms and timing are to be confirmed. It affects the domestic brake (caliper and pad) supply chain, so follow-up reports should be checked."
+   },
+   "src": [
+    {
+     "name": "Response（新聞ウォッチ）",
+     "url": "https://response.jp/article/2026/12/17/420332.html"
     }
    ]
   }
