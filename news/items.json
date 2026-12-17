@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:05:00+09:00",
+ "updated": "2026-12-18T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -15073,6 +15073,165 @@
     {
      "name": "Response（新聞ウォッチ）",
      "url": "https://response.jp/article/2026/12/17/420332.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-us-senate-passes-chinese-car-ban",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "米上院、中国車を15年間締め出す「Connected Vehicle Security Act of 2026」の修正版を全会一致で可決　中国資本の出資比率基準を5ポイント緩和",
+    "summary": "米上院は12月16日、中国車の輸入・米国内生産・販売を15年間禁じる法案の修正版を全会一致の同意（Unanimous Consent）で可決した。中国資本の出資比率の基準は2029年12月31日まで25%超、2030年1月1日から20%超に引き上げられ（下院案はそれぞれ20%超・15%超）、商務省は安全保障を理由に5年単位で延長できる。下院は12月9日に原案を可決済みだが、修正版を再可決する必要があり、再採決は12月17日に予定されていた。",
+    "note": "規制対象かどうかは中国資本の出資比率で判定され、上院案では2029年末まで25%超、2030年から20%超が対象。出資比率の基準が上がったため、メルセデス・ベンツは米国市場で問題になりにくいとelectriveは伝えている。下院の再採決の結果と大統領署名の時期は要確認（Electrekは「議会通過」と見出しを更新しているが、下院の再採決結果は今回の情報では確認できない）。"
+   },
+   "en": {
+    "title": "US Senate unanimously passes amended Connected Vehicle Security Act of 2026, a 15-year ban on Chinese cars, easing ownership thresholds by 5 points",
+    "summary": "On 16 December the US Senate passed, by unanimous consent, an amended bill that bans the import, domestic production and sale of Chinese cars in the US for 15 years. The Chinese-ownership threshold is raised to more than 25% through 31 December 2029 and more than 20% from 1 January 2030 (the House version had more than 20% and more than 15%), and the Commerce Department can extend the ban in 5-year steps on national-security grounds. The House passed the original bill on 9 December but must approve the amended version again; that vote was scheduled for 17 December.",
+    "note": "Whether a company is covered depends on its Chinese ownership share: more than 25% until the end of 2029 and more than 20% from 2030 in the Senate version. electrive says the higher thresholds mean Mercedes-Benz is unlikely to be affected in the US. The outcome of the House re-vote and the timing of the presidential signature need confirmation (Electrek's headline now says Congress passed the bill, but the House re-vote result could not be confirmed from this data)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/17/us-senate-approves-tighter-ban-on-cars-from-china/"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/17/us-senate-passes-chinese-car-ban/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819166/senate-chinese-vehicle-ban-house/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-china-2winter-1summer-testing-delays",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "品質"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "中国、新型車の発売前に「冬2回・夏1回」の環境試験を求める案　全面新型車の少なくとも20%が発売延期と報道",
+    "summary": "中国当局が、新型車の発売前に冬2回と夏1回にまたがる環境試験を義務付ける案を示し、複数の自動車メーカーが製品投入計画を修正していると第一財経（Yicai）が12月16日に報じた。CnEVPostによると、この影響で全面新型車の少なくとも20%が遅れる見通しで、20か月で新型車を開発することは難しくなるとされる。",
+    "note": "冬2回・夏1回を含むには、試験期間だけで暦上およそ13〜14か月以上が必要（例：12月〜翌々年2月の冬2回とその間の夏。期間は推測）。試作車の完成から試験を始めるため、20か月程度の開発期間では試験が収まりにくい。低温での電池出力・回生制限、ESC/ABSの低μ路適合、高温での熱管理など、季節依存の確認項目に影響する。正式な規則の名称・施行日は要確認。"
+   },
+   "en": {
+    "title": "China proposes requiring two winters and one summer of environmental testing before launch; at least 20% of all-new models reportedly delayed",
+    "summary": "China has proposed requiring new vehicles to complete environmental testing spanning two winters and one summer before launch, and several automakers have revised their product plans, Yicai reported on 16 December. According to CnEVPost, at least 20% of all-new models are expected to be delayed, and developing an all-new model in 20 months will become difficult.",
+    "note": "Covering two winters and one summer takes roughly 13–14 calendar months or more for testing alone (e.g. one winter, the following summer, and the next winter; the duration is an estimate). Since testing starts once prototypes exist, a development cycle of about 20 months leaves little room. It affects season-dependent checks such as low-temperature battery power and regen limits, ESC/ABS calibration on low-friction surfaces, and thermal management in heat. The formal name and effective date of the rule are to be confirmed."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/17/china-proposed-tighter-testing-rules-delay-new-car-models/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-geely-volvo-ghent-chengdu-plant-talks",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ボルボ・カーズ、ゲント（ベルギー）と成都（中国）の2工場を巡りジーリーと協議中と確認　合弁化で数十億スウェーデンクローナの調達の可能性",
+    "summary": "ボルボ・カーズは12月15日、ベルギー・ゲント工場と中国・成都工場の製造事業について、親会社のジーリー・ホールディングと取引を協議していると認めた。ただし最終合意や承認には至っていない。報道によると、ゲントは合弁会社化を想定し、成都も同様の形が検討され、ボルボには数十億スウェーデンクローナが入る可能性がある。",
+    "note": "ボルボは9月に、自社モデルの生産を世界5か所の専用工場に集約し、ゲントと成都の生産能力をジーリー傘下の他ブランドに開放する方針を示していた。取引の構造、出資比率、時期は公表されておらず要確認。"
+   },
+   "en": {
+    "title": "Volvo Cars confirms talks with Geely over its Ghent (Belgium) and Chengdu (China) plants; joint ventures could raise several billion kronor",
+    "summary": "On 15 December Volvo Cars confirmed that it is discussing possible transactions with parent Geely Holding involving manufacturing at its Ghent plant in Belgium and its Chengdu plant in China, but no final agreement has been reached or approved. According to reports, Ghent would become a joint venture with a similar setup considered for Chengdu, which could bring Volvo several billion Swedish kronor.",
+    "note": "In September Volvo said it would concentrate production of its own models at five dedicated plants worldwide and open capacity at Ghent and Chengdu to other Geely brands. The deal structure, ownership split and timing have not been disclosed and need confirmation."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/17/geely-volvo-talks-share-production-capacity-china-europe/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-nio-et5t-redundant-steering-3050wb",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "制御",
+    "シャシー"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "NIO、次期ET5Tに自社で仕様を定めた冗長ステアリングを搭載　ホイールベース162mm延長の3,050mmでも最小回転半径は縮小",
+    "summary": "NIOは次期型ET5 Touring（ET5T）に、自社で仕様を定めてチューニングしたステアリングシステムを初搭載する。主要4部品を二重冗長化したステアリングを独自に定義したのは中国ブランドで初めてと同社は説明している。ホイールベースは現行の2,888mmから162mm伸びて3,050mm（ET7は3,060mm）となるが、最小回転半径は現行より小さくなるとしている。",
+    "note": "幾何学的な最小回転半径は、外側前輪の舵角δoとホイールベースLから R ≈ L / sin δo で近似できる。仮定値でδo=35°とすると、L=2.888mでR≈5.04m、L=3.050mでR≈5.32mとなり、舵角が同じなら約0.28m大きくなる。それでも小さくするには、前輪の最大舵角を増やすか、後輪操舵で後輪を逆位相に切る（R ≈ L /(tan δf + tan|δr|) で分母が増える）必要がある。どの方式かは記事データからは分からず推測・要確認。冗長化した4部品の内訳も要確認（一般にはモーター巻線、ECU、トルク/角度センサー、電源・通信などが二重化対象）。"
+   },
+   "en": {
+    "title": "NIO to debut self-specified redundant steering on next-gen ET5T; wheelbase grows 162 mm to 3,050 mm yet turning radius shrinks",
+    "summary": "NIO will debut a steering system that it specified and tuned in-house on the next-generation ET5 Touring (ET5T). The company says it is the first Chinese brand to independently define a steering system with dual redundancy across four key components. The wheelbase grows by 162 mm from the current 2,888 mm to 3,050 mm (the ET7 has 3,060 mm), yet the turning radius will be smaller than today's car.",
+    "note": "The geometric minimum turning radius can be approximated from the outer front wheel angle δo and wheelbase L as R ≈ L / sin δo. With an assumed δo = 35°, R ≈ 5.04 m for L = 2.888 m and R ≈ 5.32 m for L = 3.050 m, about 0.28 m larger at the same steering angle. Making it smaller requires either a larger maximum front angle or rear-wheel steering in the opposite phase (R ≈ L / (tan δf + tan|δr|), which enlarges the denominator). Which method is used is not stated in the data (speculation, to be confirmed). The four redundant components are also to be confirmed (typically motor windings, ECU, torque/angle sensors, and power/communication)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/17/nio-to-debut-new-steering-tech-next-gen-et5t/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-horse-f20-ev-to-hybrid-unit",
+   "date": "2026-12-17",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ルノー・ジーリー系Horse Powertrain、EVの前輪駆動ユニットと置き換えてハイブリッド化する「F20」を発表　2.0L直4＋2モーター＋800V、最大248hp",
+    "summary": "ルノーとジーリーの合弁Horse Powertrainは、EV専用車の前輪駆動ユニットと置き換えて、HEV・PHEV・EREVに転用するための一体型パワートレイン「F20」を発表した。2.0L直列4気筒エンジン、電動モーター、専用ハイブリッド変速機、800Vパワーエレクトロニクスを一体化し、床下には高電圧電池を残せる配置としている。基本構成はクランク直結のP1発電機とトランスミッション出力側のP3駆動モーターで、単一のP2モーター構成も用意し、変速機は2種類、出力は最大248hp。",
+    "note": "P1+P3構成は、低中速ではエンジンがP1で発電しP3で駆動するシリーズモード、高速ではクラッチ締結でエンジン直結のパラレルモードを使う方式が一般的（F20の切替ロジックは要確認）。シリーズ時の駆動出力は P_wheel ≈ η_gen·η_inv²·η_mot·P_eng で、各効率を仮定値0.95とすると約0.81·P_engとなり、直結より約2割の損失が出る。このため高速巡航ではエンジン直結の方が有利になる。P2構成はモーター1基でエンジンと変速機の間に入るため部品数は少ないが、走行中にエンジンで発電しながらモーター単独で駆動することはできない。"
+   },
+   "en": {
+    "title": "Horse Powertrain (Renault–Geely) unveils F20, a unit that replaces an EV's front drive unit to make it a hybrid: 2.0L I4, two motors, 800 V, up to 248 hp",
+    "summary": "Horse Powertrain, the Renault–Geely joint venture, has unveiled the F20, an integrated powertrain designed to replace the front drive unit of a dedicated EV so it can become an HEV, PHEV or EREV. It combines a 2.0-litre four-cylinder engine, electric motors, a dedicated hybrid transmission and 800 V power electronics, leaving room for the high-voltage battery under the floor. The base layout uses a P1 motor-generator on the crankshaft and a P3 traction motor at the transmission output; a single-P2-motor version is also offered, with two transmission options and up to 248 hp.",
+    "note": "A P1+P3 layout typically runs in series mode at low and medium speeds (the engine drives P1 to generate power and P3 drives the wheels) and in parallel mode at high speed by closing a clutch to couple the engine directly (F20's switching logic is to be confirmed). In series mode, wheel power is P_wheel ≈ η_gen·η_inv²·η_mot·P_eng; with each efficiency assumed at 0.95, that is about 0.81·P_eng, roughly 20% lost compared with direct drive, which is why direct engine drive is better for highway cruising. The P2 version needs only one motor between engine and transmission, but cannot drive on the motor alone while the engine generates power."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819171/horse-powertrain-turns-evs-into-hybrids/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20/"
     }
    ]
   }
