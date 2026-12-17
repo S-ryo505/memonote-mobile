@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:05:00+09:00",
+  "updated": "2026-12-17T09:10:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -11565,6 +11565,136 @@
         {
           "name": "ITmedia AI+",
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-gemini-titanium-cyber",
+      "date": "2026-12-17",
+      "kind": "flash",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "モデル",
+        "料金"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Google、サイバー防御専用モデル「Gemini Titanium」を発表　外部研究者5者が48時間でゼロデイ脆弱性100件超を発見、提供は審査済み組織のみ",
+        "summary": "Googleは12月16日（米国時間）、脆弱性の発見・検証・修正パッチ作成やマルウェア解析に特化したモデル「Gemini Titanium」を発表した。外部のセキュリティ研究者・研究グループ5者に48時間だけ使わせたところ、インターネット上の重要システムで100件を超える未知の脆弱性が報告され、ChromeチームのエージェントCodeMenderでの試験では未知の脆弱性140件を含めて同クラス他社モデルの5倍を発見したとしている。ベンチマークはSEC-bench Proで92.2%、SRE-Benchで99.2%で、提供は審査を通った組織・政府機関に限り、Gemini for BusinessのAPI料金は100万トークンあたり入力6ドル・出力30ドル。",
+        "note": "仕事での使いどころ：車載ソフトや社内システムの脆弱性診断にAIを使う動きの基準点として、セキュリティ部門の計画づくりで参照できる。注意点：一般企業がすぐ使えるわけではなく、審査の条件や日本での提供時期は要約に記載がなく要確認。ベンチマークと発見件数はGoogle側の発表値。"
+      },
+      "en": {
+        "title": "Google unveils Gemini Titanium, a model dedicated to cyber defense; five outside research groups found 100+ zero-days in 48 hours, and access is limited to vetted organizations",
+        "summary": "On December 16 (US time), Google announced Gemini Titanium, a model specialized in finding and verifying vulnerabilities, writing patches, and analyzing malware. When five outside security researchers and groups were given 48 hours of access, they reported more than 100 previously unknown vulnerabilities in critical internet systems, and in tests with the Chrome team's CodeMender agent it found five times as many vulnerabilities as comparable rival models, including 140 unknown ones. It scored 92.2% on SEC-bench Pro and 99.2% on SRE-Bench; access is limited to approved organizations and government agencies, with API pricing in Gemini for Business of $6 per million input tokens and $30 per million output tokens.",
+        "note": "Where it helps at work: a reference point for security teams planning to use AI for vulnerability testing of in-vehicle software and internal systems. Caveats: ordinary companies cannot use it right away; the vetting criteria and availability in Japan are not in the summary (to be confirmed). The benchmark scores and discovery counts are Google's own figures."
+      },
+      "src": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-gemini-decision-2",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "model",
+      "level": "advanced",
+      "tags": [
+        "データ分析",
+        "モデル",
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Google、判定専用モデル「Gemini Decision 2」を公開　料金は入力100万トークン0.1ドルのまま、1タスクの処理時間を211ミリ秒から123ミリ秒に短縮",
+        "summary": "Googleは12月15日（米国時間）、11月公開の「Gemini Decision 1」の後継として、文章を生成せず選択肢ごとの確率を返す判定専用モデル「Gemini Decision 2」を発表した。入力はテキスト・画像・音声・動画・PDF、上限25万6,000トークン、1回で最大1,000件の判定という仕様と、入力100万トークン0.1ドル・出力課金なしの料金は据え置いた。Artificial AnalysisのDecision Indexは66から79に上がりFastino AIの「GLiDE v1.3」と同点首位だが、100万タスクあたりのコストは341ドルでGLiDE v1.3（142ドル）の約2.4倍とされる。",
+        "note": "仕事での使いどころ：不具合報告や問い合わせの分類、書類・画像の「記載あり/なし」チェックなど、決まった選択肢で大量に仕分ける作業の自動化に向く（例：レシート画像から税額記載の有無や経費区分を一括判定）。注意点：社内データをAPIに送る際のデータ取り扱い条件は要確認。コストは処理件数あたりで競合より高いとの評価もある。"
+      },
+      "en": {
+        "title": "Google releases Gemini Decision 2, a classification-only model: price stays at $0.10 per million input tokens, and per-task latency drops from 211 ms to 123 ms",
+        "summary": "On December 15 (US time), Google announced Gemini Decision 2, the successor to November's Gemini Decision 1, a model that returns a probability for each predefined option instead of generating text. It keeps the same specs—text, image, audio, video and PDF input up to 256,000 tokens and up to 1,000 judgments per call—and the same price of $0.10 per million input tokens with no charge for output. Its score on Artificial Analysis's Decision Index rose from 66 to 79, tying Fastino AI's GLiDE v1.3 for first place, though its cost per million tasks of $341 is about 2.4 times GLiDE v1.3's $142.",
+        "note": "Where it helps at work: automating high-volume sorting into fixed categories, such as classifying defect reports or inquiries, or checking whether documents and images contain required items (e.g., judging from a receipt image whether tax is shown and which expense category applies). Caveats: confirm data-handling terms before sending internal data to the API; per-task cost is reportedly higher than a competitor's."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-states-sue-frontier-ai",
+      "date": "2026-12-17",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "米4州の司法長官、OpenAI・Anthropic・Google・Metaなどを提訴　既存の過失・公的不法妨害の法律で最先端AI開発の差し止めを求める",
+        "summary": "ニューメキシコ、ロードアイランド、ケンタッキー、ニューハンプシャーの4州の司法長官が12月16日（米国時間）、ロードアイランド州の連邦地裁に訴えを起こした。被告はAlphabet、Anthropic、Google、OpenAI、Meta、SpaceXに加え、中国のAlibaba、DeepSeek、Moonshot AI、Z.aiで、より強力なAIモデルの開発が公共の安全を脅かすとして停止を求めている。新しいAI安全法の成立を待たず、過失や公的不法妨害など従来からある法律を根拠にしている点が特徴と報じられている。",
+        "note": "仕事での使いどころ：業務で使うChatGPT・Claude・Geminiなどの提供元が軒並み訴えられており、米国でのAI規制が立法だけでなく訴訟でも動くことを示す。注意点：判決や差し止めが出たわけではなく、現時点で既存サービスの利用への影響は不明（推測）。訴状の具体的な請求内容は要確認。"
+      },
+      "en": {
+        "title": "Attorneys general of four US states sue OpenAI, Anthropic, Google, Meta and others, using existing negligence and public-nuisance law to try to halt frontier AI development",
+        "summary": "On December 16 (US time), the attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed suit in the US District Court for the District of Rhode Island. The defendants are Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai, and the states seek to stop development of more powerful AI models that they say threaten public safety. Reports note that, rather than waiting for new AI safety legislation, the suit relies on long-standing laws such as negligence and public nuisance.",
+        "note": "Where it helps at work: the providers of ChatGPT, Claude, Gemini and other tools used at work are nearly all named, showing that AI regulation in the US can move through lawsuits as well as legislation. Caveats: no ruling or injunction has been issued, so the effect on current services is unclear for now (our guess). The specific relief sought in the complaint should be confirmed."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-chatgpt-dot-email-plus",
+      "date": "2026-12-16",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "エージェント",
+        "メール・英語"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "ChatGPT Plusでもエージェント「dot」にメールで仕事を頼めるように　専用アドレスへの転送・CCで依頼、旧読み上げ音声は2027年1月5日終了",
+        "summary": "OpenAIは12月15日（米国時間）のリリースノートで、ChatGPTのエージェント「dot」のメール機能をPlusプランにも順次提供すると発表した。dot専用のメールアドレスへメールを転送したりCCに入れたりすると作業を依頼でき、dotが代理で第三者にメールを送ることもできる。あわせて回答の読み上げ音声を改善し、旧音声は2027年1月5日に終了して新しい音声に統一する。",
+        "note": "仕事での使いどころ：受け取ったメールを転送して要約・返信案・予定調整を頼むなど、メールの流れのままAIに作業を渡せる。注意点：会社のメールを個人契約のPlusに転送すると情報漏えいや社内規程違反になりうるため、業務利用は社内ルールの確認が前提。第三者への代理送信は誤送信のリスクがあり、送信前の確認設定の有無は要確認。"
+      },
+      "en": {
+        "title": "ChatGPT Plus users can now assign tasks to the dot agent by email—forward or CC its dedicated address; the old read-aloud voices end on January 5, 2027",
+        "summary": "In its December 15 (US time) release notes, OpenAI said the email feature of ChatGPT's dot agent is rolling out gradually to Plus subscribers. Users can assign work by forwarding an email to dot's dedicated address or adding it in CC, and dot can also send emails to third parties on the user's behalf. OpenAI also improved the read-aloud voices for responses; the old voices will be retired on January 5, 2027, leaving only the new ones.",
+        "note": "Where it helps at work: you can hand tasks to the AI without leaving your email flow, for example forwarding a message and asking for a summary, a draft reply, or scheduling. Caveats: forwarding company email to a personally paid Plus account can cause data leaks or break internal rules, so check company policy first. Sending email to others on your behalf carries a risk of mistakes, and whether a confirm-before-send setting exists needs to be checked."
+      },
+      "src": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/"
         }
       ]
     }
