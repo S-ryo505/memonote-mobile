@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:10:00+09:00",
+  "updated": "2026-12-18T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -11695,6 +11695,131 @@
         {
           "name": "ITmedia",
           "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-claude-quick-write-voice",
+      "date": "2026-12-18",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "メール・英語",
+        "会議"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Claudeデスクトップアプリに「Quick Write」（β）　他のアプリの入力欄へ直接音声入力、音声入力は60言語に拡大",
+        "summary": "AnthropicはClaudeのデスクトップアプリ（Mac・Windows・Linux）に、キーボードショートカットでほぼどのアプリの入力欄にも音声で文字を入れられるβ機能「Quick Write」を追加した。音声入力の対応言語は全プランで23から60に、音声モードは15から50に増えた。あわせてiOS・Android版で、Pro・Max・Ultra向けに対面会話のライブ翻訳（β）を始め、メールへの返信を話し言葉で指示すると文面を下書きする使い方も紹介されている。",
+        "note": "仕事での使いどころ：メールやチャット、社内システムの入力欄に話した内容を整えた文章で入れられるため、移動中や会議直後のメモ・返信の下書きに向く。ライブ翻訳は海外サプライヤーとの対面打ち合わせで試す価値がある。注意点：β機能。社内PCへのインストール可否、音声データの扱い、日本語での精度は要確認。社外秘の内容を話す前に会社の利用ルールを確認すること。"
+      },
+      "en": {
+        "title": "Claude desktop app adds 'Quick Write' (beta) for dictating straight into other apps; dictation now covers 60 languages",
+        "summary": "Anthropic added a beta feature called Quick Write to the Claude desktop app on Mac, Windows and Linux. With a keyboard shortcut, you can dictate directly into the text fields of almost any app. Dictation now supports 60 languages on all plans, up from 23, and voice mode supports 50, up from 15. Anthropic also launched live translation of in-person conversations (beta) in the iOS and Android apps for Pro, Max and Ultra users, and showed how you can speak a quick instruction to have Claude draft an email reply.",
+        "note": "How to use it at work: you can speak into email, chat or internal system fields and get cleaned-up text, which helps with notes and reply drafts on the move or right after meetings. Live translation is worth trying in face-to-face meetings with overseas suppliers. Caveats: it is a beta. Whether it can be installed on company PCs, how voice data is handled, and accuracy in Japanese need confirmation. Check your company's usage rules before dictating confidential content."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-claude-for-outlook-ga",
+      "date": "2026-12-18",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "メール・英語",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "「Claude for Outlook」が正式版に　Excel・PowerPoint・Wordと合わせOffice 4製品のアドインがそろう",
+        "summary": "Anthropicは12月16日、Outlook上でClaudeを使えるアドイン「Claude for Outlook」の正式提供を告知した。5月にパブリックβとして公開し、11月17日に正式版へ移行していた。5月に正式公開済みのExcel・PowerPoint・Word版と合わせて4製品がそろい、Word版には変更履歴を1か所で一覧し承諾・却下できる機能が加わった。",
+        "note": "仕事での使いどころ：Outlookを開いたまま長いメールスレッドの要約や返信の下書きができる。Word版の変更履歴一覧は、仕様書や報告書のレビューで多数の修正を確認する作業に使える。注意点：利用できるプランと、社内のMicrosoft 365でアドインを許可するかどうかは情報システム部門の設定次第（要確認）。メール本文がClaudeに送られるため、データの取り扱い規程を確認すること。"
+      },
+      "en": {
+        "title": "'Claude for Outlook' is now generally available, completing add-ins for four Office apps with Excel, PowerPoint and Word",
+        "summary": "On December 16, Anthropic announced general availability of Claude for Outlook, an add-in that lets you use Claude inside Outlook. It launched as a public beta in May and moved to general availability on November 17. Together with the Excel, PowerPoint and Word versions, which became generally available in May, all four apps are now covered. The Word add-in also gained a view that lists all tracked changes in one place so you can accept or reject them.",
+        "note": "How to use it at work: you can summarize long email threads and draft replies without leaving Outlook. The tracked-changes list in Word helps when reviewing many edits to specifications or reports. Caveats: which plans include it, and whether your company's Microsoft 365 allows the add-in, depend on IT settings (needs confirmation). Email content is sent to Claude, so check your data-handling rules."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-allstate-iis-ai-attacks",
+      "date": "2026-12-18",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "AI利用が疑われるサイバー攻撃が続く　米Allstateで数週間のIT障害、Microsoft IISの脆弱性を突く侵入で米政府約80機関に被害",
+        "summary": "米保険大手Allstateは12月15日の米SEC提出書類で、11月18日に不審な活動を最初に検知したと記し、顧客対応と新規契約に影響した数週間のIT障害をAIを使ったとみられるサイバー攻撃によるものとした。別に、12月9日に公表されたMicrosoft Internet Information Services（IIS）の脆弱性を悪用する侵入が続き、Reuters報道ではNASA、エネルギー省、米特許商標庁など約80機関が被害を受けた。攻撃者やデータへのアクセス有無の調査結果は出ていない。",
+        "note": "仕事での使いどころ：自社や取引先でIISを使うWebサーバーがあれば、12月9日公表の脆弱性への修正適用状況を情報システム部門に確認する材料になる。注意点：「AIを使った攻撃」は企業側の見立てで、技術的な根拠はまだ示されていない（要確認）。脆弱性の識別番号や影響バージョンは記事データにないため、Microsoftの公式情報で確認すること。"
+      },
+      "en": {
+        "title": "Suspected AI-powered cyberattacks continue: weeks of IT disruption at Allstate, and Microsoft IIS exploits hit about 80 US agencies",
+        "summary": "In a December 15 SEC filing, US insurer Allstate said it first detected suspicious activity on November 18, and it attributes weeks of IT disruption to customer service and new business to suspected AI-powered cyberattacks. Separately, intrusions exploiting a Microsoft Internet Information Services (IIS) vulnerability disclosed on December 9 continue; according to Reuters, about 80 agencies have been hit, including NASA, the Energy Department and the US Patent and Trademark Office. Forensic findings on who was behind the attacks and whether data was accessed are still pending.",
+        "note": "How to use it at work: if your company or suppliers run web servers on IIS, use this as a prompt to ask IT whether the December 9 vulnerability has been patched. Caveats: 'AI-powered' is the company's assessment, and no technical evidence has been shown yet (needs confirmation). The vulnerability ID and affected versions are not in the source data, so check Microsoft's official advisory."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-gemini-live-duplex-1",
+      "date": "2026-12-18",
+      "kind": "flash",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "会議"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Google、全二重の音声対話モデル「Gemini Live Duplex 1」と「Gemini Live 1」を発表　Live 1はGeminiアプリで提供開始",
+        "summary": "Googleは12月16日、12月2日発表のGemini 4 Liveを改良した音声・映像対話モデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表した。Duplex 1は利用者の話を聞き、カメラや画面共有の映像を見ながら同時に話せる同社初の全二重モデルで、APIのβ版で公開。Live 1は70以上の言語に対応し同日からGeminiアプリで使える。Artificial Analysisの「Speech-to-Speech Index」ではDuplex 1が90.9点で1位、Live 1が89.6点で3位、従来のGemini 4 Liveは86.6点。",
+        "note": "仕事での使いどころ：Live 1は多言語対応のため、スマホのGeminiアプリでの英語会話練習や、画面を見せながらの操作質問に使える。Duplex 1は社内ヘルプデスクや電話応対の音声エージェントを試作する開発者向け。注意点：Duplex 1は主に英語向けに最適化されており、日本語での品質は要確認。API料金は記事データに記載がない。"
+      },
+      "en": {
+        "title": "Google unveils full-duplex voice model 'Gemini Live Duplex 1' and 'Gemini Live 1'; Live 1 now in the Gemini app",
+        "summary": "On December 16, Google announced Gemini Live 1 and Gemini Live Duplex 1, real-time voice and video conversation models improved from Gemini 4 Live, which was announced on December 2. Duplex 1 is Google's first full-duplex model: it can listen, watch camera or screen-share video and talk at the same time, and it is available as a beta in the API. Live 1 supports more than 70 languages and is available in the Gemini app from the same day. On Artificial Analysis's Speech-to-Speech Index, Duplex 1 ranked first with 90.9 points and Live 1 third with 89.6, versus 86.6 for Gemini 4 Live.",
+        "note": "How to use it at work: because Live 1 is multilingual, you can use it in the Gemini mobile app for English conversation practice or to ask questions while showing your screen. Duplex 1 is for developers prototyping voice agents for internal help desks or phone support. Caveats: Duplex 1 is optimized mainly for English, so Japanese quality needs confirmation. API pricing is not in the source data."
+      },
+      "src": [
+        {
+          "name": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/"
         }
       ]
     }
