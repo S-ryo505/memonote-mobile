@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:05:00+09:00",
+ "updated": "2026-12-19T09:50:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -15232,6 +15232,745 @@
     {
      "name": "InsideEVs",
      "url": "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-denza-z-nurburgring-6m50",
+   "date": "2026-12-19",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "PT",
+    "シャシー"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "BYDのDenza「Z Racing」、ニュルブルクリンク北コースで6分50秒964　量産EV最速記録をポルシェから奪還",
+    "summary": "BYDの高級ブランドDenzaは、EVスーパースポーツ「Z Racing」が全長20.832kmのノルドシュライフを6分50秒964で周回したと公表した。走行は9月23日で、従来記録のポルシェ「タイカン ターボGT（Manthey Kit）」の6分55秒533を4.6秒短縮した。ドライバーはFrank Stippler、ドッティンガー・ヘーエの直線で336km/hに達した。",
+    "note": "平均速度 v̄=L/t=20.832km/410.964s≈182.5km/h（タイカンは415.533sで≈180.5km/h）。最高出力は電子版electriveが1,604hp、Carscoopsが1,582hpと報じており数値が一致しない（要確認）。直線終端の空気抵抗パワーは P_aero=½ρC_dA·v³ で、ρ=1.2kg/m³、C_dA=0.7m²（仮定値）、v=93.3m/s とすると約341kWとなり、336km/h域では出力の大半が空気抵抗に使われる計算になる。ラップ短縮はこの直線最高速より、コーナー区間の横G・トラクション制御の寄与が大きいと推測されるが、記事に制御の詳細はない。"
+   },
+   "en": {
+    "title": "BYD's Denza Z Racing laps the Nürburgring Nordschleife in 6:50.964, taking the production-EV record back from Porsche",
+    "summary": "BYD's premium brand Denza announced that its Z Racing electric supercar lapped the 20.832 km Nordschleife in 6:50.964. The run took place on 23 September and beat the previous record of 6:55.533 held by the Porsche Taycan Turbo GT with the Manthey Kit by 4.6 seconds. Frank Stippler drove the car and reached 336 km/h on the Döttinger Höhe straight.",
+    "note": "Average speed v̄ = L/t = 20.832 km / 410.964 s ≈ 182.5 km/h (the Taycan's 415.533 s gives ≈180.5 km/h). Reported peak output differs between sources: electrive says 1,604 hp, Carscoops says 1,582 hp (to be confirmed). Aerodynamic power at the end of the straight is P_aero = ½ρC_dA·v³; with ρ = 1.2 kg/m³, C_dA = 0.7 m² (assumed) and v = 93.3 m/s this is about 341 kW, so most of the power at 336 km/h goes into drag. The lap gain probably comes more from cornering grip and traction control than from top speed (speculation; the articles give no control details)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/18/denza-z-marks-new-lap-record-on-the-nurburgring/"
+    },
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2350150/chinese-denza-z-sets-nurburgring-ev-record/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-gwm-wey-v8x-v9x-ev-900v",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "電池",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "長城汽車、Weyブランドの「V8X」「V9X」にBEV版を発売　900V・100kWhの固液ハイブリッド電池、CLTC最大665km",
+    "summary": "長城汽車（GWM）は12月18日、高級ブランドWeyの大型SUV「V8X」「V9X」のBEV版を「Global One S」プラットフォームで発売した。両車とも100kWhの急速充電対応電池と900V系の高電圧アーキテクチャを採用し、CLTC航続は最大665km。期間限定の開始価格はV8Xが40,230ドル、V9Xが52,160ドルで、各1グレードのみ。",
+    "note": "電圧を上げると同じ充電電力でも電流が下がる：I=P/V。例えば400kW充電（仮定値）で、400V系なら1,000A、900V系なら約444Aとなり、ケーブル・コネクタの発熱 Q=I²R は約1/5に下がる。「固液ハイブリッド電池」は液体電解質の一部を固体電解質に置き換えた半固体系と推測されるが、記事に組成の記載はない（要確認）。CLTCはWLTPより航続が長めに出る試験サイクルである点に注意。"
+   },
+   "en": {
+    "title": "GWM launches battery-electric Wey V8X and V9X SUVs with 900 V architecture and 100 kWh hybrid solid-liquid packs, up to 665 km CLTC",
+    "summary": "On 18 December GWM launched all-electric versions of the Wey V8X and V9X large SUVs on its Global One S platform. Both use a 100 kWh fast-charging battery and a 900 V high-voltage architecture, with a CLTC range of up to 665 km. Limited-time starting prices are $40,230 for the V8X and $52,160 for the V9X, each offered in a single variant.",
+    "note": "Higher voltage lowers current for the same charging power: I = P/V. At an assumed 400 kW, a 400 V system needs 1,000 A while a 900 V system needs about 444 A, so cable and connector heating Q = I²R falls to roughly one fifth. The 'hybrid solid-liquid' battery is presumably a semi-solid design that replaces part of the liquid electrolyte with a solid electrolyte, but the article gives no chemistry (to be confirmed). Note that CLTC tends to give longer ranges than WLTP."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/18/gwm-launches-wey-v8x-v9x-electric-suvs/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-honda-vezel-trailsport-splus-shift",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD",
+    "制御"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "ホンダ「ヴェゼル」に「e:HEV TRAILSPORT」追加、「e:HEV RS」と合わせSUV初の「Honda S+ Shift」搭載　12月18日発売",
+    "summary": "ホンダは12月17日、ヴェゼルに新グレード「e:HEV TRAILSPORT」を追加し、「e:HEV RS」を一部改良して12月18日に発売すると発表した。両グレードにはSUVとして初めて「Honda S+ Shift」を採用し、パワートレインは全車1.5L直4 i-VTEC＋2モーターハイブリッド（電気式無段変速機）。価格はTRAILSPORTがFF 343万9,700円／4WD 365万9,700円、RSがFF 383万200円／4WD 405万200円。",
+    "note": "2モーターe:HEVはシリーズ走行時にエンジン回転数 N_e が車速と機械的に切り離されるため、本来は有段の変速感がない。S+ Shiftはこの N_e を加速に合わせて段階的に上げ下げして有段変速のような回転・音の変化を作り、駆動力そのものは走行用モーターのトルク T_m で決める仕組みと考えられる（駆動力 F=T_m·i·η/r_w）。ヴェゼルでの制御内容は記事に記載がなく要確認。4WDはプロペラシャフト式の「リアルタイムAWD」と推測（要確認）。4WDとFFの価格差は両グレードとも22万円。"
+   },
+   "en": {
+    "title": "Honda adds Vezel e:HEV TRAILSPORT and updates e:HEV RS, the first SUVs with 'Honda S+ Shift'; on sale 18 December",
+    "summary": "On 17 December Honda announced a new e:HEV TRAILSPORT grade for the Vezel and an update to the e:HEV RS, both on sale from 18 December. Both grades are the first SUVs to get 'Honda S+ Shift', and every version uses a 1.5-litre four-cylinder i-VTEC engine with Honda's two-motor hybrid (electric CVT). Prices: TRAILSPORT ¥3,439,700 (FWD) / ¥3,659,700 (4WD); RS ¥3,830,200 (FWD) / ¥4,050,200 (4WD).",
+    "note": "In a two-motor e:HEV running in series mode, engine speed N_e is mechanically decoupled from vehicle speed, so there is no natural step-shift feel. S+ Shift is thought to raise and drop N_e in steps during acceleration to create stepped-gear sound and rpm changes, while tractive force is still set by the traction motor torque T_m (F = T_m·i·η/r_w). The articles give no control details for the Vezel (to be confirmed). The 4WD is presumably Honda's propshaft-type 'Real Time AWD' (to be confirmed). The 4WD premium is ¥220,000 on both grades."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2164805.html"
+    },
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/17/420352.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-honda-fit-next-gen-2028-e4wd-scoop",
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "ホンダ「フィット」次期型は2028年登場か（スクープ）　新開発1.5L直噴「Honda Hybrid」でWLTC 32.5km/L前後、電動4WDも予想",
+    "summary": "Responseのスクープ班は、5代目フィットが2028年にもフルモデルチェンジし、全幅1,695mmの5ナンバー幅を維持、全長4,050〜4,100mm・ホイールベース2,550mm前後になると予想した。パワートレインは2027年から展開される「Honda Hybrid」の小型車向け（新開発1.5L直噴アトキンソンサイクル＋小型化した駆動ユニット）で、WLTC燃費は32.5km/L前後と見込む。電動4WDの設定も予想されている。",
+    "note": "32.5km/L は 100/32.5≈3.08L/100km、米国mpg換算で 32.5×2.352≈76.4mpg(US)。いずれもスクープ班の予想値でメーカー発表ではない。「電動4WD」は後輪をモーターで駆動する方式（プロペラシャフトなし）と推測され、後輪駆動力は F_r=T_mr·i_r/r_w で前輪とは独立に指令できる。具体構成は要確認。"
+   },
+   "en": {
+    "title": "Scoop: next-generation Honda Fit expected around 2028 with new 1.5-litre direct-injection 'Honda Hybrid', about 32.5 km/L WLTC, and possibly electric 4WD",
+    "summary": "Response's scoop team expects the fifth-generation Fit to arrive as early as 2028, keeping the 1,695 mm width that fits Japan's compact-car class, with a length of 4,050–4,100 mm and a wheelbase of about 2,550 mm. It would use the small-car version of the 'Honda Hybrid' system rolling out from 2027 (a new 1.5-litre direct-injection Atkinson-cycle engine and a smaller drive unit), with WLTC fuel economy forecast at about 32.5 km/L. An electric 4WD version is also predicted.",
+    "note": "32.5 km/L equals 100/32.5 ≈ 3.08 L/100 km, or 32.5 × 2.352 ≈ 76.4 mpg (US). These are the scoop team's forecasts, not Honda figures. 'Electric 4WD' presumably means a motor driving the rear axle without a propshaft, so rear tractive force F_r = T_mr·i_r/r_w can be commanded independently of the front. Exact layout to be confirmed."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/15/420233.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-catl-solid-state-7-patents",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "CATL、全固体電池に関する特許出願7件が公開　正極と硫化物固体電解質の粒径比など、2027年の小規模生産が目標",
+    "summary": "CATLの全固体電池関連の特許出願が計7件公開された（中国で12月15日に3件、WIPOで12月3日・10日に4件）。内容は正極と電解質の接触、セル状態の監視、固体電解質膜の機械的安定性など。うち2025年6月出願の1件は、リチウム遷移金属酸化物正極と硫化物固体電解質を組み合わせ、正極材のメジアン径Dv50を電解質粒子の1.5倍以上とする構成を記載している。",
+    "note": "全固体電池では液体が空隙に染み込まないため、正極粒子の周囲を固体電解質粒子が隙間なく囲んでLiイオンの通り道（パーコレーション）を作る必要がある。粒径比 Dv50(正極)/Dv50(電解質) ≥1.5 は、小さい電解質粒子を大きい正極粒子の間に充填して接触面積を増やす狙いと推測される（特許本文は未確認）。"
+   },
+   "en": {
+    "title": "CATL's seven newly published solid-state battery patent applications cover cathode–electrolyte contact and particle size ratios; small-scale production targeted for 2027",
+    "summary": "Seven CATL patent applications on solid-state batteries have been published: three in China on 15 December and four by WIPO on 3 and 10 December. They deal with cathode–electrolyte contact, cell state monitoring and the mechanical stability of solid electrolyte membranes. One application filed in June 2025 pairs a lithium transition-metal oxide cathode with a sulfide solid electrolyte and sets the cathode's median particle size Dv50 at no less than 1.5 times that of the electrolyte particles.",
+    "note": "In a solid-state cell no liquid fills the voids, so solid electrolyte particles must surround the cathode particles closely to form continuous Li-ion paths (percolation). The ratio Dv50(cathode)/Dv50(electrolyte) ≥ 1.5 presumably packs small electrolyte particles between larger cathode particles to raise contact area (speculation; patent text not checked)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-jtekt-differential-design-genai-973",
+   "date": "2026-12-14",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "4WD",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジェイテクト、デフギヤ初期設計の技術文書約3,700件を生成AI向けに構造化　構造化精度97.3%",
+    "summary": "ジェイテクトは、デファレンシャルギヤの初期設計業務で使う約3,700件の技術文書を生成AIが扱えるデータに変換するパイプラインを構築し、文書構造化精度97.3%を得たと発表した。経産省・NEDOの「GENIAC」でストックマークが採択された研究開発に参画したもので、2026年5月1日〜10月31日に田戸岬工場の第2駆動技術部で実証した。成果は12月8日の報告会で発表された。",
+    "note": "デフの基本関係：差動の運動学は ω_L+ω_R=2ω_c（ω_c：デフケース回転速度）。オープンデフでは T_L=T_R=T_c/2 と左右トルクが等しく、LSDでは内部摩擦トルク T_f により T_high−T_low=T_f となり、トルクバイアス比 TBR=T_high/T_low で性能を表す。このような設計知識・過去検討書をAIが検索・参照できる形にする取り組みで、精度97.3%の評価指標の定義は記事に記載がない（要確認）。"
+   },
+   "en": {
+    "title": "JTEKT structures about 3,700 differential gear design documents for generative AI, reaching 97.3% structuring accuracy",
+    "summary": "JTEKT built a pipeline that converts about 3,700 technical documents used in early-stage differential gear design into data generative AI can use, and reported a structuring accuracy of 97.3%. The work was part of a project led by Stockmark under GENIAC, the generative-AI programme of METI and NEDO, and was trialled from 1 May to 31 October 2026 at the second drivetrain engineering department of its Tadomisaki plant. Results were presented on 8 December.",
+    "note": "Differential basics: kinematics ω_L + ω_R = 2ω_c (ω_c is case speed). An open diff splits torque equally, T_L = T_R = T_c/2; an LSD adds internal friction torque T_f so that T_high − T_low = T_f, rated by the torque bias ratio TBR = T_high/T_low. The project makes this kind of design knowledge and past studies searchable by AI; how the 97.3% accuracy was defined is not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/14/420160.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-lexus-tz-launch-707km-awd",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD",
+    "電池"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "レクサス、3列シートBEV SUV「TZ」を発売　前後各167kWのAWDでシステム300kW、航続554km/707km、1,250万円から",
+    "summary": "レクサスは12月17日、3列シートBEV「TZ」を発売した。全長5,100×全幅1,990×全高1,705mm、ホイールベース3,050mm、駆動は前後モーター（各最高出力167kW）のAWDでシステム最高出力300kW。「TZ550e version L」は航続554km・0-100km/h 5.3秒・1,250万円、「Long Range」は707km・5.4秒・1,350万円で、150kW充電器でのSOC10→80%はそれぞれ約28分・約35分。",
+    "note": "モーター出力の和 167+167=334kW がシステム出力300kWを上回るのは、電池の放電電力やインバータ等の制約で P_sys=min(ΣP_mot, P_batt·η) となるため（一般論、TZの制約要因は要確認）。航続比 707/554≈1.28、充電時間比 35/28=1.25 がほぼ一致しており、Long Rangeの電池容量は約1.25〜1.28倍、充電の平均電力は両者ほぼ同じと推測できる（電池容量は記事に記載なし）。前後独立モーターのため前後駆動力配分は機械的な制約なく可変。"
+   },
+   "en": {
+    "title": "Lexus launches the three-row TZ electric SUV: front and rear 167 kW motors, 300 kW system output, 554/707 km range, from ¥12.5 million",
+    "summary": "Lexus put the three-row TZ BEV on sale on 17 December. It measures 5,100 × 1,990 × 1,705 mm with a 3,050 mm wheelbase, and its AWD system uses front and rear motors of 167 kW each for a 300 kW system output. The TZ550e version L offers 554 km of range, 0–100 km/h in 5.3 s and costs ¥12.5 million; the Long Range offers 707 km, 5.4 s and ¥13.5 million. On a 150 kW charger, 10–80% takes about 28 and 35 minutes respectively.",
+    "note": "The motor sum 167 + 167 = 334 kW exceeds the 300 kW system rating because P_sys = min(ΣP_mot, P_batt·η) — battery discharge power or inverter limits cap it (general principle; the TZ's limiting factor is to be confirmed). The range ratio 707/554 ≈ 1.28 and charging-time ratio 35/28 = 1.25 roughly match, suggesting the Long Range pack is about 1.25–1.28 times larger and average charging power is similar (pack capacity not given). Independent front and rear motors allow front/rear torque split without mechanical limits."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/17/420363.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-mitsubishi-pajero-launch-7000-orders",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "4WD",
+    "制御",
+    "シャシー"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "三菱、新型「パジェロ」を国内発売　ラダーフレーム＋「SS4-II」ベースの統合制御「S-AWC」、受注は7,000台超",
+    "summary": "三菱自動車は12月17日、新型クロスカントリーSUV「パジェロ」を発売した。ラダーフレームに、4WDシステム「SS4-II」をベースとした車両運動統合制御「S-AWC」を組み合わせる。10月1日からの先行受注は12月16日時点で7,000台超と年度販売目標を上回り、最上級グレード「SUPER EXCEED」が受注の70%を占めた。",
+    "note": "S-AWCは一般に、4WDの前後トルク配分と、ブレーキによる左右駆動力差（AYC）を統合して旋回時のヨーモーメントを作る制御。ブレーキ式のヨーモーメントは Mz≈ΔF_x·t/2=(ΔT_b/r_w)·t/2（t：トレッド、r_w：タイヤ半径）。例えば片輪に500Nmのブレーキトルク差、r_w=0.38m、t=1.6m（仮定値）なら Mz≈1,053Nm。SS4-IIはセンターデフ付きのSuper Select 4WD-IIで、フルタイム4WD走行とセンターデフロックを切り替えられる方式（新型での構成・モード数は要確認）。"
+   },
+   "en": {
+    "title": "Mitsubishi launches the new Pajero in Japan: ladder frame and S-AWC integrated control based on SS4-II, over 7,000 orders",
+    "summary": "Mitsubishi Motors launched the new Pajero off-road SUV on 17 December. It combines a ladder frame with S-AWC integrated vehicle-dynamics control built on the SS4-II four-wheel-drive system. Orders taken since 1 October passed 7,000 by 16 December, above the fiscal-year sales target, and the top SUPER EXCEED grade made up 70% of them.",
+    "note": "S-AWC generally combines the 4WD front/rear torque split with brake-based left/right force differences (AYC) to generate yaw moment in corners. Brake-based yaw moment is Mz ≈ ΔF_x·t/2 = (ΔT_b/r_w)·t/2 (t: track width, r_w: tyre radius). With a 500 Nm brake-torque difference, r_w = 0.38 m and t = 1.6 m (assumed), Mz ≈ 1,053 Nm. SS4-II is Super Select 4WD-II with a centre differential, allowing full-time 4WD and a locked centre diff (configuration and modes for the new model to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2165637.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-china-nov-battery-123gwh-catl-4274",
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国の11月EV電池搭載量は123.3GWh、初の月間100GWh超　LFPが88.2%、シェアはCATL 42.74%・BYD 18.65%",
+    "summary": "中国の11月のEV用電池搭載量は前年同月比31.8%増の123.3GWhで、2か月連続の過去最高となり初めて月100GWhを超えた。LFPも初めて100GWhを超え、シェアは過去最高の88.2%。メーカー別はCATL 52.44GWh（42.74%）、BYD 22.88GWh（18.65%）、CALB 10.96GWh（8.93%）で、CATLとBYDのシェア差は5か月連続で縮小した後、24.09ポイントに拡大した。",
+    "note": "整合確認：CATL 52.44GWh÷0.4274≈122.7GWh で総量123.3GWhとほぼ一致（集計基準の差と推測）。LFP量≈123.3×0.882≈108.8GWh。前年同月は 123.3/1.318≈93.6GWh と逆算できる。"
+   },
+   "en": {
+    "title": "China's November EV battery installations reach 123.3 GWh, the first month above 100 GWh; LFP 88.2%, CATL 42.74%, BYD 18.65%",
+    "summary": "China's EV battery installations rose 31.8% year on year to 123.3 GWh in November, a record for the second month running and the first month above 100 GWh. LFP installations also passed 100 GWh for the first time, reaching a record 88.2% share. By maker, CATL installed 52.44 GWh (42.74%), BYD 22.88 GWh (18.65%) and CALB 10.96 GWh (8.93%); the CATL–BYD gap widened to 24.09 points after narrowing for five months.",
+    "note": "Consistency check: 52.44 GWh ÷ 0.4274 ≈ 122.7 GWh, close to the 123.3 GWh total (presumably a difference in data basis). LFP volume ≈ 123.3 × 0.882 ≈ 108.8 GWh. Last November back-calculates to 123.3/1.318 ≈ 93.6 GWh."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-amg-glc53-electric-2speed",
+   "date": "2026-12-16",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "メルセデスAMG、電動SUV「GLC53」を発表　2モーター671hp・797lb-ft、後軸に2速変速機、94kWh・800V電池",
+    "summary": "メルセデスAMGは電動SUV「GLC53」を発表した。C53セダンと同様に永久磁石同期モーター2基で最高出力671hp・最大トルク797lb-ft（連続出力416hp）を出し、4MATICのAWDとする。電池は94kWh・800V、後軸に2速変速機を備え、多段変速と6気筒エンジン音を模擬する機能も持つ。",
+    "note": "単位換算：671hp≈500kW、797lb-ft≈1,081Nm、416hp≈310kW（連続/最高≈0.62）。2速の効果：車輪トルク T_w=T_m·i_g·i_f·η（i_g：変速比）で、1速は発進加速の駆動力を、2速はモーター最高回転 ω_max の制約 v_max=ω_max·r_w/(i_g·i_f) を緩めて高速域を受け持つ。ギア比は記事に記載なし。"
+   },
+   "en": {
+    "title": "Mercedes-AMG unveils the electric GLC53: two motors, 671 hp and 797 lb-ft, a two-speed rear transmission and a 94 kWh 800 V battery",
+    "summary": "Mercedes-AMG has revealed the electric GLC53 SUV. Like the C53 sedan, it uses two permanently excited synchronous motors for 671 hp and 797 lb-ft (416 hp continuous) and has 4MATIC all-wheel drive. It runs a 94 kWh, 800 V battery and a two-speed transmission on the rear axle, plus a system that simulates multiple gear shifts and six-cylinder engine sound.",
+    "note": "Conversions: 671 hp ≈ 500 kW, 797 lb-ft ≈ 1,081 Nm, 416 hp ≈ 310 kW (continuous/peak ≈ 0.62). Two-speed effect: wheel torque T_w = T_m·i_g·i_f·η; first gear gives launch force, while second relaxes the top-speed limit v_max = ω_max·r_w/(i_g·i_f) set by maximum motor speed. Gear ratios are not given."
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/819016/mercedes-amg-glc-53-two-gears-official-specs-range/"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/818940/mercedes-amg-glc53-electric-suv/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-bmw-ix3-ix5-charging-throttle",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BMW「iX3」「iX5」、急速充電を繰り返すと充電電力が大きく低下と独メディア　iX5は460kW公称に対し100〜140kW",
+    "summary": "独メディアによると、BMW iX3 50 xDriveは急速充電を繰り返した後、公称21分（最大400kW、SOC10→80%）の充電に約35分かかった。米国で試乗したiX5 60 xDriveでは、公称最大460kWに対し、多数回の急速充電後に一時100〜140kWまで低下した。BMWは電池の早期劣化を防ぐための制限としており、消費者法の法律事務所が購入者への説明が十分かを問題にしている。",
+    "note": "同じSOC区間（70%分）なら平均充電電力は時間に反比例：P̄_35/P̄_21=21/35=0.6、つまり平均電力は約4割低下。電池の発熱は Q=I²R_int（I=P/V）で電力の二乗に比例するため、連続急速充電で電池温度が上がると、劣化（Liめっき・SEI成長）を避けるためBMSが電流を絞るのが一般的。BMWの具体的な制御条件は記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "German media report sharp charging-power drops on BMW iX3 and iX5 after repeated fast charging; iX5 fell to 100–140 kW against a 460 kW rating",
+    "summary": "According to German media, a BMW iX3 50 xDrive took about 35 minutes to charge after repeated fast-charging sessions, against BMW's stated 21 minutes for 10–80% at up to 400 kW. In a US test of the iX5 60 xDrive, charging power temporarily fell to 100–140 kW after many sessions, against a stated 460 kW. BMW says the limit protects the battery from premature ageing, and a consumer-law firm is questioning whether buyers are properly informed.",
+    "note": "For the same SOC window (70%), average power is inversely proportional to time: P̄_35/P̄_21 = 21/35 = 0.6, i.e. about 40% lower. Cell heating is Q = I²R_int (I = P/V), so it scales with the square of power; as pack temperature rises over back-to-back fast charges, the BMS typically cuts current to avoid degradation (lithium plating, SEI growth). BMW's exact control conditions are not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/16/bmw-throttles-charging-power-on-ix3-and-ix5/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-chalmers-3min-battery-capacity-test",
+   "date": "2026-12-14",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "チャルマース工科大、使用済み電池セルの残存容量を約3分で推定する手法を開発　673セルで誤差2%未満",
+    "summary": "スウェーデンのチャルマース工科大学は、使用履歴データなしで使用済み電池セルの残存容量を約3分で求める手法を開発した。3種類のセル化学の劣化セル673個で検証し、未知のセルでも誤差2%未満で推定できた。今後はパルスをモジュールやパック全体に与え、個々のセルや並列セル群の電圧応答を測る応用を検討する。",
+    "note": "パルス法の基本は、電流ステップ ΔI に対する電圧応答 ΔV(t) から内部抵抗 R=ΔV/ΔI や緩和時定数を取り出し、容量との相関モデルで推定するもの。本研究のパルス条件やモデル（機械学習の有無）は記事に記載なし（要確認）。満充放電による容量測定（数時間）に比べ、リユース選別の検査時間を大幅に短縮できる。"
+   },
+   "en": {
+    "title": "Chalmers researchers estimate the remaining capacity of used battery cells in about three minutes, within 2% on 673 cells",
+    "summary": "Researchers at Chalmers University of Technology in Sweden have developed a method to determine the remaining capacity of used battery cells in about three minutes without prior usage data. Tested on 673 aged cells of three chemistries, it estimated capacity within 2% even for unknown cells. The team plans to apply pulses to whole modules or packs while measuring the voltage response of individual cells or parallel groups.",
+    "note": "Pulse methods typically take the voltage response ΔV(t) to a current step ΔI, extract internal resistance R = ΔV/ΔI and relaxation time constants, and map them to capacity through a correlation model. The pulse conditions and model used here (including any machine learning) are not described (to be confirmed). Compared with full charge–discharge capacity tests that take hours, this could greatly shorten screening for second-life use."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/14/residual-capacity-of-battery-cells-researchers-develop-3-minute-rapid-test/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-durr-univercell-dry-coating",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "デュール、独セルメーカーUniverCellと電極ドライコーティングの共同開発　約6か月で電極から完成セルまで検証",
+    "summary": "設備メーカーのデュールは、21700円筒セルなどを独国内で生産するUniverCellと、電極のドライコーティングで開発提携を結んだ。約6か月のプロジェクトで、電極から完成セルまでの工程全体で技術を検証する。デュールによると、溶剤・乾燥炉・溶剤回収が不要なため、従来の湿式塗工に比べ設備面積は約65%少なく、エネルギーも大幅に減る。",
+    "note": "湿式塗工ではNMPなどの溶剤を蒸発させる乾燥炉が電極工程の消費エネルギーの大きな割合を占める（一般論、比率は工場ごとに異なる）。ドライ法はバインダーを繊維化させた粉体を圧延して膜を作るため乾燥工程が不要。セル性能（密着性・厚膜化の可否）への影響が今回の検証点と推測される。"
+   },
+   "en": {
+    "title": "Dürr and German cell maker UniverCell partner on dry electrode coating, testing the whole chain from electrode to finished cell over about six months",
+    "summary": "Plant engineer Dürr and UniverCell, which makes cells including the 21700 cylindrical format in Germany, have agreed a development partnership on dry electrode coating. Over a roughly six-month project they will test the technology across the process chain from electrode to finished cell. Dürr says that because no solvents, drying ovens or solvent recovery are needed, the process uses about 65% less plant space and much less energy than wet coating.",
+    "note": "In wet coating, drying ovens that evaporate solvents such as NMP take a large share of electrode-line energy (general point; the share varies by plant). Dry processes form a film by calendering powder with fibrillated binder, so no drying step is needed. The impact on cell performance (adhesion, thick electrodes) is presumably what this project will test."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-hino-profia-8241-recall-dpr-scr",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "制御",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "日野、大型トラック「プロフィア」8,241台をリコール　DPR再生制御の不備でSCR触媒が劣化しNOxが規制値超過のおそれ",
+    "summary": "日野自動車は12月14日、2017年6月13日〜2022年3月4日製作のプロフィア（E13Cエンジン、11型式）計8,241台のリコールを国交省に届け出た。DPR再生用の制御プログラムが不適切で、高回転・高負荷でDPR再生を行うと尿素SCR触媒が想定より高温になり劣化が早まる。また触媒劣化判定プログラムの不備で正常な触媒を異常と誤判定し警告灯が点く場合があり、こちらは4,266台が対象で1,414件の不具合が報告されている。",
+    "note": "DPR（DPF）再生では排気温度を上げて捕集したすすを燃焼させる（C+O₂→CO₂）。下流の尿素SCRは 4NH₃+4NO+O₂→4N₂+6H₂O でNOxを還元するが、触媒（ゼオライト系など）は高温にさらされると熱劣化して浄化率が下がる。今回は再生時の温度管理ロジックの不備で、制御ソフトの書き換えで対策する。DPR再生プログラムの件は2022年9月に暫定措置のリコール（届出番号5198）が出ていた。"
+   },
+   "en": {
+    "title": "Hino recalls 8,241 Profia heavy trucks: DPR regeneration logic can overheat and age the SCR catalyst, risking NOx above limits",
+    "summary": "On 14 December Hino filed a recall with Japan's transport ministry for 8,241 Profia trucks (E13C engine, 11 types) built between 13 June 2017 and 4 March 2022. Faulty DPR regeneration logic can overheat the urea SCR catalyst when regeneration runs at high engine speed and load, accelerating its ageing. Separately, faulty catalyst-ageing diagnosis software can flag a healthy catalyst and light the warning lamp; this affects 4,266 trucks, with 1,414 reported cases.",
+    "note": "DPR (DPF) regeneration raises exhaust temperature to burn trapped soot (C + O₂ → CO₂). The downstream urea SCR reduces NOx via 4NH₃ + 4NO + O₂ → 4N₂ + 6H₂O, but its catalyst (e.g. zeolite-based) loses efficiency when thermally aged. Here the temperature-management logic during regeneration was at fault, and the fix is a control-software rewrite. An interim recall for the DPR logic (No. 5198) was filed in September 2022."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/18/420383.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-isuzu-224459-recall-engine-stall",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "いすゞ、「エルフ」「ギガ」など計22万4,459台をリコール　リレー樹脂剥離やバキュームポンプ等の不具合でエンストのおそれ",
+    "summary": "いすゞは12月17日、計22万4,459台のリコールを届け出た。1件目はギガとUDトラックス車の12万1,408台（2015年10月〜2026年5月製作）で、2022年の改善措置でキーONリレーとECMリレーのコイル固定に追加したエポキシ樹脂が熱・湿度で剥離する。対策はリレーを措置前の部品に戻し定期交換部品に設定、不具合は107件。2件目はエルフ・日産アトラス・マツダ タイタンなど10万3,051台（2018年3月〜2022年9月製作）で、バキュームポンプとロッカーアームシャフトに不具合がある。",
+    "note": "1件目は過去のリコール対策（届出番号5154）自体が新たな不具合を生んだ事例で、対策部品を「定期交換部品」にして寿命管理で対処する点が特徴。ディーゼル車は吸気スロットルによる負圧が得にくいため、ブレーキ倍力装置などの負圧をエンジン駆動のバキュームポンプで作るのが一般的（2件目の不具合内容の詳細は記事抜粋になく要確認）。"
+   },
+   "en": {
+    "title": "Isuzu recalls 224,459 Elf, Giga and other trucks: relay resin peeling and vacuum-pump/rocker-shaft defects may stall the engine",
+    "summary": "On 17 December Isuzu filed recalls covering 224,459 vehicles. The first covers 121,408 Giga and UD Trucks vehicles built from October 2015 to May 2026: epoxy resin added in a 2022 fix to secure the coils in the key-ON and ECM relays can peel off under heat and humidity. The relays will be returned to the pre-fix part and made scheduled-replacement items; 107 failures were reported. The second covers 103,051 Elf, Nissan Atlas and Mazda Titan trucks built from March 2018 to September 2022, with defects in the vacuum pump and rocker-arm shaft.",
+    "note": "The first case is a prior recall fix (No. 5154) that created a new defect, handled by turning the part into a scheduled-replacement item. Diesel engines lack throttle vacuum, so an engine-driven vacuum pump usually supplies vacuum for the brake booster and similar systems (details of the second defect are not in the excerpt; to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2166044.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-toyota-harrier-next-gen-15t-scoop",
+   "date": "2026-12-14",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "トヨタ「ハリアー」次期型は2027年公開か（スクープ）　新開発1.5Lターボ＋モーターのHEV、全高40mm低いクーペ形状を予想",
+    "summary": "Responseのスクープ班は、次期ハリアーが早ければ2027年に世界初公開、国内発売は2027年後半〜2028年ごろと予想した。予想寸法は全長4,770×全幅1,870×全高1,620mm（現行比+30/+15/−40mm）、ホイールベース2,710〜2,720mm。トヨタが2024年5月に公開した1.5Lターボ（2.5L NA比で体積20%・全高15%減）とモーターのHEVなら、システム出力220〜240ps、WLTC燃費は2WDで23km/L台、E-Fourで22km/L台と見込む。",
+    "note": "220〜240psは約162〜177kW。23km/L≈54.1mpg(US)、22km/L≈51.7mpg(US)（×2.352で換算）。E-Fourは後輪をモーターで駆動する電気式4WDで、2WD比の燃費差（約1km/L）はモーター・減速機の質量と引きずり損失によるものと推測。エンジン全高を15%下げることでボンネットを下げられ、全高40mm低いデザインと整合する。全てスクープ班の予想値。"
+   },
+   "en": {
+    "title": "Scoop: next-generation Toyota Harrier may debut in 2027 with a new 1.5-litre turbo hybrid and a 40 mm lower, coupe-like body",
+    "summary": "Response's scoop team expects the next Harrier to debut as early as 2027, with Japanese sales from late 2027 to around 2028. Forecast dimensions are 4,770 × 1,870 × 1,620 mm (+30/+15/−40 mm versus today) with a 2,710–2,720 mm wheelbase. If it uses the 1.5-litre turbo Toyota showed in May 2024 (20% smaller volume and 15% lower height than the 2.5-litre NA engine) with a motor, the team predicts 220–240 ps and WLTC economy in the 23 km/L range for 2WD and 22 km/L for E-Four.",
+    "note": "220–240 ps is about 162–177 kW. 23 km/L ≈ 54.1 mpg (US) and 22 km/L ≈ 51.7 mpg (US) (multiply by 2.352). E-Four drives the rear axle with an electric motor; the ~1 km/L gap versus 2WD presumably reflects motor/reducer mass and drag losses. A 15% lower engine allows a lower bonnet, consistent with the 40 mm lower body. All figures are scoop forecasts."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/14/420162.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-toyota-yaris-next-gen-i4-hybrid-scoop",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "トヨタ「ヤリス」次期型は2027年以降、HEVを1.5L直3から新開発1.5L直4へ変更か（スクープ）",
+    "summary": "Responseのスクープ班によると、次期ヤリスは2027年以降のフルモデルチェンジで、新開発の1.5L直列4気筒を使うハイブリッドを採用する見込み。現行HEVは1.5L直3「M15A-FXE」（91ps・120Nm）。トヨタ欧州法人は10月28日に、この直4を核とする次世代HEVで燃費15%超改善を目標とすると公表しており、自然吸気版は現行1.5L直3比で体積・全高とも約10%小さい。",
+    "note": "直4は点火間隔がクランク角180°（直3は240°）でトルク変動が小さく、振動・騒音に有利。一方、直4は二次慣性力が釣り合わない（F₂∝m_rec·r·ω²·(r/l)·cos2θ）ため、排気量や回転域によってはバランサーが必要になる。直3は部品点数と摩擦損失で有利。91psは約67kW。採用はスクープ段階で未確定。"
+   },
+   "en": {
+    "title": "Scoop: next-generation Toyota Yaris, due 2027 or later, may switch its hybrid from a 1.5-litre three-cylinder to a new 1.5-litre four-cylinder",
+    "summary": "According to Response's scoop team, the next Yaris, due for a full redesign in 2027 or later, is expected to use a hybrid built around Toyota's new 1.5-litre four-cylinder engine. The current hybrid uses the 1.5-litre three-cylinder M15A-FXE (91 ps, 120 Nm). On 28 October Toyota Europe said its next-generation hybrid based on this engine targets over 15% better fuel economy; the naturally aspirated version is about 10% smaller in volume and height than the current three-cylinder.",
+    "note": "A four-cylinder fires every 180° of crank angle (240° for a three-cylinder), giving smoother torque and less noise and vibration. However, an inline-four has unbalanced second-order inertia forces (F₂ ∝ m_rec·r·ω²·(r/l)·cos2θ), which may need balance shafts depending on displacement and speed range. A three-cylinder wins on part count and friction. 91 ps is about 67 kW. Adoption is still at the scoop stage."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/17/420346.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-hyundai-santa-fe-update-erev-2027",
+   "date": "2026-12-17",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "KR",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "現代自動車、改良型「サンタフェ」を公開　ハイブリッドを改良、2027年に同社初のレンジエクステンダー（EREV）を追加予定",
+    "summary": "現代自動車は改良型サンタフェを公開した。外観の変更でフロントオーバーハングは15mm、リヤは35mm延び、室内は17インチのセンタータッチスクリーンと新インフォテインメント「Pleos Connect」を採用、ハイブリッドシステムも改良した。2027年には現代として初めてのレンジエクステンダー（EREV）仕様を設定する予定で、Electrekの見出しでは航続600マイルとしている。",
+    "note": "EREVはエンジンを発電専用とし、駆動はモーターのみで行うシリーズ方式。エンジンからの駆動電力は P_wheel≈η_gen·η_inv·η_mot·P_eng で、各効率0.95（仮定値）なら約0.86·P_engとなり、高速巡航ではエンジン直結式より不利になりやすい。600マイル（約966km）は総航続（EV+発電）と推測され、内訳は記事抜粋に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Hyundai reveals the updated Santa Fe with an improved hybrid, and plans its first extended-range EV version for 2027",
+    "summary": "Hyundai has revealed the updated Santa Fe. The front overhang grows by 15 mm and the rear by 35 mm, the cabin gets a 17-inch centre touchscreen running the new Pleos Connect infotainment system, and the hybrid system has been upgraded. In 2027 it is due to become the first Hyundai with an extended-range (EREV) powertrain; Electrek's headline cites a 600-mile range.",
+    "note": "An EREV uses the engine only as a generator and drives the wheels with motors (series layout). Power to the wheels is P_wheel ≈ η_gen·η_inv·η_mot·P_eng; with 0.95 for each (assumed) that is about 0.86·P_eng, so it tends to be less efficient than a direct-drive engine at highway speed. The 600 miles (about 966 km) is presumably total range (EV plus generator); the split is not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/16/hyundai-unveils-new-santa-fe-soon-get-600-mile-extended-range-ev/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-us-house-final-cvsa-awaits-trump",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "米下院、中国車締め出しの「Connected Vehicle Security Act of 2026」を405対7で可決　大統領の署名待ち、ソフトは2027年・ハードは2030年までに規制",
+    "summary": "米下院は12月17日、上院修正版の「Connected Vehicle Security Act of 2026」を賛成405・反対7で可決し、法案は大統領の署名待ちとなった。中国車の輸入・販売・製造を15年間禁じるのが柱だが、対象は4か国に関係するソフトウェアとハードウェアにも及ぶ。規制はソフトウェアが2027年、ハードウェアの大半が2030年から適用され、米国で販売する多くの自動車メーカーのコネクテッド部品の調達に影響する。",
+    "note": ""
+   },
+   "en": {
+    "title": "US House passes the Connected Vehicle Security Act of 2026 by 405–7, banning Chinese cars; awaits the president's signature, with software rules from 2027 and most hardware by 2030",
+    "summary": "On 17 December the US House passed the Senate-amended Connected Vehicle Security Act of 2026 by 405 votes to 7, sending it to the president for signature. Its headline is a 15-year ban on importing, selling or manufacturing Chinese vehicles, but it also covers software and hardware tied to four countries. Software rules take effect in 2027 and most hardware rules by 2030, affecting how nearly every automaker selling in the US sources connected components.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-geely-buys-volvo-chengdu-ghent",
+   "date": "2026-12-19",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジーリー、ボルボ・カーズの成都工場を約14.3億元で取得し、ゲント工場の過半数株式も取得へ　3段階で実施",
+    "summary": "ボルボ・カーズは中国・成都工場と、ベルギー・ゲント工場の過半数を親会社ジーリーに売却する。成都工場（電動セダンES90などを生産）の価格は約14.3億元（約2億ユーロ）。取引は3段階で行い、第1段階（設備の移管と代金の第1回支払い）は2027年1〜3月の完了を見込むが、ボルボの臨時株主総会と規制当局の承認が条件。両工場は引き続きボルボ車を生産する。",
+    "note": ""
+   },
+   "en": {
+    "title": "Geely to buy Volvo Cars' Chengdu plant for about 1.43 billion yuan and take a majority stake in the Ghent plant, in three phases",
+    "summary": "Volvo Cars is selling its Chengdu plant in China and a majority of its Ghent plant in Belgium to parent Geely. The price for Chengdu, which builds models including the electric ES90, is about 1.43 billion yuan (around €200 million). The deal runs in three phases, with the first (transfer of tooling and the first payment) expected in Q1 2027, subject to an extraordinary Volvo general meeting and regulatory approvals. Both plants will keep building Volvo cars.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/18/geely-acquires-volvos-chengdu-plant-and-majority-stake-in-ghent-factory/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-gac-toyota-bz3x-recall-parking-assist",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "広汽トヨタ、「bZ3X」5万191台をリコール　駐車支援システムのソフト不具合、主にOTAで無償修正",
+    "summary": "広汽トヨタは中国国家市場監督管理総局（SAMR）への届出に基づき、2026年4月17日〜11月20日に生産したBEV SUV「bZ3X」5万191台をリコールする。駐車支援システムのソフトウェアに不具合があり、主に無償のOTAアップデートで修正する。bZ3Xは2025年3月に発売されたモデル。",
+    "note": ""
+   },
+   "en": {
+    "title": "GAC Toyota recalls 50,191 bZ3X EVs for a parking-assist software defect, mainly fixed by free OTA updates",
+    "summary": "GAC Toyota is recalling 50,191 bZ3X electric SUVs built between 17 April and 20 November 2026, according to a filing with China's State Administration for Market Regulation (SAMR). The parking-assist system has a software defect, which will be fixed mainly through free over-the-air updates. The bZ3X was launched in March 2025.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-japan-local-car-tax-weight-based-2028",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "地方税の自動車税も重量課税へ、2028年10月以降に新車購入のEV・PHEV・FCV・HVが対象　9区分で年2万7,000〜8万7,800円と報道",
+    "summary": "日経などの報道によると、税制大綱で、毎年都道府県に納める自動車税を、2028年10月以降に新車で買うEV・PHEV・FCV・HVについて排気量基準から重量基準に切り替える方針が固まった。1,000kg以下は年2万7,000円、1,000kg超〜1,250kgは3万200円など9区分で、2,750kg超は8万7,800円となる見込み。EVは現在一律2万5,000円で、軽自動車は1万800円に据え置き、ガソリン車も重量課税への移行を2030年度税制改正で結論を出す方向。",
+    "note": ""
+   },
+   "en": {
+    "title": "Japan to switch the annual local car tax to a weight basis for EVs, PHEVs, FCVs and hybrids bought new from October 2028, reportedly ¥27,000–¥87,800 in nine bands",
+    "summary": "According to Nikkei and other reports, Japan's tax reform outline will move the annual prefectural car tax from engine displacement to vehicle weight for EVs, PHEVs, FCVs and hybrids bought new from October 2028. Rates are expected to run in nine bands, from ¥27,000 for 1,000 kg or less and ¥30,200 for 1,000–1,250 kg up to ¥87,800 above 2,750 kg. EVs now pay a flat ¥25,000; kei cars stay at ¥10,800, and a decision on moving petrol cars to weight-based tax is targeted for the FY2030 reform.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/18/420386.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-nio-es9-l3-test-120kmh",
+   "date": "2026-12-15",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "NIO「ES9」、上海と合肥でL3自動運転の公道試験許可を取得　中国の高速道路上限120km/hまで",
+    "summary": "NIOは12月15日、旗艦SUV「ES9」が上海と合肥でL3自動運転の公道試験許可を得たと発表した。悪天候を除く条件で、高速道路と都市高速で最高120km/h（中国の高速道路の法定上限）まで試験でき、自動車線変更やランプの走行も含む。量産車への展開は、中国の法規整備とL3の製品認証取得が前提としている。",
+    "note": ""
+   },
+   "en": {
+    "title": "Nio ES9 wins L3 automated-driving road-test permits in Shanghai and Hefei at up to 120 km/h, China's highway speed limit",
+    "summary": "Nio said on 15 December that its flagship ES9 SUV has received L3 automated-driving road-test permits in Shanghai and Hefei. Tests may run on highways and urban expressways at up to 120 km/h, China's maximum highway speed limit, in non-extreme weather, including automated lane changes and ramp navigation. Rollout to customer cars depends on Chinese regulations and Nio obtaining L3 product approval.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-euro-ncap-renault-twingo-2-stars",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "ADAS",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "Euro NCAP、新型EV・HV 7車種を公表　ルノー新型「トゥインゴ」は運転支援装備を省き2つ星、他6車種は5つ星",
+    "summary": "Euro NCAPは電動・ハイブリッドの新型7車種の評価を公表し、6車種がオプション装備込みを含め最高の5つ星を得た（Audi A2 e-tron、紅旗EHS4、Jaecoo 8、Leapmotor B03など）。ルノー新型トゥインゴはコスト削減のため運転支援装備を絞った結果2つ星で、「Safe Driving」33%、「Crash Avoidance」43%、衝突保護74%（VW ID.Poloは91%）だった。ADACによると、60km/hの側面衝突試験で後席ドアが開いた。",
+    "note": ""
+   },
+   "en": {
+    "title": "Euro NCAP rates seven new EVs and hybrids: Renault's new Twingo gets two stars after cutting driver-assist systems, the other six get five",
+    "summary": "Euro NCAP published ratings for seven new electric and hybrid models; six achieved the top five stars, at least with optional equipment, including the Audi A2 e-tron, Hongqi EHS4, Jaecoo 8 and Leapmotor B03. The new Renault Twingo got two stars after Renault deliberately cut driver-assistance content, scoring 33% in Safe Driving, 43% in Crash Avoidance and 74% in crash protection (the VW ID.Polo scored 91%). ADAC reported that a rear door opened in the 60 km/h side-impact test.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/17/renault-twingo-misses-out-on-stars-in-euro-ncap-crash-test/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-renesas-buys-sharp-kameyama-power-semi",
+   "date": "2026-12-18",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "primary",
+   "ja": {
+    "title": "ルネサス、シャープ亀山第2工場を850億円で取得　300mmウエハー対応のパワー半導体一貫生産拠点に、2027年4月譲渡",
+    "summary": "ルネサス エレクトロニクスは、シャープの亀山第2工場（三重県亀山市、敷地約12万m²・延床約31万m²）の土地・建物・付帯設備を850億円で取得する契約を結んだ。譲渡は2027年4月9日の予定で、300mmウエハーに対応した前工程から後工程までのパワー半導体一貫生産ラインを構築する。背景としてAIデータセンターの電力増に伴うパワー半導体需要の伸びを挙げている。",
+    "note": ""
+   },
+   "en": {
+    "title": "Renesas buys Sharp's Kameyama No. 2 plant for ¥85 billion to build an integrated 300 mm power-semiconductor line, with handover in April 2027",
+    "summary": "Renesas Electronics signed an agreement to acquire the land, buildings and facilities of Sharp's Kameyama No. 2 plant in Mie Prefecture (about 120,000 m² site, 310,000 m² floor area) for ¥85 billion. Handover is planned for 9 April 2027, and Renesas will build an integrated front-end-to-back-end power-semiconductor line for 300 mm wafers. It cites rising power-semiconductor demand driven by AI data-centre power consumption.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/18/420394.html"
     }
    ]
   }
