@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:05:00+09:00",
+  "updated": "2026-12-19T10:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -11822,6 +11822,505 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/"
         }
       ]
+    },
+    {
+      "id": "2026-12-18-gemini-helium",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "モデル",
+        "料金",
+        "エージェント"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "Google、軽量・高速モデル「Gemini Helium」を公開　1か月前のGemini 4 Hydrogenの後継、料金は入力100万トークン1.5ドルで据え置き",
+        "summary": "Googleは日常業務やエージェント向けの軽量モデル「Gemini Helium」を公開し、今後Gemini 4 Hydrogenを置き換える。Artificial Analysisの総合指標は55点でHydrogenより5点高く、最高推論設定ではClaude Opus 5.5と同点ながら1タスク当たり費用は3.80ドル（Opus 5.5は11.99ドル）とされる。料金は入力100万トークン1.5ドル・出力7.5ドル、コンテキストは100万トークンで、Zapierの自動化テストでは正答52%（Hydrogenは44%）。",
+        "note": "仕事での使いどころ：定型の文書処理や、複数の手順・ツール呼び出しを含む自動化を安く回したい場合の候補。標準設定でもHydrogenの最高設定並みの点数を、出力トークン約4割減で出すとされるため、API利用部署のコスト見直し材料になる。注意点：GeminiアプリやGoogle Workspaceでいつ・どのプランで選べるかは記事からは確認できない（要確認）。ベンチマークはGoogleと第三者指標の数値で、自社業務での精度は別途確認が必要。"
+      },
+      "en": {
+        "title": "Google releases Gemini Helium, a fast lightweight model replacing the month-old Gemini 4 Hydrogen, priced unchanged at $1.50 per million input tokens",
+        "summary": "Google released Gemini Helium, a lightweight model for everyday work and agents, which will replace Gemini 4 Hydrogen. It scores 55 on the Artificial Analysis Intelligence Index, five points above Hydrogen; at its highest reasoning setting it ties Claude Opus 5.5 while costing $3.80 per task versus $11.99. Pricing is $1.50 per million input tokens and $7.50 per million output tokens with a 1-million-token context window, and it scored 52% on Zapier's automation benchmark versus Hydrogen's 44%.",
+        "note": "How to use it at work: a candidate for running routine document processing or multi-step, tool-using automation cheaply. Its default setting reportedly matches Hydrogen's top-setting score with about 40% fewer output tokens, which is useful input for teams reviewing API costs. Caveats: the articles do not say when or on which plans it appears in the Gemini app or Google Workspace (needs confirmation). Benchmarks come from Google and third-party indexes; verify accuracy on your own tasks."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-gpt-live-1-2-video",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "モデル",
+        "メール・英語"
+      ],
+      "prio": 1,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、音声モデル「GPT-Live-1.2」を公開　ChatGPTの音声モードで、カメラ映像や画面共有を見ながら同時に聞いて話せるように",
+        "summary": "OpenAIは、ライブ映像を直接扱える音声モデルGPT-Live-1.2を公開し、従来のAdvanced Voice Modeを置き換えた。Plus・Pro・Business・EnterpriseではChatGPT、Codex、Dotsの標準音声モデルとなり、iOS・Androidでカメラ映像と画面共有に対応する。Free・Goには縮小版のGPT-Live-1.2 Quipが入り、英語（英・印・豪・アイルランド）、エジプト方言アラビア語、中国語、スペイン語（スペイン）、トルコ語の15種類の声が追加、APIでも全二重の映像対話が使える。",
+        "note": "仕事での使いどころ：英語の会話練習で、相手の話を遮ったり遮られたりする実際の会議に近い形で練習できる。スマホで装置や画面を映して操作手順を聞く使い方も可能。注意点：カメラや画面共有では、映り込んだ図面・試験車・社内画面がそのまま送信される。社外AIへの映像送信は社内ルールで禁止されていることが多いので必ず確認する。日本語の新しい声が追加されたかは記事に記載がない（要確認）。"
+      },
+      "en": {
+        "title": "OpenAI releases GPT-Live-1.2: ChatGPT voice mode can now listen, talk and watch your camera or shared screen at the same time",
+        "summary": "OpenAI released GPT-Live-1.2, a voice model that natively handles live video, replacing Advanced Voice Mode. It is the default voice model in ChatGPT, Codex and Dots for Plus, Pro, Business and Enterprise users, with live camera video and screen sharing on iOS and Android. Free and Go users get a smaller version, GPT-Live-1.2 Quip; 15 new voices were added in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain) and Turkish, and full-duplex video is available via the API.",
+        "note": "How to use it at work: practice English conversation in a way closer to real meetings, where people interrupt and get interrupted. You can also point your phone at equipment or a screen and ask how to operate it. Caveats: camera and screen sharing send whatever is visible, including drawings, test vehicles or internal screens. Many companies forbid sending video to external AI, so check your rules. The articles do not say whether new Japanese voices were added (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-copilot-gpt-6-3-astra",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "資料作成",
+        "料金",
+        "モデル"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "Microsoft 365のWord・Excel・PowerPointのCopilotで「GPT-6.3 Astra」が選択可能に　利用は従量課金",
+        "summary": "Microsoftは12月17日（米国時間）、OpenAIが11日に発表した最上位モデルGPT-6.3 AstraをMicrosoft Copilotで使えるようにした。対象はWord・Excel・PowerPointのCopilot、エージェント「Copilot Cowork」、エージェント作成ツール「Copilot Studio」で、モデルを選んで使う。GPT-6.3 Astraの利用分は従量課金となる。",
+        "note": "仕事での使いどころ：長い報告書の構成見直しや、Excelでの複雑な集計の指示など、標準モデルで精度が足りなかった作業に限ってAstraを選ぶ使い分けが考えられる。注意点：従量課金のため、部署で使う前に単価・課金の請求先・上限設定を情報システム部門に確認する（記事に単価の記載なし、要確認）。社内テナントで選択肢が出るかどうかも管理者設定次第（要確認）。"
+      },
+      "en": {
+        "title": "GPT-6.3 Astra becomes selectable in Copilot for Word, Excel and PowerPoint in Microsoft 365, billed on a pay-as-you-go basis",
+        "summary": "On December 17 (US time), Microsoft made GPT-6.3 Astra, OpenAI's top model announced on the 11th, available in Microsoft Copilot. Users can select it in Copilot for Word, Excel and PowerPoint, in the Copilot Cowork agent, and in the agent-building tool Copilot Studio. Use of GPT-6.3 Astra is billed pay-as-you-go.",
+        "note": "How to use it at work: you might select Astra only for tasks where the standard model fell short, such as restructuring long reports or giving complex aggregation instructions in Excel. Caveats: because it is pay-as-you-go, confirm unit prices, which budget is charged and any spending caps with IT before your team uses it (the article gives no prices; needs confirmation). Whether the option appears in your tenant also depends on admin settings (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-mistral-5-flash-nano",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "advanced",
+      "tags": [
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Mistral、公開重みモデル「Mistral 5 Flash」「Nano」をプレビュー公開　Nanoは総950億パラメータでGPU1枚で動作",
+        "summary": "仏Mistralは、公開重み（オープンウェイト）の新モデル2種をプレビュー公開した。Flashは総4220億パラメータ（1トークン当たり240億が動作）、Nanoは総950億（同約70億）で、NanoはNVIDIA H100またはH200の1枚で動く。FlashはArtificial Analysisの総合指標で40点と前の主力Large 4より14点高く、中国以外で作られた公開モデルで最高とされるが、OpenAI・Anthropic・Googleの最上位の非公開モデルとの差は大きい。",
+        "note": "仕事での使いどころ：社外にデータを出せない業務で、自社サーバー上でAIを動かす検討をしている部署には、中国製以外の選択肢として比較対象になる。注意点：プレビュー版であり、ライセンス条件（商用利用可否）は記事で確認できない（要確認）。自社運用にはGPUサーバーと運用体制が必要で、一般の会社員がすぐ使うものではない。"
+      },
+      "en": {
+        "title": "Mistral previews open-weight models Mistral 5 Flash and Nano; Nano has 95 billion total parameters and runs on a single GPU",
+        "summary": "France's Mistral released previews of two new open-weight models. Flash has 422 billion total parameters (24 billion active per token) and Nano has 95 billion (about 7 billion active); Nano runs on a single Nvidia H100 or H200. Flash scores 40 on the Artificial Analysis Intelligence Index, 14 points above the previous flagship Large 4, making it reportedly the best open model built outside China, though it still trails the top closed models from OpenAI, Anthropic and Google by a wide margin.",
+        "note": "How to use it at work: for teams considering running AI on their own servers because data cannot leave the company, it is a non-Chinese option to compare. Caveats: it is a preview, and license terms (including commercial use) are not stated in the articles (needs confirmation). Self-hosting requires GPU servers and an operations team; it is not something an ordinary employee can try right away."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-noetra-llm-frontia",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "国産AI「FRONTiaプロジェクト」初の成果、Noetraが大規模言語モデル2種を開発　非商用・国内組織限定で無償提供",
+        "summary": "国内大手が出資するAI企業Noetraは12月18日、経済産業省が6月に始めたFRONTiaプロジェクトの初の成果として、LLM「Noetra-110B」（1100億パラメータ）と「Noetra-226B-A20B」（2260億パラメータ）を発表した。総合ベンチマークでは同じ規模帯のOpenAI「gpt-oss-120b」やAlibaba「Qwen3-235B-A22B-Thinking-2507」を上回ったと同社は説明している。提供は無償だが、非商用かつ国内組織に限られる。",
+        "note": "仕事での使いどころ：国産モデルを社内サーバーで試す研究・評価用途の候補。日本語の社内文書や規格の要約精度を、海外モデルと比べる社内評価に使える可能性がある。注意点：非商用限定のため、製品開発の業務利用に当たるかは法務と確認が必要（要確認）。ベンチマークは開発元の発表値。"
+      },
+      "en": {
+        "title": "Japan's FRONTia project delivers first results: Noetra develops two large language models, offered free for non-commercial use by domestic organizations",
+        "summary": "On December 18, Noetra, an AI company funded by major Japanese firms, announced two LLMs, Noetra-110B (110 billion parameters) and Noetra-226B-A20B (226 billion parameters), as the first results of the FRONTia project launched by the Ministry of Economy, Trade and Industry in June. The company says they beat OpenAI's gpt-oss-120b and Alibaba's Qwen3-235B-A22B-Thinking-2507 on overall benchmark scores in the same size class. They are free, but limited to non-commercial use by organizations in Japan.",
+        "note": "How to use it at work: a candidate for research and evaluation of a domestic model on internal servers, for example comparing its summaries of Japanese internal documents or standards with foreign models. Caveats: because use is non-commercial only, check with legal whether your use counts as product development work (needs confirmation). Benchmarks are the developer's own figures."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-microsoft-pqc-2027",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Microsoft、量子コンピューター対策の暗号への移行期限を2029年から2027年末に前倒し　AIによる暗号攻撃の発見リスクを理由に",
+        "summary": "Microsoftは、重要な製品・サービスを量子耐性のある暗号（耐量子暗号）へ切り替える期限を、当初計画の2029年から2027年末に早めると同社のセキュリティブログで発表した。理由として、AIが現在の暗号の数学的な弱点を突く新しい攻撃方法を見つける恐れが高まったことを挙げている。Post-Quantum Cryptography Allianceにも参加し、詳しい日程は2027年1月下旬に公表するとしている。",
+        "note": "仕事での使いどころ：車載通信やOTA更新、診断の鍵管理など、長期間使う暗号の見直し計画を議論する際の外部動向として使える。注意点：車両の暗号仕様への影響はMicrosoftの発表からは分からず、自社のセキュリティ部門・サプライヤーとの確認が必要（推測を含む）。"
+      },
+      "en": {
+        "title": "Microsoft moves its deadline for quantum-safe encryption forward from 2029 to the end of 2027, citing the risk of AI finding attacks",
+        "summary": "Microsoft said on its security blog that it will switch critical products and services to quantum-safe encryption by the end of 2027, instead of the originally planned 2029. It cited the growing risk that AI could find new attacks on the mathematics behind today's encryption. Microsoft is also joining the Post-Quantum Cryptography Alliance and plans to publish a more detailed timeline in late January 2027.",
+        "note": "How to use it at work: useful as an external trend when discussing plans to review long-lived cryptography, such as in-vehicle communication, OTA updates or diagnostic key management. Caveats: Microsoft's announcement says nothing about vehicle cryptography; impact must be confirmed with your security department and suppliers (partly speculation)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-github-pr-artifacts",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "資料作成"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "GitHub、プルリクエストに画像・図・グラフを添付できる「Pull request artifacts」をパブリックプレビュー公開",
+        "summary": "GitHubは、プルリクエストの内容を理解しやすくするため、画像・図・グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開した。例として、修正前と修正後の画面を2枚並べて比較する表示ができる。記事はPublickeyの12月17日掲載記事をITmedia NEWSが転載したもの。",
+        "note": "仕事での使いどころ：解析スクリプトやツールの変更をレビューに出す際、変更前後のグラフ（応答波形など）を添付して、コードを読まなくても結果の違いが分かるようにできる。AIエージェントが出したプルリクエストの確認にも役立つ。注意点：プレビュー版で、社内のGitHub Enterpriseで使えるかは要確認。添付した画像も公開範囲はリポジトリの設定に従うため、社外公開リポジトリに試験データの図を載せない。"
+      },
+      "en": {
+        "title": "GitHub releases 'Pull request artifacts' in public preview, letting you attach images, diagrams and charts to pull requests",
+        "summary": "GitHub released a public preview of 'Pull request artifacts', a feature for attaching images, diagrams, charts and more to pull requests to make changes easier to understand. For example, before and after screenshots of a UI change can be shown side by side. The article is ITmedia NEWS's republication of a Publickey post from December 17.",
+        "note": "How to use it at work: when submitting changes to analysis scripts or tools for review, attach before/after charts (such as response waveforms) so reviewers can see the effect without reading the code. It also helps when checking pull requests made by AI agents. Caveats: it is a preview; whether it works on your company's GitHub Enterprise needs confirmation. Attachments follow the repository's visibility, so do not post test-data charts in public repositories."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS（Publickey転載）",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-arm-anthropic-mhs-robotics",
+      "date": "2026-12-17",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "advanced",
+      "tags": [
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Arm・Anthropicら、AIエージェントが機器を見つけて操作する共通規格「MHS」をロボット・産業自動化へ拡大　AWS・Infineon・Universal Robotsが試験中",
+        "summary": "Arm、Anthropic、Janelia研究所は、AIエージェントがネットワーク上の異なるメーカーの機器を見つけて制御できるようにする規格「Model Hardware Standard（MHS）」の対象を、ロボットと産業自動化に広げる。特定のAIモデルに依存しない規格で、AWSはエージェント開発キット「Strands Agents」への組み込み、Infineonは自社チップ、Universal Robotsはロボット制御系で採用・試験している。オープンソースで公開予定で、Armは2027年前半に詳細を示すとしている。",
+        "note": "仕事での使いどころ：試験設備や計測器をAIエージェントから操作する自動化を将来検討する場合の、標準化動向として把握しておく価値がある。注意点：現時点では仕様は未公開で、車載ECUや試験ベンチ機器が対象になるかは不明（要確認）。AIが実機を操作する場合の安全設計（非常停止・権限制限）は別途必要。"
+      },
+      "en": {
+        "title": "Arm and Anthropic extend 'MHS', a common standard for AI agents to discover and control devices, to robotics and industrial automation; AWS, Infineon and Universal Robots are testing it",
+        "summary": "Arm, Anthropic and the Janelia Research Campus are expanding the Model Hardware Standard (MHS), which lets AI agents discover and control devices from different manufacturers on a network, to robotics and industrial automation. The standard is model-agnostic; AWS is building it into its Strands Agents toolkit, Infineon is using it for its chips, and Universal Robots for its robot control system. It will be released as open source, with Arm planning to share more details in the first half of 2027.",
+        "note": "How to use it at work: worth tracking as a standardization trend if you may someday let AI agents operate test equipment or measuring instruments. Caveats: the specification is not public yet, and whether it will cover vehicle ECUs or test-bench equipment is unknown (needs confirmation). Safety design for AI operating real hardware (emergency stop, limited permissions) is still needed separately."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-adobe-genai-off-switch",
+      "date": "2026-12-17",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "画像・動画",
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加　2027年1月にIllustrator・InDesignにも拡大",
+        "summary": "Adobeは12月16日（米国時間）、Photoshop 28.1、Lightroom 10.1、Lightroom Classic 16.1に、生成AI機能をまとめて無効にする設定を追加した。環境設定でオフにすると「生成塗りつぶし」などが使えなくなるが、生成AIでない従来機能は使える。2027年1月にIllustratorとInDesign、春にPremiereやAfter Effectsへ広げる計画で、生成AIで作成・編集した画像にはC2PA規格のメタデータを自動で付けている。",
+        "note": "仕事での使いどころ：試験写真や不具合記録の画像など、加工の有無が問題になる資料を扱う部署では、生成AIをオフにして誤操作で画像が書き換わるのを防げる。注意点：会社全体で強制する管理者向け設定があるかは記事から確認できない（要確認）。設定を使うにはアプリの更新が必要。"
+      },
+      "en": {
+        "title": "Adobe adds a setting to turn off all generative AI features in Photoshop and Lightroom, expanding to Illustrator and InDesign in January 2027",
+        "summary": "On December 16 (US time), Adobe added a setting to Photoshop 28.1, Lightroom 10.1 and Lightroom Classic 16.1 that disables generative AI features in one step. Turning it off disables features such as Generative Fill, while non-generative features still work. Adobe plans to extend it to Illustrator and InDesign in January 2027 and to Premiere and After Effects in spring, and it automatically adds C2PA metadata to images created or edited with generative AI.",
+        "note": "How to use it at work: teams handling images where any alteration matters, such as test photos or defect records, can turn generative AI off to avoid accidentally altering images. Caveats: the articles do not say whether there is an admin setting to enforce this company-wide (needs confirmation). You need to update the apps to use the setting."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-memctrl-forget-requests",
+      "date": "2026-12-16",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "仕事で使える"
+      ],
+      "prio": 1,
+      "conf": "report",
+      "ja": {
+        "title": "ChatGPTとClaudeは「忘れて」と頼んだ個人情報を40〜65%のケースで使い続けた　研究者がベンチマーク「MemCtrl」で検証",
+        "summary": "研究者がベンチマークMemCtrlで調べたところ、ChatGPTとClaudeは個人データの削除依頼を40〜65%のケースで守れなかった。ある試験では、ChatGPTは忘れると応じた情報を、新しいチャットでの書類記入の24項目中16項目に使った。原因はモデル自体より、チャットをまたいで記憶を保存・呼び出す仕組みにあるとされる。",
+        "note": "仕事での使いどころ：AIのメモリー（記憶）機能を使っている人は、「忘れて」と言うだけで消えたと考えず、設定画面のメモリー一覧から自分で削除・確認する。注意点：業務で入力した顧客名・車種名などが別の会話に出てくる可能性がある。会社アカウントでメモリー機能を使ってよいか、社内ルールを確認する。試験は研究者によるもので、現行版での結果は異なる可能性がある（要確認）。"
+      },
+      "en": {
+        "title": "ChatGPT and Claude kept using personal details they agreed to forget in 40-65% of cases, researchers find with the MemCtrl benchmark",
+        "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT used information it had agreed to forget in 16 of 24 fields when filling out forms in a new chat. The researchers say the problem lies less in the models than in how chatbots store and retrieve memories across chats.",
+        "note": "How to use it at work: if you use an AI's memory feature, do not assume saying 'forget this' deletes it; check and delete entries yourself in the memory list in settings. Caveats: customer names or vehicle codes you entered at work may resurface in other conversations. Check company rules on using memory with work accounts. The tests were done by researchers and current versions may behave differently (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-gartner-ai-governance-41pct",
+      "date": "2026-12-16",
+      "kind": "weekly",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Gartner調査：業務でAIを使う組織は92%、正式なAIガバナンスの枠組みを整えた組織は41%　最大の障壁は専門人材不足（44%）",
+        "summary": "Gartnerが12月14日に公表した調査で、少なくとも1つの業務でAIを使う組織は92%だったが、正式なAIガバナンスの枠組みを持つ組織は41%だった。最大の障壁は専門人材の不足（44%）で、役割別のAIリテラシー研修がない組織が44%、事業部門にAI管理担当者を置いていない組織が43%あった。AIの財務的価値・総費用・将来費用をまとめて把握している組織は15%にとどまった。",
+        "note": "仕事での使いどころ：部署でのAI利用ルールを整える際、「役割別研修」「部門内の管理担当者」「効果と費用の把握」が他社でも未整備な項目として、自部署の点検リストに使える。注意点：調査対象の国・業種・回答数は記事要約からは確認できない（要確認）。"
+      },
+      "en": {
+        "title": "Gartner survey: 92% of organizations use AI in their work, but only 41% have a formal AI governance framework; the biggest barrier is a lack of specialists (44%)",
+        "summary": "A Gartner survey released on December 14 found that 92% of organizations use AI in at least one business process, but only 41% have a formal AI governance framework. The biggest barrier was a shortage of governance specialists (44%); 44% lack role-based AI literacy training and 43% have no AI steward in business units. Only 15% track AI's financial value, total cost and projected future costs together.",
+        "note": "How to use it at work: when setting AI usage rules for your team, use 'role-based training', 'a steward within the department' and 'tracking benefits and costs' as a checklist, since many companies have not yet covered them. Caveats: the countries, industries and number of respondents are not given in the article summary (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia エンタープライズ",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-mitsubishi-iso42001",
+      "date": "2026-12-18",
+      "kind": "weekly",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "規制",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "三菱電機、グループの「AIエージェント基盤」でAIマネジメントシステムの国際規格ISO/IEC 42001認証を取得　製造業で先行",
+        "summary": "三菱電機は2026年10月、グループのAI活用を支えるAIエージェント基盤について、AIマネジメントシステムの国際規格ISO/IEC 42001の認証を取得した。MONOistは、製造業の中で先行して取得した狙いと、取得時のAI特有の苦労について、推進したAXイノベーションセンターの担当者らに取材している。取材を受けた1人はISO/IEC JTC1 SC 42（AIの標準化を担う国際委員会）の専門委員会幹事も務める。",
+        "note": "仕事での使いどころ：自社でAIエージェントを業務に入れる際、どの規格に沿って管理体制を作るかを議論するときの国内製造業の事例になる。注意点：取得の具体的な狙いや工夫は記事本文の内容で、このダイジェストの元データ（要約）からは詳細を確認できていない（要確認）。"
+      },
+      "en": {
+        "title": "Mitsubishi Electric obtains ISO/IEC 42001 AI management system certification for its group 'AI agent platform', ahead of most manufacturers",
+        "summary": "In October 2026, Mitsubishi Electric obtained ISO/IEC 42001 certification, the international standard for AI management systems, for the AI agent platform supporting AI use across its group. MONOist interviewed members of its AX Innovation Center about why it pursued certification ahead of other manufacturers and the AI-specific difficulties involved. One interviewee also serves as secretary of an expert committee for ISO/IEC JTC1 SC 42, the international committee for AI standardization.",
+        "note": "How to use it at work: a domestic manufacturing example when discussing which standard to follow in building governance for AI agents at your company. Caveats: the specific aims and measures are in the article body, which this digest's source data (summary) did not include (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "MONOist",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tool-fai-design-agent",
+      "date": "2026-12-19",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】CADと要件書から、AIが設計変更とシミュレーションを繰り返して設計案を出す「Φ-DesignAgent」（名古屋大学発FAI）",
+        "summary": "名古屋大学発スタートアップのFAIは12月10日、構造設計向けAIエージェント「Φ-DesignAgent」を発表した。既存のCADデータと要件書を渡すと、AIが形状変更とシミュレーションを繰り返し、要件を満たす複数の設計案を、製法の制約を考慮した編集可能なCADデータとして出し、結果と考察のレポートも作る。公開された鋳造部品の例では、リブの高さなどを変えて質量を1.05kgから0.95kg（約10%減）にし、計算時間は約23分だった。",
+        "note": "仕事での使いどころ：ブラケットやハウジングなど、要件が数値で決まっている部品の軽量化検討で、人が試す前の候補出しに使える可能性がある。注意点：料金・提供形態（クラウドか社内設置か）・対応CADは記事から確認できない（要確認）。CADデータを外部サービスに渡すことになる場合は機密区分の確認が必須。"
+      },
+      "en": {
+        "title": "[Worth a look] Φ-DesignAgent from Nagoya University startup FAI: give it CAD data and a requirements document, and AI iterates design changes and simulations to propose designs",
+        "summary": "On December 10, FAI, a Nagoya University startup, announced Φ-DesignAgent, an AI agent for structural design. Given existing CAD data and a requirements document, it repeatedly modifies geometry and runs simulations, outputs multiple design proposals that meet the requirements as editable CAD data that respects manufacturing-process constraints, and writes a report with results and discussion. In a published cast-part example, changing rib heights and other features cut mass from 1.05 kg to 0.95 kg (about 10%), with about 23 minutes of computation.",
+        "note": "How to use it at work: may help generate candidates before engineers try them, when lightweighting parts with numerically defined requirements such as brackets or housings. Caveats: pricing, deployment (cloud or on-premises) and supported CAD systems are not stated (needs confirmation). If CAD data goes to an external service, check its confidentiality classification first."
+      },
+      "src": [
+        {
+          "name": "MONOist",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-tool-theia-2d-to-3d",
+      "date": "2026-12-19",
+      "kind": "weekly",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "【こんなのもあるよ】紙・PDFの2D図面をAIが読み取り、最短1時間で3Dモデルにする「theia」　丸紅情報システムズがサブスクで販売開始",
+        "summary": "丸紅情報システムズは12月14日、仏Spare Parts 3Dと国内販売代理店契約を結び、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を始めた。専用Webサイトに2D図面をアップロードすると、AIが投影図と寸法を読み取り、最短1時間で3Dモデルを作る。STEP形式のほか、各種パラメトリック3D CADのネイティブ形式でも受け取れる。",
+        "note": "仕事での使いどころ：古い治具・試験設備・補修部品で2D図面しか残っていないものを3D化し、試作や3Dプリントに回す作業の外注・手作業を減らせる可能性がある。注意点：料金は記事で確認できない（要確認）。図面を外部Webサイトにアップロードする方式のため、社外秘図面の扱いは社内ルールと契約条件（データの保存先・二次利用）を必ず確認する。"
+      },
+      "en": {
+        "title": "[Worth a look] 'theia' turns paper or PDF 2D drawings into 3D models in as little as one hour with AI; Marubeni Information Systems starts subscription sales",
+        "summary": "On December 14, Marubeni Information Systems signed a domestic distribution agreement with France's Spare Parts 3D and began selling subscriptions to theia, an AI service that converts drawings into 3D data. You upload a 2D drawing to a dedicated website, the AI reads the projected views and dimensions, and a 3D model is generated in as little as one hour. Output is available in STEP format and in native formats of various parametric 3D CAD systems.",
+        "note": "How to use it at work: could reduce outsourcing or manual modeling when converting old jigs, test equipment or spare parts that only have 2D drawings into 3D for prototyping or 3D printing. Caveats: pricing is not stated (needs confirmation). Because drawings are uploaded to an external website, check company rules and contract terms (where data is stored, secondary use) before using confidential drawings."
+      },
+      "src": [
+        {
+          "name": "MONOist",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-howto-standard-revision-diff",
+      "date": "2026-12-19",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "規制",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】規格・法規の改訂版が出たら、AIに旧版との「新旧対照表」を作らせ、自部署への影響を「要対応・要確認・影響なし」に仕分けさせる",
+        "summary": "ISO・UN規則・社内設計基準などの改訂時は、全文を読み比べる前にAIで差分の当たりを付ける。例文：「添付の旧版と新版の該当章を比べ、『条番号・旧版の要旨・新版の要旨・変更の種類（追加/削除/数値変更/表現のみ）』の新旧対照表を作ってください。次に、シャシー制御（ブレーキ・ステアリング・車両安定制御）の開発業務への影響を『要対応・要確認・影響なし』に分け、理由を1行で書いてください。原文にない内容は推測と明記し、数値は原文のまま引用してください。」",
+        "note": "仕事での使いどころ：対照表の「要対応」「要確認」だけを担当者に割り振れば、改訂対応の初回打ち合わせ資料になる。数値変更の行は必ず原文PDFで条番号から突き合わせる。注意点：AIは条の対応付けを間違えることがある（章番号の振り直しがあると特に）。有料規格の本文を社外AIに入れてよいかは、規格の利用許諾と社内ルールを確認する。"
+      },
+      "en": {
+        "title": "[How-to] When a standard or regulation is revised, have AI build an old-vs-new comparison table and sort the impact on your team into 'action needed', 'check needed' and 'no impact'",
+        "summary": "When ISO standards, UN regulations or internal design rules are revised, use AI to locate the differences before reading both versions in full. Example: 'Compare the attached relevant chapters of the old and new versions and create a comparison table with clause number, old summary, new summary and type of change (added/deleted/value changed/wording only). Then sort the impact on chassis control development (brakes, steering, vehicle stability control) into action needed, check needed and no impact, with a one-line reason. Mark anything not in the original as speculation and quote numbers exactly as written.'",
+        "note": "How to use it at work: assigning only the 'action needed' and 'check needed' rows to owners gives you material for the first revision-response meeting. Always check rows with changed values against the original PDF by clause number. Caveats: AI can mismatch clauses, especially when chapters are renumbered. Check the standard's license and company rules before entering paid standard text into external AI."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-19-howto-holiday-handover",
+      "date": "2026-12-19",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "beginner",
+      "tags": [
+        "仕事で使える",
+        "メール・英語",
+        "資料作成"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】年末年始の休暇前に、AIに「引き継ぎメモ」と英語の不在返信を作らせる：案件ごとに「状況・次の一手・判断が要るときの連絡先」を表にする",
+        "summary": "長期休暇の前は、手元のメモや週報を貼ってAIに引き継ぎ表へ整理させる。例文：「以下は私の担当案件のメモです。案件ごとに『現在の状況・休暇中に起こりうること・その時の対応・判断が必要な場合の連絡先・期限』の表にしてください。メモから読み取れない項目は空欄にして【確認】と書いてください。」続けて「海外サプライヤー向けに、不在期間（12/27〜1/5）、緊急時の代理連絡先、復帰後に回答する旨を書いた英語の自動返信文を、丁寧な版と簡潔な版の2つ作ってください」と頼む。",
+        "note": "仕事での使いどころ：【確認】欄が休暇前に自分で埋めるべき抜けの一覧になる。代理の人に表を見せて「この表だけで対応できない点は？」と聞けば、引き継ぎ漏れを減らせる。注意点：案件メモには取引先名や未公開の日程が含まれやすいので、社外AIに入れる前に伏せ字にするか、社内承認済みのAIを使う。自動返信に代理人の電話番号などを書く場合は本人の了承を取る。"
+      },
+      "en": {
+        "title": "[How-to] Before the year-end holidays, have AI draft a handover memo and an English out-of-office reply: a table per project with status, next step and who to contact for decisions",
+        "summary": "Before a long holiday, paste your notes or weekly reports and have AI organize them into a handover table. Example: 'Below are notes on my projects. For each project, make a table with current status, what may happen during my absence, how to respond, who to contact if a decision is needed, and deadlines. Leave items that cannot be read from the notes blank and mark them [CHECK].' Then ask: 'Write two English auto-replies for overseas suppliers, one polite and one concise, stating my absence (Dec 27 to Jan 5), an emergency contact, and that I will reply after I return.'",
+        "note": "How to use it at work: the [CHECK] cells become your list of gaps to fill before leaving. Show the table to your stand-in and ask 'what can't you handle with this table alone?' to reduce handover gaps. Caveats: project notes often include supplier names or unpublished schedules, so mask them or use a company-approved AI. Get your stand-in's consent before putting their phone number in an auto-reply."
+      },
+      "src": []
+    },
+    {
+      "id": "2026-12-19-howto-outlier-rules",
+      "date": "2026-12-19",
+      "kind": "weekly",
+      "cat": "howto",
+      "level": "intermediate",
+      "tags": [
+        "仕事で使える",
+        "データ分析",
+        "コーディング"
+      ],
+      "prio": 2,
+      "conf": "guide",
+      "ja": {
+        "title": "【使い方特集】試験データの外れ値は、AIに「判定ルール案」と検出スクリプトを作らせ、除外した理由を一覧で残す：消してよい値と消してはいけない値を分ける",
+        "summary": "走行試験のログでは、センサの抜け・飽和・通信途絶と、実際の車両挙動の急変が同じ「とがった値」に見える。AIにはデータそのものより先にルールを相談する。例文：「車両試験のログ（ヨーレート、横加速度、車速、操舵角、100Hz）から外れ値を探します。『センサ異常の疑い』と『実際の挙動の急変』を見分ける判定ルール案を、根拠（物理的な上限、チャンネル間の整合など）と一緒に表で出してください。次にPythonで、該当箇所に印を付けて削除はしないスクリプトと、『時刻・チャンネル・値・該当ルール』の一覧CSVを出す処理を書いてください。」",
+        "note": "仕事での使いどころ：一覧CSVを報告書の付録にすれば、どのデータをなぜ除いたかを後から説明できる。ルールの閾値は担当者が試験条件に合わせて決め、AIの案はたたき台として使う。注意点：AIが提案する閾値は一般論で、試験車や計測系の仕様に合っている保証はない。スクリプトは先に「答えが分かっている模擬データ」で動作確認してから実データに使う。生データを社外AIに渡す場合は社内ルールを確認する。"
+      },
+      "en": {
+        "title": "[How-to] For outliers in test data, have AI propose detection rules and a script, and keep a list of why each value was excluded: separate values you may drop from ones you must not",
+        "summary": "In vehicle test logs, sensor dropouts, saturation and communication loss can look like the same 'spike' as genuine sudden vehicle behavior. Consult AI on the rules before handing over data. Example: 'I want to find outliers in vehicle test logs (yaw rate, lateral acceleration, vehicle speed, steering angle, 100 Hz). Propose rules to distinguish suspected sensor faults from genuine sudden behavior, in a table with the rationale (physical limits, consistency between channels, etc.). Then write a Python script that flags, but does not delete, matching points, and outputs a CSV listing time, channel, value and the rule triggered.'",
+        "note": "How to use it at work: attaching the CSV to the test report lets you explain later which data was excluded and why. The engineer in charge should set thresholds for the actual test conditions, using the AI's proposal as a starting point. Caveats: thresholds proposed by AI are generic and not guaranteed to fit your vehicle or measurement system. Test the script on synthetic data with known answers before using real data. Check company rules before giving raw data to external AI."
+      },
+      "src": []
     }
   ]
 }
