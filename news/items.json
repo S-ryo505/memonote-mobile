@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:50:00+09:00",
+ "updated": "2026-12-21T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -15971,6 +15971,64 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/18/420394.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-jac-maextro-recall-25000-brake-pedal",
+   "date": "2026-12-19",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "シャシー",
+    "品質"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "JAC、ファーウェイ共同開発のMaextro（尊界）2.5万台超をリコール　当局調査でブレーキペダルブラケット破断の主因は設計不良と判断",
+    "summary": "江淮汽車（JAC）は、ファーウェイと共同開発した高級ブランドMaextroの車両2万5000台超をリコールする。中国当局は、MPV「Maextro V800」で起きたブレーキペダルブラケット破断について、主な原因を設計上の欠陥と判断した。対象は販売中の全3車種で、そのうち83.6%を旗艦セダンS800が占める。",
+    "note": "ペダルブラケットは、踏力をブースタ／マスタシリンダへ伝えるレバーの支点を支える部品。レバー比 i_p = L1/L2（L1：支点〜踏面、L2：支点〜プッシュロッド）とすると、プッシュロッド力は F_rod = i_p·F_pedal。力が一直線に近いと近似すると、支点の反力は F_pivot ≈ F_pedal + F_rod = (1+i_p)·F_pedal となる。仮定値 i_p=3.5、緊急制動での踏力 F_pedal=1000 N を入れると、F_pivot は約4.5 kNになる。つまりブラケットには踏力の数倍の荷重がかかり、繰返し急制動では疲労強度の余裕が問題になる。対策の内容（材料、板厚、形状変更など）と、ブレーキバイワイヤ構成かどうかは記事からは不明（要確認）。"
+   },
+   "en": {
+    "title": "JAC recalls more than 25,000 Huawei co-developed Maextro vehicles after regulators find a design flaw behind brake-pedal bracket failures",
+    "summary": "Anhui Jianghuai Automobile (JAC) is recalling more than 25,000 vehicles of Maextro, the luxury brand it developed with Huawei. Chinese regulators concluded that a design defect was the main cause of the brake-pedal bracket failures seen on the Maextro V800 MPV. The recall covers all three Maextro models on sale, and the flagship S800 sedan makes up 83.6% of the total.",
+    "note": "The pedal bracket holds the pivot of the lever that transmits pedal force to the booster/master cylinder. With a pedal ratio i_p = L1/L2 (L1: pivot to pedal pad, L2: pivot to pushrod), the pushrod force is F_rod = i_p·F_pedal. If the forces are roughly collinear, the pivot reaction is F_pivot ≈ F_pedal + F_rod = (1+i_p)·F_pedal. With assumed values i_p = 3.5 and a panic-braking pedal force of 1000 N, F_pivot is about 4.5 kN. So the bracket carries several times the pedal force, and fatigue margin under repeated hard stops becomes the issue. The article does not say what the fix is (material, thickness, geometry) or whether the system is brake-by-wire (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-melco-kyoto-stochastic-remote-driving",
+   "date": "2026-12-21",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "制御",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "三菱電機と京都大学、変動する通信遅延を確率変数として扱う遠隔型自動運転制御を開発　赤穂試験場で実証、Automatica誌に掲載",
+    "summary": "京都大学大学院工学研究科の細江陽平准教授らと三菱電機は、インフラ情報を集めるサーバから無線通信で車両を直接制御する遠隔型自動運転システムを構築し、三菱電機モビリティ姫路工場の赤穂試験場で実証した。無線通信の遅延をランダムに変わる確率変数とみなし、確率制御理論で安定性を保つ制御方法を開発した。論文「Stochastic Remote Control of Autonomous Vehicles under Random Communication Delays」は2026年12月16日にAutomatica誌にオンライン掲載された（DOI：10.1016/j.automatica.2026.113365）。",
+    "note": "一般的な定式化（論文の具体的な手法は要確認・推測）：車両の状態を x_{k+1} = A x_k + B u_k、サーバからの指令を u_k = K x_{k-τ_k} とし、遅延 τ_k をある確率分布（例：マルコフ連鎖）に従う確率変数とする。このとき、すべての遅延値について安定であることを求める最悪ケース設計ではなく、平均二乗安定 E[‖x_k‖²]→0 を条件にゲインKを設計する。最悪遅延に合わせた保守的な低ゲインを避け、遅延の分布を使って追従性能と安定性を両立させる考え方。車両運動制御に当てはめると、横偏差・ヨー角誤差のフィードバックにかかる遅延のばらつきを、ゲインの余裕として明示的に扱うことに相当する。"
+   },
+   "en": {
+    "title": "Mitsubishi Electric and Kyoto University develop remote autonomous-driving control that treats fluctuating communication delay as a random variable, validated at the Ako test course and published in Automatica",
+    "summary": "A team led by Associate Professor Yohei Hosoe of Kyoto University's Graduate School of Engineering and Mitsubishi Electric built a remote autonomous-driving system in which a server that gathers infrastructure data controls the vehicle directly over a wireless link, and validated it at the Ako test course of Mitsubishi Electric Mobility's Himeji Works. They treat wireless communication delay as a randomly varying variable and developed a control method that keeps the vehicle stable using stochastic control theory. The paper, \"Stochastic Remote Control of Autonomous Vehicles under Random Communication Delays\", was published online in Automatica on 16 December 2026 (DOI: 10.1016/j.automatica.2026.113365).",
+    "note": "A typical formulation (the paper's exact method is to be confirmed; this is a guess): vehicle state x_{k+1} = A x_k + B u_k, server command u_k = K x_{k-τ_k}, where the delay τ_k is a random variable with a given distribution (e.g. a Markov chain). Instead of a worst-case design that must be stable for every delay value, the gain K is designed for mean-square stability, E[‖x_k‖²] → 0. This avoids the conservative low gain sized for the worst delay and uses the delay distribution to balance tracking performance and stability. In vehicle-motion control, it amounts to treating the spread of delay in lateral-offset and yaw-error feedback explicitly as part of the gain margin."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/21/420464.html"
     }
    ]
   }
