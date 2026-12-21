@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:05:00+09:00",
+  "updated": "2026-12-21T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -12321,6 +12321,98 @@
         "note": "How to use it at work: attaching the CSV to the test report lets you explain later which data was excluded and why. The engineer in charge should set thresholds for the actual test conditions, using the AI's proposal as a starting point. Caveats: thresholds proposed by AI are generic and not guaranteed to fit your vehicle or measurement system. Test the script on synthetic data with known answers before using real data. Check company rules before giving raw data to external AI."
       },
       "src": []
+    },
+    {
+      "id": "2026-12-19-anthropic-pretraining-research-limit",
+      "date": "2026-12-19",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Anthropic、次期Claude OpusからLLMの事前学習に関する研究依頼をブロックへ　公開モデルのAI研究能力はOpus 5.5水準に抑える方針、自社の研究用モデルは対象外",
+        "summary": "Anthropicは12月18日（米国時間）、Claudeを使ったAI研究への安全対策を広げると発表した。次期Claude Opusから大規模言語モデルの事前学習に関する依頼をブロックし、11月のClaude Fable 5.2から始めた「学習段階でAI研究開発能力の伸びを抑える措置」を今後の公開モデルにも適用して、この能力がClaude Opus 5.5を大きく超えないようにする。一般的な推論やコーディング能力は引き続き向上させるとし、社内研究用モデルは制限の対象外のため、業界関係者や米政府側から反競争的だとの批判が出ている。",
+        "note": "仕事での使いどころ：設計・解析・資料作成・一般的なコーディングでの使い方は、記事の範囲では対象外。自社でLLMの学習や改良を研究している部署は、次期Opusで依頼が断られる可能性があるため、代替手段（他社モデルやオープンモデル）の検討が要る。注意点：ブロック対象の具体的な範囲（ファインチューニングや蒸留を含むか）は記事に記載がない（要確認）。同社は6月の安全対策で、ユーザーに知らせずに応答能力を下げていたことを認めており、業務で使う場合は回答品質の変化を定期的に確かめるのが安全。"
+      },
+      "en": {
+        "title": "Anthropic to block LLM pretraining research requests starting with the next Claude Opus, capping public models' AI-research ability near Opus 5.5; its own research models are exempt",
+        "summary": "On December 18 (US time), Anthropic announced expanded safeguards on using Claude for AI research. Starting with the next Claude Opus, it will block requests about pretraining large language models, and it will extend to future public models the training-time measure, begun with Claude Fable 5.2 in November, that slows gains in AI R&D ability, so that this ability does not go far beyond Claude Opus 5.5. General reasoning and coding will keep improving, but because internal research models are exempt, industry figures and people on the US government side have criticized the move as anticompetitive.",
+        "note": "How to use it at work: based on the articles, everyday use for design, analysis, documents and general coding is not affected. Teams that research training or improving LLMs may see requests refused by the next Opus, so they should look at alternatives such as other vendors' or open models. Caveats: the articles do not say exactly what is blocked, for example whether fine-tuning or distillation is included (needs confirmation). Anthropic also admitted that safeguards introduced in June lowered Claude's answers without telling users, so if you rely on it for work, it is safer to check answer quality regularly."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-skydive-windows-plus-trial",
+      "date": "2026-12-19",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "エージェント",
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "OpenAIの音声PC操作「Skydive」がWindows版ChatGPTデスクトップアプリに対応　1月2日まではPlus・Business Standardでも週1時間無料で試せる",
+        "summary": "OpenAIは、12月14日にmacOS向けに出した音声・文字の指示でPCを操作する「Skydive」を、Windows版ChatGPTデスクトップアプリでも使えるようにした。当初の対象はPro（月100ドルから）とBusiness Premiumだったが、1月2日まではPlus（月20ドル）とBusiness Standardの利用者も週1時間まで無料で試せる。",
+        "note": "仕事での使いどころ：社内PCがWindowsの職場でも、Excelへの転記やフォーム入力など繰り返しの画面操作を声で任せられるかを、年末年始の期間限定で低コストに試せる。注意点：Skydiveは画面と音声を記録して送るため、図面・社外秘の画面が映った状態で使わない。社内PCへのアプリ導入と画面送信は情報システム部門のルールを必ず確認する。日本の利用者がこの無料試用の対象かは記事に記載がない（要確認）。"
+      },
+      "en": {
+        "title": "OpenAI's voice-driven computer control \"Skydive\" comes to the ChatGPT desktop app for Windows; Plus and Business Standard users can try it free for one hour a week until January 2",
+        "summary": "OpenAI made Skydive, which operates a computer from spoken or typed instructions and launched for macOS on December 14, available in the ChatGPT desktop app for Windows. It originally covered Pro (from $100 a month) and Business Premium, but until January 2, ChatGPT Plus ($20 a month) and Business Standard subscribers can try it free for up to one hour per week.",
+        "note": "How to use it at work: offices running Windows can now cheaply test, for a limited time over the holidays, whether repetitive screen work such as copying data into Excel or filling in forms can be handed off by voice. Caveats: Skydive records and sends your screen and audio, so do not use it with drawings or confidential screens visible. Always check your IT department's rules on installing apps and sending screen content. The article does not say whether users in Japan are eligible for the free trial (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-us-senate-chip-export-bill",
+      "date": "2026-12-21",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "規制"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "米上院、AI半導体の新たな輸出規制法案を可決　中国・イランへの最先端AIチップと製造装置の販売を禁止し、企業にチップの所在追跡を義務付け",
+        "summary": "米上院は、最も高性能なAIチップを中国やイランなど米国の敵対国へ輸出することを禁じる法案を可決した。法案には、これらの国の企業への半導体製造装置の販売禁止と、企業に先端チップの所在を追跡させる義務も含まれる。下院は米国時間の月曜日にも審議する可能性があり、まだ成立はしていない。",
+        "note": "仕事での使いどころ：中国拠点でAI開発用のGPUサーバーを調達・運用している場合や、中国向け製品に先端AIチップを載せる計画がある場合は、調達計画への影響を法務・輸出管理部門と早めに確認する材料になる。注意点：下院での可決と大統領の署名が必要で、内容が変わる可能性がある。「最も高性能なチップ」の具体的な性能基準や、日本企業の海外拠点・クラウド利用への適用範囲は記事に記載がない（要確認）。"
+      },
+      "en": {
+        "title": "US Senate passes new AI chip export control bill: bans sales of top AI chips and chipmaking equipment to China and Iran, and requires companies to track chip locations",
+        "summary": "The US Senate passed a bill that would block exports of the most powerful AI chips to US adversaries such as China and Iran. The bill would also block sales of chipmaking equipment to companies in those countries and require businesses to track the locations of their advanced chips. The House could take it up as early as Monday (US time); it is not yet law.",
+        "note": "How to use it at work: if you procure or run GPU servers for AI development at sites in China, or plan to put advanced AI chips in products for China, use this as a prompt to check the impact on procurement with your legal and export control teams early. Caveats: it still needs House passage and the President's signature, and the content may change. The articles do not say what performance threshold defines the most powerful chips, or how it applies to Japanese companies' overseas sites or cloud use (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
     }
   ]
 }
