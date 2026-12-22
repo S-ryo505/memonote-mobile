@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:00:00+09:00",
+ "updated": "2026-12-22T09:10:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -16029,6 +16029,65 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/21/420464.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-council-co2-2035-vote-delayed-2027",
+   "date": "2026-12-21",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "PT",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "EU加盟国、乗用車・小型商用車CO2規制の緩和（2035年エンジン車実質禁止の見直し）の採決を2027年に先送り",
+    "summary": "EU理事会（加盟国）は、乗用車と小型商用車のCO2削減目標を変更する案の採決を延期し、2035年以降のエンジン新車の実質禁止を解除するかどうかの決定は2027年に持ち越しとなった。議長国アイルランドはクリスマス前の妥協案採決を目指しており、欧州議会は前週にすでに目標の緩和を可決していた。変更案は欧州委員会が2025年12月に「Auto Package」の一部として示したもので、「Made in Europe」規定を含む産業加速法（Industrial Accelerator Act）も未決着のまま。",
+    "note": "フリートCO2規制の基本形：メーカー平均排出量 E_fleet = Σ(n_i·e_i)/Σn_i を目標値 E_target と比べ、超過量と登録台数に比例した罰金が科される。2035年目標が「2021年比100%減」なら E_target=0 となり、e_i>0 のエンジン車は1台でも超過の原因になるため実質禁止と呼ばれる。90〜95%減に緩和されれば E_target>0 となり、BEV（e_i=0）との台数比でエンジン車・HEV・PHEVを一定割合残せる。最終的な目標値は理事会と議会の合意次第で要確認。"
+   },
+   "en": {
+    "title": "EU member states push the vote on relaxing car and van CO2 rules — and on reversing the de facto 2035 combustion-engine ban — into 2027",
+    "summary": "The EU Council (member states) postponed its vote on amending CO2 targets for new passenger cars and light commercial vehicles, so the decision on lifting the de facto ban on new combustion-engine vehicles from 2035 slips into 2027. The Irish Council Presidency had aimed to vote on a negotiated compromise before Christmas, and the European Parliament had already approved the relaxation the week before. The amendment was proposed by the European Commission in December 2025 as part of its Auto Package, and the Industrial Accelerator Act with its 'Made in Europe' rules also remains unresolved.",
+    "note": "Basic structure of fleet CO2 rules: a maker's average emissions E_fleet = Σ(n_i·e_i)/Σn_i are compared with a target E_target, and any excess triggers a penalty proportional to the excess and the number of registrations. A 2035 target of '100% cut vs 2021' means E_target = 0, so any combustion car with e_i > 0 adds to the excess — hence 'de facto ban'. Relaxing it to a 90–95% cut makes E_target > 0, allowing a share of ICE, HEV and PHEV sales balanced against BEVs (e_i = 0). The final target depends on the Council–Parliament agreement (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/21/eu-states-postpone-decision-on-reversing-combustion-engine-ban-until-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-suzuki-spacia-base-2nd-gen-turbo-mhev",
+   "date": "2026-12-21",
+   "kind": "flash",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "スズキ、軽商用バン「スペーシア ベース」を全面改良して発売　ターボ＋マイルドハイブリッド搭載、2人乗りに変更",
+    "summary": "スズキは2026年12月21日、2022年8月登場の「スペーシア ベース」をフルモデルチェンジして発売した。価格は2WDが197万5600円、4WDが210万6500円で、ターボエンジンとマイルドハイブリッドを搭載し、初代の課題だった加速性能や荷室容量、運転支援機能を改良した。乗車定員は4人から2人に減らして荷室を広げ、スペーシアシリーズはスズキの軽自動車で初めてバイオエタノール10%混合のE10ガソリンに対応する。",
+    "note": "マイルドハイブリッドの駆動力の考え方（一般式、本車の諸元は要確認）：ISG（モーター機能付き発電機）はベルトでクランクに接続され、車輪駆動力は F_x ≈ (T_e + r_b·T_isg)·i_g·i_f·η / r_w（T_e：エンジントルク、T_isg：ISGトルク、r_b：プーリー比、i_g・i_f：変速比・最終減速比、η：伝達効率、r_w：タイヤ有効半径）。ターボの過給遅れが出る発進〜低回転域で T_isg を足すことで、重い商用車仕様でも加速の立ち上がりを補える。E10対応は、燃料のエタノール比率が上がると燃料中の酸素分だけ理論空燃比が小さくなるため、噴射量補正と材料の耐アルコール性の確認が必要になる。"
+   },
+   "en": {
+    "title": "Suzuki launches the fully redesigned Spacia Base kei commercial van with a turbo and mild hybrid, now a two-seater",
+    "summary": "On December 21, 2026, Suzuki launched a full redesign of the Spacia Base, first introduced in August 2022. It is priced at ¥1,975,600 for 2WD and ¥2,106,500 for 4WD, gets a turbocharged engine with a mild-hybrid system, and improves acceleration, cargo space and driver-assistance features — the weak points of the first generation. Seating drops from four to two to enlarge the cargo area, and the Spacia series becomes Suzuki's first kei cars compatible with E10 gasoline containing 10% bioethanol.",
+    "note": "How mild-hybrid drive force works (general formula; this model's specs need confirmation): the ISG (integrated starter-generator) is belt-coupled to the crankshaft, so wheel force is roughly F_x ≈ (T_e + r_b·T_isg)·i_g·i_f·η / r_w (T_e: engine torque, T_isg: ISG torque, r_b: pulley ratio, i_g, i_f: gear and final-drive ratios, η: driveline efficiency, r_w: effective tire radius). Adding T_isg at launch and low rpm, where turbo lag appears, helps the response of a heavier commercial-spec body. For E10, higher ethanol content lowers the stoichiometric air-fuel ratio because the fuel carries oxygen, so injection quantity correction and alcohol resistance of fuel-system materials must be checked."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
     }
    ]
   }
