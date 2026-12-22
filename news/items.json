@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:10:00+09:00",
+ "updated": "2026-12-23T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -16088,6 +16088,94 @@
     {
      "name": "Car Watch",
      "url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-daihatsu-e-smart-hybrid-kei-series",
+   "date": "2026-12-22",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "制御"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "ダイハツ、軽自動車用シリーズハイブリッド「e-SMART HYBRID」第2世代の技術概要を公表　2027年春ごろの新モデルに搭載",
+    "summary": "ダイハツは2026年12月22日、2021年に「ロッキー」で採用した第1世代を軽自動車向けに作り直した第2世代シリーズ式ハイブリッドの概要を公表し、2027年春ごろ発売予定の新モデルに載せるとした。PCUとトランスアクスルを一体化してトランスアクスルを第1世代比で前後長71mm・高さ24mm・質量19kg縮小し、磁石をV字配置した走行用モーターは体積を約45%減らした。発電専用に最適化した現行660ccエンジンとの組み合わせで、従来のガソリン車比20〜30%の燃費向上をうたう。",
+    "note": "シリーズ式の動力の流れ：車輪側は常にモーター駆動で F_x = T_m·i/(r_w)·η_d（T_m：モータートルク、i：減速比、r_w：タイヤ有効半径）。エンジンは車輪と機械的につながらないため、発電要求電力 P_gen = P_drive/η_e + P_aux − P_batt を満たす範囲で、BSFC（正味燃料消費率）が最小となる回転数・トルク点付近に運転点を置ける。燃費改善の主因はこの運転点自由度だが、高速巡航では エンジン→発電機→インバータ→モーター の電気変換損失（各段の効率の積 η_g·η_inv·η_m、例として0.95×0.97×0.95≈0.88は仮定値）が機械直結より不利になる。発表文の「低・中速走行に適する」はこの特性と整合する。V字磁石配置はリラクタンストルクを使い、弱め界磁時の高回転出力を確保する一般的手法（本機の詳細は要確認）。"
+   },
+   "en": {
+    "title": "Daihatsu details its second-generation e-SMART HYBRID series hybrid for kei cars, due in a new model around spring 2027",
+    "summary": "On December 22, 2026, Daihatsu outlined a second-generation series hybrid, reworked for kei cars from the first-generation system it introduced in the Rocky in 2021, and said it will go into a new model planned for around spring 2027. Integrating the PCU with the transaxle shrinks the transaxle by 71 mm in length, 24 mm in height and 19 kg in mass versus the first generation, and the traction motor, with V-shaped magnets, is about 45% smaller in volume. Paired with the current 660 cc engine optimized purely for generating power, Daihatsu claims 20–30% better fuel economy than its conventional gasoline cars.",
+    "note": "Power flow in a series hybrid: the wheels are always driven by the motor, F_x = T_m·i·η_d / r_w (T_m: motor torque, i: reduction ratio, r_w: effective tire radius). Because the engine has no mechanical link to the wheels, it can run near its minimum-BSFC speed/torque point while supplying P_gen = P_drive/η_e + P_aux − P_batt. That freedom is the main source of the fuel saving, but at highway cruise the engine→generator→inverter→motor chain (product of stage efficiencies η_g·η_inv·η_m, e.g. 0.95×0.97×0.95≈0.88 — assumed values) loses out to a direct mechanical drive, consistent with Daihatsu's statement that the system suits low and medium speeds. V-shaped magnets are a common way to use reluctance torque and keep output at high speed under field weakening (details for this motor need confirmation)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2166782.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-eu-uk-ev-tariff-pause-2029",
+   "date": "2026-12-22",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "電池",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "EUと英国、2027年1月から予定されていたEV相互関税10%の回避で合意　電池の原産地規則を2029年末まで柔軟運用",
+    "summary": "EUと英国は、Brexit合意で2027年1月1日に厳格化される予定だった原産地規則により発生するはずだったEVの相互関税10%を回避することで合意した。2029年末までは、条件を満たす電池を実際の搭載車両に関係なく輸出車両へ按分して割り当てることが認められる。2026年のサプライヤー申告に基づく原産地証明も2028年末まで有効とされ、提案より1年長い。",
+    "note": "按分方式の意味（推測を含む）：従来は車両1台ごとに電池の原産地比率を判定するが、按分では メーカー単位で Σ(域内適合電池数) ≥ Σ(輸出車両数) を満たせば、輸出車両に適合電池を割り当てたとみなせる、という総量管理に近い運用と読める。正確な算定ルールは協定文書で要確認。"
+   },
+   "en": {
+    "title": "EU and UK agree to avoid the 10% mutual EV tariff due in January 2027, with flexible battery rules of origin until end-2029",
+    "summary": "The EU and the UK agreed to avoid the 10% mutual tariff on EVs that would have been triggered when stricter Brexit rules of origin took effect on January 1, 2027. Until the end of 2029, manufacturers may allocate qualifying batteries to exported vehicles on a pro rata basis, regardless of which batteries are actually fitted. Proofs of origin based on 2026 supplier declarations will also be accepted until the end of 2028, a year longer than proposed.",
+    "note": "What pro-rata allocation means (partly inferred): instead of judging battery origin vehicle by vehicle, it appears to work like volume accounting — if a manufacturer's count of qualifying batteries covers its exported vehicles, those exports are treated as using qualifying batteries. The exact calculation rules need confirmation in the agreement text."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/22/uk-eu-to-pause-new-ev-export-tariffs/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-eu-approves-toyota-cellcentric",
+   "date": "2026-12-22",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "欧州委員会、トヨタの燃料電池合弁Cellcentric参画を無条件承認　Daimler Truck・Volvoと各1/3出資に",
+    "summary": "欧州委員会は、Daimler TruckとVolvoグループが2021年に設立した大型商用車向け燃料電池システムの合弁会社Cellcentricへのトヨタの参画を、条件を付けずに承認した。今後は3社が各3分の1を保有し、取引完了は2026年末〜2027年初めの見込み。届け出は2026年11月16日で、審査ではトヨタとCellcentricの研究開発の重複が将来の競争に与える影響が確認された。なおDaimler Truckは燃料電池トラックの量産開始を2030年代に延期している。",
+    "note": "燃料電池システムの出力の基本式：P_stack = N_cell·V_cell·I、V_cell = E_rev − η_act − η_ohm − η_conc（可逆電圧から活性化・抵抗・濃度過電圧を差し引いた値）。水素の低位発熱量基準の効率は η ≈ V_cell/1.25 V 程度で、大型トラックの連続高負荷では電流密度を上げるほど過電圧が増えて効率と発熱が悪化するため、冷却能力とセル枚数の設計が乗用車用より厳しい（一般論、本件の仕様は記事に記載なし）。"
+   },
+   "en": {
+    "title": "European Commission clears Toyota's entry into fuel-cell JV Cellcentric without conditions; Daimler Truck, Volvo and Toyota to hold one-third each",
+    "summary": "The European Commission approved, without conditions, Toyota's entry into Cellcentric, the joint venture founded in 2021 by Daimler Truck and the Volvo Group to develop and build fuel-cell systems for heavy commercial vehicles. The three partners will each own one-third, with completion expected at the end of 2026 or early 2027. The deal was notified on November 16, 2026, and the review examined whether overlapping R&D between Toyota and Cellcentric could affect future competition. Daimler Truck has pushed series production of its fuel-cell trucks into the 2030s.",
+    "note": "Basic fuel-cell system output: P_stack = N_cell·V_cell·I, with V_cell = E_rev − η_act − η_ohm − η_conc (reversible voltage minus activation, ohmic and concentration overpotentials). Efficiency on a hydrogen LHV basis is roughly η ≈ V_cell/1.25 V; under the sustained high loads of heavy trucks, higher current density raises overpotentials, cutting efficiency and adding heat, so cooling capacity and cell count are harder to design than for passenger cars (general background; the article gives no specifications)."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/"
     }
    ]
   }
