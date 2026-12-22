@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:05:00+09:00",
+  "updated": "2026-12-22T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -12411,6 +12411,134 @@
         {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-claude-opus-sonnet-5-6",
+      "date": "2026-12-22",
+      "kind": "flash",
+      "cat": "model",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "モデル",
+        "コーディング",
+        "資料作成",
+        "料金"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を公開　API価格は前世代と同じ、無料プランの標準はSonnet 5.6に",
+        "summary": "Anthropicは12月21日（米国時間）にOpus 5.6とSonnet 5.6を公開した。100万トークン当たりの料金はOpus 5.6が入力4ドル・出力20ドル、Sonnet 5.6が入力2ドル・出力10ドルで前世代から据え置き。Sonnet 5.6は540ページの文書に仕込んだ誤りの94％を検出し（Sonnet 5.5は65％）、コーディング指標FrontierCode 2.0ではOpus 5.6が57.6％だった一方、業務自動化指標AutomationBench 1.5ではGemini 4 Neonの71.0％に対しOpus 5.6は63.0％にとどまった。",
+        "note": "仕事での使いどころ：仕様書・規格書など長い文書の誤記・矛盾チェック、図表の読み取り、コード生成で前世代より改善が見込める。料金が同じなので、API利用中なら切り替えて同じ課題で比較するのが手早い。注意点：数値はAnthropic発表・報道ベースで、社内文書での精度は要確認。年末年始に有料プランの利用枠が実質2倍になると報じられているが、対象期間・条件は要確認。"
+      },
+      "en": {
+        "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6: API prices unchanged, Sonnet 5.6 becomes the free-plan default",
+        "summary": "Anthropic released Opus 5.6 and Sonnet 5.6 on December 21 (US time). Per million tokens, Opus 5.6 costs $4 input / $20 output and Sonnet 5.6 costs $2 input / $10 output, the same as the previous generation. Sonnet 5.6 caught 94% of errors planted in a 540-page document set (Sonnet 5.5: 65%); Opus 5.6 scored 57.6% on the FrontierCode 2.0 coding benchmark, but 63.0% on the AutomationBench 1.5 business-automation benchmark versus 71.0% for Gemini 4 Neon.",
+        "note": "How to use it at work: expect improvements in checking long documents such as specs and standards for errors and contradictions, reading charts, and generating code. Since the price is the same, API users can simply switch and compare on the same tasks. Caveats: the figures come from Anthropic and press reports; accuracy on your own documents needs confirmation. Reports say paid-plan usage limits are effectively doubled over the year-end holidays, but the exact period and conditions need confirmation."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-notta-outage-attack",
+      "date": "2026-12-22",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "会議"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "AI文字起こし「Notta」、外部からの攻撃検知で12月20日から停止　再開の見通し立たず",
+        "summary": "AI文字起こしサービス「Notta」を運営するNotta（東京都千代田区）は12月21日、20日から続くサービス停止の理由を、同社システムへの外部からの攻撃を検知したためと発表した。20日にはWeb版にアクセスできない不具合として告知されていた。22日以降の再開時期は未定。",
+        "note": "仕事での使いどころ：Nottaで会議を録音・文字起こししている部署は、年末の会議記録を別手段（Teams/Zoomの標準文字起こし等）に切り替える判断材料になる。注意点：情報漏えいの有無・範囲は記事に記載がなく要確認。社内情報をアップロードしていた場合は、情報システム部門に利用状況を報告し、続報（漏えいの有無、パスワード変更の要否）を確認すること。"
+      },
+      "en": {
+        "title": "AI transcription service Notta down since December 20 after detecting an external attack; no restart date yet",
+        "summary": "Notta Inc. (Chiyoda, Tokyo), which runs the AI transcription service Notta, announced on December 21 that the outage that began on the 20th was due to an external attack detected on its systems. On the 20th it had only reported that the web version could not be accessed. There is no timeline for restoring service from the 22nd onward.",
+        "note": "How to use it at work: teams that record and transcribe meetings with Notta should consider switching to another method (such as built-in Teams/Zoom transcription) for year-end meetings. Caveats: the article does not say whether any data was leaked or how much (needs confirmation). If you uploaded internal information, report your usage to IT and watch for follow-up notices on leaks and whether passwords need changing."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-openai-gpt-ada-voyager",
+      "date": "2026-12-22",
+      "kind": "flash",
+      "cat": "model",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "エージェント",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、未公開モデル「GPT-Ada」を限定パートナー向け「Voyager」プログラムで提供　一般公開はせず",
+        "summary": "OpenAIは開発中モデルを選ばれたパートナーに先行提供する「Voyager」プログラムを始め、第1弾として「GPT-Ada」を対象にした。OpenAIによると、GPT-Adaは自社推論チップ「Jalapeño」の最適化を行い、同じリクエスト量に必要なハードウェア費用を1億ドルから2800万ドルに下げられる可能性を示したという（AgentX 1.0での測定）。AI開発の加速とサイバーセキュリティ上のリスクを理由に、当面は提供先を絞る。",
+        "note": "仕事での使いどころ：現時点で一般企業が使えるモデルではないため、直近の業務への影響はない。最上位モデルを一部企業に限定提供する流れ（Anthropicの同様の動きも報道）が続くと、汎用プランで使えるモデルとの性能差が広がる可能性がある（推測）。注意点：性能・費用削減の数値はOpenAIの発表ベースで、第三者検証は一部のみ。参加条件・料金は記事に記載なし。"
+      },
+      "en": {
+        "title": "OpenAI offers unreleased model GPT-Ada only to select partners through its new Voyager program",
+        "summary": "OpenAI launched Voyager, a program that gives select partners early access to models still in development, starting with GPT-Ada. According to OpenAI, GPT-Ada optimized its in-house inference chip Jalapeño and showed it could cut the hardware cost for the same volume of requests from $100 million to $28 million (measured on AgentX 1.0). OpenAI is limiting access for now, citing faster AI development and significant cybersecurity risks.",
+        "note": "How to use it at work: this is not a model ordinary companies can use yet, so there is no immediate impact on daily work. If top models keep being offered only to a few companies (similar moves by Anthropic have also been reported), the gap with models available on general plans may widen (speculation). Caveats: the performance and cost figures are from OpenAI, with only partial third-party validation. Participation terms and pricing are not given in the articles."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/voyager"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-ny-training-data-disclosure",
+      "date": "2026-12-22",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "規制",
+        "画像・動画"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "米ニューヨーク州、生成AIの学習データ概要の公開とAI生成コンテンツへのメタデータ埋め込みを義務化",
+        "summary": "ニューヨーク州のホークル知事は2本のAI法案に署名した（12月20日発表）。1本（A6578B/S6955A）は生成AIモデルの開発者に学習に使ったデータの情報をオンラインで公開させるもの、もう1本（S6954B/A6540E）はAIで生成・編集したコンテンツに出所を示すメタデータを埋め込むよう提供者に求めるもの。",
+        "note": "仕事での使いどころ：生成AIで作った画像・動画を米国向けの広告や製品資料に使う場合、利用ツールがメタデータ（来歴情報）を付けるか、社内の加工工程で消えていないかを確認する材料になる。注意点：施行日、対象となる事業者の規模、罰則、州外企業への適用範囲は記事に記載がなく要確認。概要の公開だけで特定作品の利用を証明できるかは不明とされている。"
+      },
+      "en": {
+        "title": "New York State requires generative AI developers to publish training data summaries and to embed metadata in AI-generated content",
+        "summary": "New York Gov. Kathy Hochul signed two AI bills into law (announced December 20). One (A6578B/S6955A) requires developers of generative AI models to publish information online about the data used for training; the other (S6954B/A6540E) requires providers to embed metadata identifying the origin of content generated or edited with AI.",
+        "note": "How to use it at work: if you use AI-generated images or videos in ads or product materials for the US, check whether your tools attach provenance metadata and whether your internal editing steps strip it. Caveats: the effective dates, which companies are covered, penalties, and how it applies to out-of-state companies are not in the article (needs confirmation). It is also unclear whether a summary alone will help creators prove that specific works were used."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
         }
       ]
     }
