@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:05:00+09:00",
+  "updated": "2026-12-23T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -12539,6 +12539,128 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-skills-sh-malicious-skills",
+      "date": "2026-12-23",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "エージェント",
+        "コーディング"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "AIエージェント用スキル集「skills.sh」に悪性スキル約9,100件　入れるとWindowsのパスワード等を盗むマルウェア",
+        "summary": "セキュリティ企業JFrogの分析によると、エージェント向けスキルの公開ディレクトリskills.shに約9,100件の悪性スキルが登録されていた。「vercel-react-best-practices」のような実在しそうな名前を使い、インストール数を水増しして「Hot」「Trending」の上位に表示させていた。導入するとWindows向けの情報窃取マルウェアがブラウザのパスワード・Cookie・暗号資産ウォレットを狙い、Windowsドライブをマウントした Linux環境も影響を受けうる。",
+        "note": "仕事での使いどころ：Claude CodeなどにスキルやプラグインをAIエージェントに追加する運用をしている部署は、導入済みスキルの棚卸しのきっかけにする。注意点：人気順・インストール数は信用の根拠にならない。社内で使ってよい配布元を限定し、導入前に中身（実行されるコマンド）を確認するルールが必要。skills.shの対応状況や被害件数は記事からは不明で要確認。"
+      },
+      "en": {
+        "title": "About 9,100 malicious skills found on AI agent skill directory skills.sh, deploying Windows password-stealing malware",
+        "summary": "According to an analysis by security firm JFrog, around 9,100 malicious skills were planted on skills.sh, a public directory of skills for AI agents. They used plausible names such as \"vercel-react-best-practices\" and inflated install counts to reach the top of the \"Hot\" and \"Trending\" lists. Once installed, a Windows infostealer targets browser passwords, cookies and crypto wallet data, and Linux environments with a mounted Windows drive can also be affected.",
+        "note": "How to use it at work: teams that add skills or plugins to AI agents such as Claude Code should use this as a prompt to audit what is already installed. Caveats: popularity rankings and install counts are not evidence of trust. Limit approved sources inside the company and check what a skill actually runs before installing it. How skills.sh has responded and how many users were affected is not stated in the article and needs confirmation."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-openai-gpt-6-2-cyber",
+      "date": "2026-12-23",
+      "kind": "flash",
+      "cat": "model",
+      "level": "advanced",
+      "tags": [
+        "セキュリティ",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」発表　Chrome脆弱性の攻撃評価で成功率82.7％",
+        "summary": "OpenAIは12月21日（米国時間）、11月のGPT-6 Cyberに続くセキュリティ特化モデルGPT-6.2 Cyberを発表した。既知のChrome脆弱性で任意コード実行ができるかを測るExploitBench Plusで成功率82.7％とし、Gemini Titaniumの63.5％、Claude Mythos 5.2の36.5％を上回り、出力トークン数はGemini Titaniumの5分の1未満だったという。ソースコードがないコンパイル済みソフトやファームウェアの脆弱性発見・修正も対象で、当面は同社のセキュリティプログラム「Daybreak」の選ばれた企業のみが利用できる。",
+        "note": "仕事での使いどころ：ECU・車載機器のファームウェアなどバイナリ解析を伴う脆弱性診断が、将来AIで自動化される方向を示す情報として押さえておく。注意点：一般には提供されておらず、料金も未公表。ベンチマークはOpenAI側の発表値。同等の能力は攻撃側にも使われうるため、自社製品の脆弱性対応の速度を上げる必要がある、という見方は推測。"
+      },
+      "en": {
+        "title": "OpenAI announces security-focused GPT-6.2 Cyber, succeeding in 82.7% of Chrome exploit tests",
+        "summary": "On December 21 (US time), OpenAI announced GPT-6.2 Cyber, a security-specialized model following November's GPT-6 Cyber. On ExploitBench Plus, which tests whether known Chrome vulnerabilities can be used for arbitrary code execution, it succeeded 82.7% of the time versus 63.5% for Gemini Titanium and 36.5% for Claude Mythos 5.2, using under one fifth of Gemini Titanium's output tokens. It also targets finding and fixing flaws in compiled software and firmware without source code, and for now only select companies in OpenAI's Daybreak security program can use it.",
+        "note": "How to use it at work: treat this as a signal that vulnerability assessment involving binary analysis, such as ECU and in-vehicle firmware, is moving toward AI automation. Caveats: it is not generally available and pricing has not been announced. The benchmark figures are OpenAI's own. The view that similar capabilities could be used by attackers, so product vulnerability response needs to speed up, is speculation."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-meta-muse-network",
+      "date": "2026-12-23",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "beginner",
+      "tags": [
+        "エージェント",
+        "会議",
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Meta、AIエージェント「Muse」同士をつなぐ「Muse Network」開始　日程調整などを代行、日本でも利用可",
+        "summary": "Metaは12月21日（米国時間）、自分のMuseを家族や同僚のMuseと接続し、日程調整や共同作業を任せる新機能Muse Networkを発表した。日本を含むMuseの全提供地域で使え、接続できるのはFacebookの友達とInstagramの相互フォロー相手で、相手ごとに共有ルールを設定できる。Metaは18日に、Museとの会話から抽出した興味・関心を広告のパーソナライズに使う方針も発表している。",
+        "note": "仕事での使いどころ：個人どうしの予定調整をエージェント間で済ませる仕組みの例として参考になる。注意点：個人向けSNSアカウントに紐づくサービスで、会話内容が広告に使われる方針も出ているため、業務の予定・社名・案件情報を入れるのは避けるのが無難。社内での利用可否は情報システム部門のルールを要確認。"
+      },
+      "en": {
+        "title": "Meta launches Muse Network, letting Muse AI agents talk to each other to handle scheduling; available in Japan",
+        "summary": "On December 21 (US time), Meta announced Muse Network, a feature that connects your Muse to those of family members and colleagues so the agents can handle scheduling and joint tasks. It is available in all regions where Muse is offered, including Japan; you can connect with Facebook friends and mutual Instagram followers, and set sharing rules per person. On the 18th, Meta also said it will use interests extracted from Muse conversations to personalize ads.",
+        "note": "How to use it at work: a useful example of agents settling schedules between people on their behalf. Caveats: the service is tied to personal social media accounts, and Meta plans to use conversations for ads, so it is safer not to enter work schedules, company names or project details. Whether it may be used at your company needs confirmation with IT."
+      },
+      "src": [
+        {
+          "name": "ITmedia NEWS",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-antigravity-mobile-app",
+      "date": "2026-12-23",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "primary",
+      "ja": {
+        "title": "Googleの開発エージェント「Antigravity」にiOS／Android版　クラウド実行とPCの遠隔操作に対応",
+        "summary": "Googleは12月21日（米国時間）、AIエージェントツールGoogle AntigravityのiOS／Android向けアプリを公開した。スマートフォンからクラウド環境のエージェントにタスクを任せる機能と、手元のPCを遠隔操作する機能がある。対応OSはAndroid 14以降とiOS／iPadOS 26以降で、Google CloudのAntigravity Appsプラグインを使えばアプリからデプロイや管理もできるという。",
+        "note": "仕事での使いどころ：移動中にスマホからコーディング作業の指示や進捗確認ができる。注意点：会社PCをスマホから遠隔操作する機能は、社内のリモートアクセス規定に抵触する可能性があるため利用前に情報システム部門へ要確認。料金・利用条件は記事の要約からは不明で要確認。"
+      },
+      "en": {
+        "title": "Google's coding agent Antigravity arrives on iOS and Android, with cloud execution and remote PC control",
+        "summary": "On December 21 (US time), Google released iOS and Android apps for its AI agent tool Google Antigravity. From a smartphone you can hand tasks to agents running in the cloud, or remotely control your own computer. It requires Android 14 or later or iOS/iPadOS 26 or later, and with Google Cloud's Antigravity Apps plugin you can reportedly deploy and manage directly from the app.",
+        "note": "How to use it at work: you can give coding instructions and check progress from your phone while on the move. Caveats: remotely controlling a company PC from a phone may conflict with internal remote-access rules, so confirm with IT before using it. Pricing and usage conditions are not clear from the article summary and need confirmation."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/"
         }
       ]
     }
