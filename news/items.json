@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:00:00+09:00",
+ "updated": "2026-12-24T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -16176,6 +16176,168 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-toyota-tech-ir-i4-15-ths-sssb",
+   "date": "2026-12-23",
+   "kind": "flash",
+   "cat": "tech",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "電池",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "トヨタ「技術IR」電池・PT編を公開　次世代THS組み込みの新1.5L直4、2.0L直4ターボと4.0L V8ツインターボを複数車種へ、全固体電池は2027〜28年生産の計画を維持",
+    "summary": "トヨタは12月22日、欧米で開いた技術IRの電池・パワートレーン編をトヨタイムズ等で公開した。2024年5月に初公開した直列4気筒DOHC 1.5Lは、3気筒1.5Lから気筒数を増やしてストロークを短くし、エンジン全高を下げることで、BEV・PHEV・HEV・ICEを1つのプラットフォームで成立させる狙い。高性能系では2.0L直4ターボと、GR GTに搭載した4.0L V8ツインターボ（目標641hp以上・850Nm）を複数車種へ展開するとし、全固体電池は航続約1,000km（621マイル）・10→80%充電約10分の目標で2027〜2028年の生産開始計画を確認した。",
+    "note": "排気量 V = z·(π/4)·B²·S（z:気筒数, B:ボア, S:ストローク）。1.5Lを3→4気筒にすると1気筒あたり500cc→375cc。ボアを同じとした場合（仮定）S は0.75倍になり、クランク半径 r=S/2 が縮むぶんブロック高さ（≈ r + コンロッド長 + ピストン圧縮高さ）を下げられる。平均ピストン速度 Cm = 2·S·N が同じなら許容回転数 N は1/0.75≈1.33倍まで上げられる（一般論）。全固体電池の10→80%を10分は SOC 70% を 1/6 h で入れるので平均 0.7/(1/6) ≈ 4.2C。耐久性は記事でも未解決の論点として挙げられており要確認。"
+   },
+   "en": {
+    "title": "Toyota publishes battery/powertrain part of its technical IR: new 1.5L I4 with next-gen THS, 2.0L turbo I4 and 4.0L twin-turbo V8 for multiple models, solid-state battery still slated for 2027-28",
+    "summary": "On December 22 Toyota posted the battery and powertrain portion of the technical investor briefing it held in Europe and the US. The 1.5-liter DOHC inline-four first shown in May 2024 moves from three to four cylinders to shorten the stroke and lower the engine height, so one platform can carry BEV, PHEV, HEV and ICE versions. Toyota will also spread a 2.0-liter turbo four and the GR GT's 4.0-liter twin-turbo V8 (target: at least 641 hp and 850 Nm) across several models, and it confirmed that solid-state cells targeting about 1,000 km (621 miles) of range and 10-80% charging in about 10 minutes are on track for production in 2027-2028.",
+    "note": "Displacement V = z·(π/4)·B²·S (z: cylinders, B: bore, S: stroke). Going from 3 to 4 cylinders at 1.5 L cuts per-cylinder volume from 500 cc to 375 cc. Assuming an unchanged bore (assumption), S falls to 0.75x; the shorter crank radius r = S/2 lowers block height (≈ r + rod length + piston compression height). At the same mean piston speed Cm = 2·S·N, allowable speed N can rise by 1/0.75 ≈ 1.33x (general rule). Charging 10-80% in 10 min means 70% SOC in 1/6 h, an average of about 4.2C. Cell durability is flagged as an open question; needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2167250.html"
+    },
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819851/toyota-high-performance-engine-multiple-models/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/819839/toyota-solid-state-ev-battery-2027-production/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-toyota-motomachi-renovation-2029-2033",
+   "date": "2026-12-23",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "トヨタ、元町工場の量産ラインを全面改修　2029年に生産停止し2033年に再開、AI・ロボットを組み合わせる「FA3.0」を導入",
+    "summary": "トヨタは12月23日、愛知県豊田市の元町工場量産ラインを全面改修すると発表した。量産ラインは2029年に停止して2033年に再開する予定で、期間中は国内の他工場を使って供給を維持する。改修ではTPSと技能者の技能にAI・ロボットを組み合わせる「FA3.0」を導入する。元町工場は1959年稼働の乗用車工場で、累計37車種・1,249万1,703台（2026年12月18日時点）を生産し、パワートレーンの異なる9車種の混流生産を行ってきた。",
+    "note": ""
+   },
+   "en": {
+    "title": "Toyota to fully renovate Motomachi Plant mass-production lines: halt in 2029, restart in 2033 with AI/robot-based 'FA3.0'",
+    "summary": "Toyota announced on December 23 a full renovation of the mass-production lines at its Motomachi Plant in Toyota City, Aichi. The lines will stop in 2029 and restart in 2033, with other domestic plants covering supply in the meantime. The rebuild introduces 'FA3.0', which combines TPS and workers' skills with AI and robots. Opened in 1959 as a passenger-car plant, Motomachi has built 37 models and 12,491,703 vehicles (as of December 18, 2026) and ran mixed production of nine models with different powertrains.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Toyota Newsroom",
+     "url": "https://global.toyota/en/newsroom/corporate/45103686.html"
+    },
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2167257.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-germany-recognizes-tesla-tad",
+   "date": "2026-12-23",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "ADAS",
+    "規制",
+    "制御"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "ドイツ、テスラの高度運転支援「Tesla Assisted Driving」を承認　オランダの例外型式認可をEU規則2018/858第39条5項で国内承認、12月22日から有効",
+    "summary": "ドイツ連邦交通省は、オランダが出した例外型式認可を承認し、テスラの「Tesla Assisted Driving（TAD）」は12月22日からドイツで提供可能になった。法的根拠はEU規則2018/858の第39条第5項で、EU全域での承認は12月15日に加盟国が特定多数で賛成したが、発効にはまだ正式手続きが残る。認可にあたり、設定可能な速度超過許容幅は最大50%から10%に縮小され、ドライバーモニタリングも強化された。有効化はソフトウェア更新で行われる見込み。",
+    "note": "EU規則2018/858第39条は、既存の技術要件に適合しない新技術に対する例外承認の枠組み（条文の詳細は要確認）。速度許容の縮小は、制限速度 v_lim に対し設定車速を v_set ≤ v_lim·(1+α) とする上限 α を 0.5→0.1 にしたものと読める。例：v_lim=100 km/h で上限150→110 km/h。"
+   },
+   "en": {
+    "title": "Germany approves Tesla Assisted Driving by recognizing the Dutch exemption type approval under Article 39(5) of EU Regulation 2018/858, valid from December 22",
+    "summary": "Germany's Federal Ministry of Transport has recognized the exemption type approval granted in the Netherlands, so Tesla may offer 'Tesla Assisted Driving' (TAD) in Germany from December 22. The legal basis is Article 39(5) of EU Regulation 2018/858; member states voted by qualified majority on December 15 for EU-wide recognition, but formal steps remain before it applies across the Union. As part of the approval, the adjustable speed tolerance was cut from up to 50% to a maximum of 10%, and driver monitoring was tightened. Activation is expected soon via a software update.",
+    "note": "Article 39 of Regulation 2018/858 provides exemptions for new technologies that do not fit existing requirements (details of the article need confirmation). The tolerance change can be read as capping the set speed at v_set ≤ v_lim·(1+α) with α reduced from 0.5 to 0.1; e.g. at a 100 km/h limit, the cap falls from 150 to 110 km/h."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-nhtsa-takata-desiccated-30m",
+   "date": "2026-12-23",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "品質",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "NHTSA、乾燥剤入りタカタ製インフレーターの長期リスクを調査　対象は推計3,000万台、12月7日に18社と将来のリコールを協議と報道",
+    "summary": "Bloombergの報道によると、NHTSAは2021年から乾燥剤入りタカタ製エアバッグインフレーターの調査を進めており、この構造のインフレーターを搭載する車両は推計3,000万台にのぼる。NHTSAは2026年12月7日に自動車メーカー18社と会合を持ち、試験データと今後のリコールの進め方を協議した。これまでにホンダ・トヨタ・マツダが計約130万台をリコールしている。",
+    "note": "タカタ製インフレーターは硝酸アンモニウム系ガス発生剤を使い、吸湿と温度サイクルで劣化して燃焼が速まり、容器が過圧で破裂する現象が問題とされてきた（一般に知られた経緯、今回記事の抜粋には機構の記載なし）。燃焼速度の経験式 r = a·Pⁿ では、劣化で燃焼面積が増えるとガス発生量が増えて圧力 P が上がり、それがさらに r を上げる正帰還になる（一般論・推測）。乾燥剤で長期にどこまで抑えられるかが今回の論点。"
+   },
+   "en": {
+    "title": "NHTSA examines long-term risk of desiccated Takata inflators: an estimated 30 million vehicles, recall plans discussed with 18 automakers on December 7, report says",
+    "summary": "According to Bloomberg, NHTSA has been investigating desiccated Takata airbag inflators since 2021, and it estimates about 30 million vehicles carry inflators of this design. The agency met with 18 automakers on December 7, 2026 to review the test data and discuss how future recalls might proceed. Honda, Toyota and Mazda have so far recalled nearly 1.3 million vehicles.",
+    "note": "Takata inflators use an ammonium-nitrate propellant that degrades with moisture and thermal cycling, burns faster and can rupture the housing from overpressure (general background; the article excerpt does not describe the mechanism). In the empirical burn-rate law r = a·Pⁿ, a larger burning surface from degradation raises gas generation and pressure P, which in turn raises r, a positive feedback (general rule, speculative here). The question now is how long the desiccant keeps this in check."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819865/takata-airbag-scrutiny-recalls/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-nio-catl-46-series-cylindrical",
+   "date": "2026-12-23",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "CN",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "NIOとCATL、戦略提携を拡大　CATLの46系大型円筒セルを採用し、2027年第4四半期から順次量産、2028年までに三元系電池を置き換え",
+    "summary": "NIOとCATLは12月22日に調印式を行い、大型円筒電池、電池交換、長寿命電池技術での協力拡大で合意した。NIOは46mm径の大型円筒セルを2027年第4四半期から順次量産に入れ、2028年までに三元系（NMC）電池をすべて置き換える計画。現在のNIO・Onvo・Fireflyの電池は75・100・102kWhの3種で、100と102kWhはNMCのみ、75kWhはLFP主体で四隅にNMCモジュールを置くハイブリッド構成。",
+    "note": "円筒セルの体積は V = (π/4)·D²·L。D=46mm・L=80mm（4680寸法、NIO採用品の長さは要確認）なら約133cm³で、2170（約24cm³）の約5.5倍。セル数が減るぶん溶接点と管理チャンネルを減らせる一方、径が大きいほど中心部の熱がこもりやすく、径方向の温度差 ΔT ∝ q·R²/k（q:発熱密度, R:半径, k:熱伝導率）が増える（一般論）。"
+   },
+   "en": {
+    "title": "Nio and CATL expand partnership: Nio to adopt CATL's 46-series large cylindrical cells, ramping from Q4 2027 and replacing all NMC packs by 2028",
+    "summary": "Nio and CATL held a signing ceremony on December 22 to deepen cooperation in large cylindrical batteries, battery swapping and long-life battery technology. Nio plans to bring 46 mm-diameter cylindrical cells into production gradually from Q4 2027 and to replace all of its NMC batteries by 2028. Its current packs across Nio, Onvo and Firefly come in 75, 100 and 102 kWh; the two larger ones are NMC only, while the 75 kWh pack is mainly LFP with an NMC module at each of its four corners.",
+    "note": "Cylindrical cell volume is V = (π/4)·D²·L. With D = 46 mm and L = 80 mm (4680 size; the length Nio will use needs confirmation) it is about 133 cm³, roughly 5.5x a 2170 cell (about 24 cm³). Fewer cells mean fewer welds and monitoring channels, but a larger diameter traps more heat at the core: the radial temperature difference scales as ΔT ∝ q·R²/k (q: heat generation density, R: radius, k: thermal conductivity) (general rule)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
     }
    ]
   }
