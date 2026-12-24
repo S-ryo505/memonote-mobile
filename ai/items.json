@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:05:00+09:00",
+  "updated": "2026-12-24T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -12661,6 +12661,93 @@
         {
           "name": "ITmedia AI+",
           "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-cover-notion-ai-leak",
+      "date": "2026-12-24",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "仕事で使える"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "ホロライブ運営のカバー、Notion AIで扱った情報が延べ784件漏えいの可能性　Notion AIの委託先Fireworks AIへの不正アクセスが発端",
+        "summary": "カバーは12月23日、業務で使うNotionのAI機能で10月5日〜24日に扱った関係者・取引先・顧客の情報、延べ784件が外部に出た可能性があると公表した。発端は、Notion Labsが11月9日に明らかにした委託先Fireworks AIへの不正アクセスで、Notion AIのチャット記録の一部が流出した恐れがあるとされていた。カバーは個人情報保護委員会へ報告済みで、対象者へ12月23日から順次メールで連絡する。",
+        "note": "仕事での使いどころ：社内で使うSaaSのAI機能について、入力データがどの委託先（推論基盤の事業者など）に渡るかを契約書・サブプロセッサー一覧で確認する材料になる。個人情報や取引先情報をAIチャットに貼る運用の見直しにも使える。注意点：漏えいした情報の具体的な項目や、他のNotion利用企業への影響範囲はこの記事の抜粋からは不明（要確認）。"
+      },
+      "en": {
+        "title": "Cover, operator of hololive, says 784 records handled in Notion AI may have leaked, tracing back to a breach at Notion AI subcontractor Fireworks AI",
+        "summary": "On December 23, Cover said information about its associates, business partners and customers that it handled in Notion's AI feature between October 5 and 24, 784 records in total, may have leaked. The root cause is the unauthorized access to Fireworks AI, a Notion subcontractor, which Notion Labs disclosed on November 9 as possibly exposing some Notion AI chat logs. Cover has reported the incident to Japan's Personal Information Protection Commission and is emailing affected people from December 23.",
+        "note": "How to use it at work: it is a reason to check, through contracts and sub-processor lists, which subcontractors (such as inference providers) receive the data you enter into AI features of your SaaS tools, and to review the practice of pasting personal or partner information into AI chats. Caution: the exact data fields leaked and the impact on other Notion customers are not clear from the excerpt (needs confirmation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-cloudflare-ai-attack-surge",
+      "date": "2026-12-24",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "エージェント"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Cloudflare、12月1日以降サイバー攻撃対応チームへの依頼が3,000％増　自律型AIツールを使った攻撃が増加、国家系の攻撃者も",
+        "summary": "Cloudflareによると、2025年10月に始めたインシデント対応部門への問い合わせが、12月1日以降で3,000％増えた。攻撃者が自律的に動くAIツールを使う例が増えており、国家が関与する攻撃者が政府機関を狙う事例も含まれるという。",
+        "note": "仕事での使いどころ：年末年始の休暇中は監視の人手が減るため、VPN・公開サーバーのパッチ適用状況、緊急連絡先、インシデント時の判断者を休暇前に確認する根拠になる。注意点：3,000％は問い合わせ件数の増加率で、元の件数や業種別の内訳は記事の抜粋にはない（要確認）。自動車業界が標的になっているかも不明。"
+      },
+      "en": {
+        "title": "Cloudflare says calls to its cyberattack response team are up 3,000% since December 1 as attackers, including nation-states, use autonomous AI tools",
+        "summary": "Cloudflare says requests to its incident response unit, launched in October 2025, have risen 3,000% since December 1. Attackers are increasingly using autonomous AI tools, and the cases include nation-state actors targeting government organizations.",
+        "note": "How to use it at work: with fewer people watching over the year-end holidays, it supports checking VPN and public server patches, emergency contacts and incident decision-makers before the break. Caution: 3,000% is the growth in calls; the baseline number and breakdown by industry are not in the excerpt (needs confirmation), and whether automakers are being targeted is unknown."
+      },
+      "src": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-claude-56-math-refusals",
+      "date": "2026-12-24",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "モデル",
+        "仕事で使える"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Claude Opus 5.6／Sonnet 5.6、暗号に関わる数学の質問を広く断る安全策　数学者から「研究に使えない」との声",
+        "summary": "The Vergeによると、Anthropicは月曜に公開したOpus 5.6とSonnet 5.6に、AIの事前学習支援のブロックに加えて、暗号を破る用途を防ぐための「保守的」な安全策を入れた。その結果、現代暗号の基礎となる分野を含む数学の質問が断られる例が出ており、数学者からは「多くの数学者にとってOpus 5.6は役に立たない」との批判が出ている。",
+        "note": "仕事での使いどころ：暗号・整数論に近い計算（セキュリティ機能の検証、乱数や鍵まわりの解析など）をClaudeに頼む業務がある場合、5.6で断られる可能性を見込み、別のモデルや従来の計算ツールを代替手段として用意しておく。注意点：どの範囲の数学が断られるかの具体的な基準は記事の抜粋からは不明（要確認）。制御・力学などの一般的な工学計算まで影響するかは推測の域を出ない。"
+      },
+      "en": {
+        "title": "Claude Opus 5.6 and Sonnet 5.6 refuse a wide range of cryptography-related math, and mathematicians say it makes them unusable for research",
+        "summary": "According to The Verge, Anthropic added 'conservative' safeguards to Opus 5.6 and Sonnet 5.6, released on Monday, to prevent the models being used to break encryption, on top of blocking help with pretraining AI models. As a result, the models refuse some math questions, including in fields that underpin modern cryptography, and mathematicians say 'this renders Opus 5.6 useless for most mathematicians.'",
+        "note": "How to use it at work: if your team asks Claude for work close to cryptography or number theory (verifying security features, analyzing random numbers or keys), expect possible refusals on 5.6 and keep another model or conventional math tools as a fallback. Caution: the exact scope of refused math is not clear from the excerpt (needs confirmation), and whether general engineering math such as control or dynamics is affected is only a guess."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
         }
       ]
     }
