@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:00:00+09:00",
+ "updated": "2026-12-25T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -16338,6 +16338,149 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-isuzu-elf-recall-103k",
+   "date": "2026-12-25",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "品質",
+    "PT"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "いすゞ、「エルフ」など小型トラック3車種10万3029台をリコール　バキュームポンプ破損でブレーキ操作が重くなるおそれ",
+    "summary": "いすゞは12月17日、2018年3月〜2022年9月製作のエルフ、OEM供給の日産アトラス・マツダタイタン（3車種137型式）計10万3029台のリコールを国交省に届け出た（修理で部品を組み付けたエルフ22台も対象）。原因はバキュームポンプ軸先端の異常摩耗による軸・カップリング破損と、ロッカーアームシャフト締結ボルトの締付け不良による緩みの2点で、報告件数はそれぞれ978件と264件。対策はポンプ一式とカムシャフト一式、ロッカーアームシャフト一式を新品に交換し、ボルトが脱落していればエンジンごと交換する。",
+    "note": "ディーゼル車は吸気負圧が小さいため、ブレーキブースタ用負圧を機械式バキュームポンプで作る。ブースタの助勢力は F_assist ≈ ΔP·A_d（ΔP：大気圧と負圧室の差圧、A_d：ダイヤフラム有効面積）で、ポンプが止まると ΔP→0 となり、運転者は踏力だけで制動力を出す必要がある（ペダルが重くなる理由）。バキュームポンプ分は2023年2月の既出リコール（届出番号5286）の対象部品に関する再届出と記事にある。エンジン停止に至る経路の詳細は抜粋に含まれず要確認。"
+   },
+   "en": {
+    "title": "Isuzu recalls 103,029 Elf and twin light trucks; vacuum pump failure can make braking heavy",
+    "summary": "On December 17, Isuzu filed a recall with Japan's transport ministry covering 103,029 units of the Elf and its OEM twins, the Nissan Atlas and Mazda Titan (3 models, 137 type codes), built between March 2018 and September 2022, plus 22 Elf trucks fitted with the parts during repair. There are two defects: abnormal wear at the tip of the vacuum pump shaft that can break the shaft and coupling, and improperly tightened rocker arm shaft bolts that can come loose; 978 and 264 cases have been reported, respectively. The fix is to replace the vacuum pump and camshaft assemblies and the rocker arm shaft assembly, and to replace the engine if a bolt has fallen out.",
+    "note": "Diesel engines produce little intake vacuum, so a mechanical vacuum pump supplies the brake booster. Booster assist is roughly F_assist ≈ ΔP·A_d (ΔP: pressure difference between atmosphere and the vacuum chamber, A_d: effective diaphragm area); if the pump stops, ΔP→0 and the driver must generate braking force by pedal effort alone, which is why the pedal gets heavy. According to the article, the vacuum pump issue relates to an earlier recall filed in February 2023 (filing no. 5286). How the defects lead to engine stalling is not in the excerpt and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/25/420681.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-honda-gm-prologue-ends",
+   "date": "2026-12-24",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "戦略",
+    "電池"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "ホンダ、GM製EV「プロローグ」の生産を2026年12月末で終了　約25年続いたGMとの共同事業に区切り",
+    "summary": "GMのメキシコ工場でUltiumプラットフォームとGM調達の電池を使って生産していたホンダ「プロローグ」（2024年発売）のラインが2026年12月末までに停止する。これによりホンダとGMの約25年にわたる共同プロジェクトが終わり、米国のホンダ販売店にはEVの車種がなくなる。ホンダは日産とのソフトウェア協業に軸足を移し、両社の共通電気アーキテクチャを2029年度以降の次世代モデルに使う計画と報じられている。",
+    "note": "プロローグはGM Ultium（車台・電池・EEアーキテクチャ）を丸ごと借りる形のOEM調達だったため、ホンダ側の車両運動制御・電池制御の独自要素は限られていたとみられる（推測）。後継は自社のEVプラットフォームと日産との共通EEアーキテクチャになる見込みで、制御ソフトの内製比率が上がる方向（推測・要確認）。"
+   },
+   "en": {
+    "title": "Honda ends Prologue production at the end of December 2026, closing about 25 years of joint work with GM",
+    "summary": "The line for the Honda Prologue, launched in 2024 and built at a GM plant in Mexico on GM's Ultium platform with GM-sourced batteries, will shut down by the end of December 2026. This ends roughly 25 years of joint projects between Honda and GM and leaves US Honda dealers without an electric model. Honda is shifting toward software cooperation with Nissan, and the two companies plan to use a shared electrical architecture in next-generation models from fiscal year 2029 onward, according to the report.",
+    "note": "Because the Prologue borrowed GM's Ultium platform, batteries and E/E architecture wholesale, Honda's own content in vehicle dynamics and battery control was likely limited (speculation). Its successors are expected to use Honda's own EV platform plus the E/E architecture shared with Nissan, which would raise the share of in-house control software (speculation, to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-nissan-toyota-hybrid-talks",
+   "date": "2026-12-24",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "rumor",
+   "ja": {
+    "title": "日産、米国向けハイブリッドでトヨタからのシステム供給を協議と報道　両社は「決定事項はない」",
+    "summary": "日産が米国のハイブリッド戦略でトヨタからハイブリッドシステムの供給を受ける方向で話し合っていると報じられた。報道を受け12月24日の日産株は朝方に一時14.55%上昇し、昼前には上げ幅を縮めた。両社とも協議は続いているが合意はないとし、日産は他社との提携検討は日常的に行っており具体的な決定はないと説明している。",
+    "note": "トヨタは次世代THSを担う部門（CTO中嶋裕樹氏が統括）を持ち、他社へのハイブリッドシステム外販事業で将来年約17億ドルの収入を見込むとの報道がある（報道ベース、未確認）。THSは遊星歯車で ω_r = (1+ρ)·ω_c − ρ·ω_s 形式の回転数拘束（ρ：サン/リング歯数比、c：キャリア＝エンジン、s：サン＝MG1、r：リング＝出力/MG2）を持ち、MG1でエンジン回転を出力軸と独立に制御する方式で、日産のe-POWER（シリーズ式）と構成が異なる。採用時は車両側のPT制御・熱管理との統合が論点になる（推測）。"
+   },
+   "en": {
+    "title": "Nissan reportedly in talks to source hybrid systems from Toyota for the US; both say nothing has been decided",
+    "summary": "Nissan is reported to be discussing a deal under which Toyota would supply hybrid systems for Nissan's US hybrid strategy. Following the report, Nissan shares rose as much as 14.55% in early trading on December 24 before giving back part of the gain by late morning. Both companies say talks are ongoing but no deal exists, and Nissan said it routinely discusses partnerships with other companies and has made no specific decision.",
+    "note": "Toyota has a division developing next-generation hybrid technology led by CTO Hiroki Nakajima, and reports say a hybrid-supply business selling systems to other automakers could eventually bring in about $1.7 billion a year (report-based, unconfirmed). THS uses a planetary gear set with the speed constraint ω_r = (1+ρ)·ω_c − ρ·ω_s (ρ: sun/ring tooth ratio; c: carrier = engine, s: sun = MG1, r: ring = output/MG2), letting MG1 control engine speed independently of the output shaft, a different layout from Nissan's series-type e-POWER. Integrating it with the vehicle-side powertrain control and thermal management would be a key issue (speculation)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819980/toyota-nissan-hybrid-talks/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-renesas-acquires-aras",
+   "date": "2026-12-24",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ルネサス、PLMソフトの米Arasを22.5億ドルで買収へ　2027年上半期に完了予定",
+    "summary": "ルネサス エレクトロニクスは、製品ライフサイクル管理（PLM）ソフトを提供する米Arasを、米投資会社GIパートナーズから子会社経由で全株式現金取得する契約を結んだ。取得額は22億5000万ドル（1ドル162円で約3645億円、完了時に現金・負債等で調整）で、規制当局の承認を経て2027年上半期に完了する予定。Arasは2000年設立、本社は米マサチューセッツ州アンドーバーで、自動車など500社超に製品を提供し、2025年の売上高は1億7500万ドル。"
+   },
+   "en": {
+    "title": "Renesas to buy US PLM software firm Aras for $2.25 billion, closing expected in first half of 2027",
+    "summary": "Renesas Electronics has agreed to acquire all shares of Aras, a US provider of product lifecycle management (PLM) software, for cash from US investment firm GI Partners through a subsidiary. The price is $2.25 billion (about ¥364.5 billion at ¥162/$, subject to customary adjustments for cash and debt at closing), and the deal is expected to close in the first half of 2027 after regulatory approval. Founded in 2000 and based in Andover, Massachusetts, Aras serves more than 500 companies in automotive and other industries and had 2025 revenue of $175 million."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/24/420653.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-nhtsa-fmvss127-contact-rfc",
+   "date": "2026-12-24",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "ADAS",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "NHTSA、FMVSS No.127（AEB）の歩行者試験で軽微な接触を許容するか意見募集　締切は2027年1月26日",
+    "summary": "NHTSAは11月27日から、自動緊急ブレーキの基準FMVSS No.127について、試験場での歩行者ダミーへの軽微な接触を合否判定でどう扱うかの意見募集を行っている。現行規定は試験車が歩行者試験装置に一切接触しないことを求めており、今回は規則改正ではなく意見募集の段階。意見の締切は官報掲載から60日後の2027年1月26日。",
+    "note": "停止に必要な距離は d = v·t_d + v²/(2·a)（v：試験速度、t_d：検知〜減速立ち上がりの遅れ、a：平均減速度）。例として v=60 km/h（16.7 m/s）、a=9 m/s²、t_d=0.3 s（いずれも仮定値）なら d≈5.0+15.4≈20.4 m で、t_dや路面μのばらつき0.1 s・数%でも数十cmの差になり、ゼロ接触判定の境界付近でばらつきが合否を左右する。軽微接触の許容は、この試験ばらつきの扱いが論点とみられる（推測）。"
+   },
+   "en": {
+    "title": "NHTSA seeks comment on whether to allow minor dummy contact in FMVSS No. 127 AEB pedestrian tests; deadline January 26, 2027",
+    "summary": "Since November 27, NHTSA has been taking public comments on how FMVSS No. 127, the US automatic emergency braking standard, should treat minor contact with the pedestrian dummy in lab tests. The current rule requires the test vehicle to avoid any contact with the pedestrian test device, and this is a request for comment, not a rule change. Comments are due January 26, 2027, 60 days after publication in the Federal Register.",
+    "note": "Stopping distance is d = v·t_d + v²/(2·a) (v: test speed, t_d: delay from detection to deceleration build-up, a: mean deceleration). With v = 60 km/h (16.7 m/s), a = 9 m/s² and t_d = 0.3 s (all assumed values), d ≈ 5.0 + 15.4 ≈ 20.4 m; a 0.1 s or few-percent spread in t_d or road friction shifts this by tens of centimetres, so test scatter can decide pass/fail near the zero-contact boundary. Allowing minor contact appears aimed at how to handle this scatter (speculation)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/"
     }
    ]
   }
