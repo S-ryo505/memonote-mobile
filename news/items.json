@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:00:00+09:00",
+ "updated": "2026-12-26T09:50:17+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -16481,6 +16481,699 @@
     {
      "name": "Motor1",
      "url": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-audi-rs5-phev-preload-cdiff-etv",
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "4WD",
+    "制御",
+    "PT"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "アウディ新型RS 5、RS初のPHEVにプリロード付きセンターデフ＋電気機械式トルクベクタリングの新クワトロ　富士で試乗",
+    "summary": "新型RS 5（5ドア／アバント、8AT）はRSモデルとして初めてプラグインハイブリッドを採用した。4WDの「クワトロ」は新開発で、プリロード付きのセンターディファレンシャルと、後輪側の電気機械式トルクベクタリング機構を組み合わせる。全幅はベースのA5より90mm広い1,950mmで、アウディ ジャパンが富士スピードウェイのショートコースと特設コースで試乗機会を設けた。",
+    "note": "左右輪の駆動トルク差ΔT=T_R−T_Lが作るヨーモーメントは Mz = ΔT·t/(2·r_w)（t：トレッド、r_w：タイヤ動半径）。例としてΔT=1,000Nm、t=1.6m、r_w=0.34m（いずれも仮定値）なら Mz≈2,350Nm。プリロード付きセンターデフは、前後回転差がゼロ付近でもプリロード分の伝達トルク T_lock ≈ T_pre + k·T_in（T_pre：プリロード、k：入力トルク比例分）を持つため、旋回初期から前後の拘束をかけられる。トルクベクタリングの駆動源（電動モーターか電磁クラッチか）や各数値の配分は記事要約からは不明で要確認。"
+   },
+   "en": {
+    "title": "New Audi RS 5: first RS PHEV gets a new quattro with a preloaded center differential and electromechanical torque vectoring; driven at Fuji",
+    "summary": "The new RS 5 (five-door and Avant, 8-speed automatic) is the first RS model to use a plug-in hybrid system. Its newly developed quattro all-wheel drive pairs a preloaded center differential with an electromechanical torque-vectoring mechanism on the rear axle. The body is 1,950 mm wide, 90 mm wider than the A5 it is based on, and Audi Japan offered test drives on the Fuji Speedway short course and a dedicated course.",
+    "note": "The yaw moment produced by a left-right drive torque difference ΔT = T_R − T_L is Mz = ΔT·t/(2·r_w) (t: track width, r_w: tire effective radius). With ΔT = 1,000 Nm, t = 1.6 m and r_w = 0.34 m (all assumed values), Mz ≈ 2,350 Nm. A preloaded center differential transmits torque T_lock ≈ T_pre + k·T_in (T_pre: preload, k: input-torque-proportional term) even near zero front-rear speed difference, so it couples the axles from turn-in. Whether the torque vectoring is driven by a motor or an electromagnetic clutch, and the actual numbers, are not in the article summary and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/24/420678.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-toyota-wv-6th-gen-hybrid-transaxle",
+   "date": "2026-12-25",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ米ウェストバージニア工場、第6世代ハイブリッドトランスアクスルの生産を開始　シエナとレクサスNX向け",
+    "summary": "トヨタの米国ウェストバージニア工場が第6世代ハイブリッドトランスアクスルの量産を始めた。2025年初めに発表した5億4,100万ドルの投資の一部で、生産品はトヨタ「シエナ」とレクサス「NX」に搭載される。新ラインとHV需要増への対応で80人を新規採用する計画で、工場は操業30年目にあたる。",
+    "note": "THSの動力分割は遊星歯車で、エンジン→キャリア、MG1→サンギア、リングギア→出力（MG2と結合）。歯数比ρ=Z_s/Z_r とすると回転数は ω_c=(ρ·ω_s+ω_r)/(1+ρ)、トルクは T_r=T_e/(1+ρ)、T_s=ρ·T_e/(1+ρ)。MG1回転数を変えることでエンジン回転数を車速から切り離して制御できる（電気式CVT）。第6世代の内部構成（ギア列やモーター仕様）は今回の記事には書かれておらず要確認。"
+   },
+   "en": {
+    "title": "Toyota's West Virginia plant starts building sixth-generation hybrid transaxles for the Sienna and Lexus NX",
+    "summary": "Toyota's West Virginia plant in the US has started producing sixth-generation hybrid transaxles. The work is part of a $541 million investment announced in early 2025, and the units power the Toyota Sienna and Lexus NX. The plant, now in its 30th year of operation, is hiring for 80 new positions to support the added line and rising hybrid demand.",
+    "note": "THS splits power through a planetary gear: engine to carrier, MG1 to sun gear, and ring gear to the output (coupled to MG2). With ρ = Z_s/Z_r, speeds follow ω_c = (ρ·ω_s + ω_r)/(1+ρ) and torques T_r = T_e/(1+ρ), T_s = ρ·T_e/(1+ρ). Varying MG1 speed decouples engine speed from vehicle speed (an electric CVT). The internal layout of the sixth generation (gear train, motor specs) is not in this article and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/25/420726.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-zf-optiride-ecas-japan",
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "シャシー",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ZF、商用車向け次世代電子制御エアサス「OptiRide」を日本市場に投入",
+    "summary": "ZFは商用車用の電子制御エアサスペンション（ECAS）「OptiRide」を日本で展開すると発表し、あわせてドライブラインとソフトウェアの技術も紹介した。ZFの日本事業は1966年からで、現在は国内9拠点・約500人、そのうち約100人が商用車ソリューションズ（CVS）を担当する。CVSはZFグループで売上高78億ユーロ規模の事業部で、ブレーキ、シャシー、運転支援、電動ドライブラインまでを扱う。",
+    "note": "エアばねの荷重は F = p·A_e（p：ゲージ圧、A_e：有効受圧面積）。ポリトロープ変化を仮定すると ばね定数 k ≈ n·p_abs·A_e²/V + p·dA_e/dx（n：ポリトロープ指数、V：容積）で、積載が増えて p が上がると k も上がるため、空気量を調整して車高を一定に保つと固有振動数 f=√(k/m)/(2π) の変化を小さくできる。これがECASの車高制御の基本。OptiRideの具体的な制御機能や対応車種は記事要約に記載がなく要確認。"
+   },
+   "en": {
+    "title": "ZF brings its next-generation OptiRide electronically controlled air suspension for commercial vehicles to Japan",
+    "summary": "ZF will launch OptiRide, an electronically controlled air suspension (ECAS) system for commercial vehicles, in Japan, and also presented its driveline and software technologies. ZF has operated in Japan since 1966 and now has about 500 employees at nine sites, around 100 of whom work in Commercial Vehicle Solutions (CVS). CVS is a ZF division with about €7.8 billion in sales, covering brakes, chassis, driver assistance and electric drivelines.",
+    "note": "Air spring force is F = p·A_e (p: gauge pressure, A_e: effective area). Assuming a polytropic process, stiffness k ≈ n·p_abs·A_e²/V + p·dA_e/dx (n: polytropic index, V: volume). As load and p rise, k rises too, so adjusting air mass to hold ride height limits the change in natural frequency f = √(k/m)/(2π). This is the basis of ECAS level control. OptiRide's specific control functions and target vehicles are not in the summary and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/23/420599.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-zf-select-edrive-30000rpm-motor",
+   "date": "2026-12-21",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ZF「Select eDrive」、最高3万rpmのモーターと減速比約18:1の2段変速で18,000rpm品比25%小型・軽量",
+    "summary": "Autocarによると、ZFのSelect eDriveプラットフォームの新モーターは最高30,000rpmで回り、18,000rpmの同等品より体積・重量とも約25%小さく、永久磁石の使用量も少ない。高回転をトルクに変えるため、はすば歯車の円筒型2段変速機（減速比は約18:1）を組み合わせる。例示された仕様は268bhp、車輪での最大トルク2,581lb-ftである。",
+    "note": "出力 P=T·ω から、同じ出力ならモータートルクは回転数に反比例し、モーター体格（ロータ体積）はおおむねトルクに比例する（T∝D²L）。単位換算：268bhp×0.7457≈200kW、2,581lb-ft×1.356≈3,500Nm。減速比18と損失ゼロを仮定するとモーター側トルクは約3,500/18≈194Nm（推測、2段のどちらの段の値かも不明）。最高回転を18,000→30,000rpmに上げると同出力での必要トルクは0.6倍になるが、ベアリング・ロータ遠心強度・鉄損（周波数に比例して増加）の対策が必要になる。"
+   },
+   "en": {
+    "title": "ZF's Select eDrive: a 30,000 rpm motor with a roughly 18:1 two-speed gearbox, 25% smaller and lighter than an 18,000 rpm equivalent",
+    "summary": "According to Autocar, the new motor in ZF's Select eDrive platform spins up to 30,000 rpm, making it about 25% smaller and 25% lighter than an 18,000 rpm equivalent and reducing the amount of permanent magnet material. A helical, cylindrical two-speed transmission with a ratio of about 18:1 turns the high speed into usable torque. The example powertrain makes 268 bhp and a peak wheel torque of 2,581 lb-ft.",
+    "note": "From P = T·ω, motor torque at a given power is inversely proportional to speed, and motor size (rotor volume) roughly scales with torque (T ∝ D²L). Conversions: 268 bhp × 0.7457 ≈ 200 kW; 2,581 lb-ft × 1.356 ≈ 3,500 Nm. Assuming a ratio of 18 and no losses, motor-side torque is about 3,500/18 ≈ 194 Nm (an estimate; which gear stage this refers to is also unclear). Raising top speed from 18,000 to 30,000 rpm cuts the required torque to 0.6× at the same power, but bearings, rotor centrifugal strength and iron loss (which grows with frequency) must be addressed."
+   },
+   "src": [
+    {
+     "name": "Autocar",
+     "url": "https://www.autocar.co.uk/car-news/technology/how-zf%E2%80%99s-30000rpm-ev-motor-25-smaller-and-lighter"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-zf-road-noise-control-20-500hz",
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "Global",
+   "tags": [
+    "シャシー",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ZF「Road Noise Control」、シャシーセンサーと車載スピーカーで20〜500Hzのロードノイズを最大6dB低減",
+    "summary": "ZFのRoad Noise Controlは、Smart Chassis Sensorの信号とソフトウェアを組み合わせ、車載スピーカーから逆位相音を出して20〜500Hz帯のロードノイズを最大6dB下げる。ZFはすでに、セミアクティブCDCダンパーのバルブ制御で約200Hzのタイヤ空洞共鳴音を6dB下げる「CDC Active Noise Reduction」をCES 2026で公開しており、今回はより広い帯域を対象にする。同システムはフランスの2026年Automobile Awardsで技術賞を受けた。",
+    "note": "6dB低減は音圧で 10^(−6/20)≈0.50倍、音響エネルギーで0.25倍。タイヤ空洞共鳴の周波数は、空洞内の周方向一次モードで f ≈ c/(π·D_m)（c：空気中音速約343m/s、D_m：空洞の平均直径）。D_m=0.55m（仮定値）なら f≈199Hzで、記事の約200Hzと一致する。路面入力をセンサーで先に検知するフィードフォワード型ANCは、音が車室に届くまでの時間差を使って制御遅れを補える点が利点（一般論）。"
+   },
+   "en": {
+    "title": "ZF Road Noise Control uses a chassis sensor and the car's speakers to cut road noise by up to 6 dB from 20 to 500 Hz",
+    "summary": "ZF's Road Noise Control combines signals from its Smart Chassis Sensor with software and plays anti-phase sound through the car's speakers to cut road noise by up to 6 dB across 20–500 Hz. ZF already offers CDC Active Noise Reduction, shown at CES 2026, which uses semi-active CDC damper valves to cut tire cavity noise around 200 Hz by 6 dB; the new system covers a much wider band. It won a technology prize at France's 2026 Automobile Awards.",
+    "note": "A 6 dB cut is 10^(−6/20) ≈ 0.50× in sound pressure and 0.25× in acoustic energy. The tire cavity resonance (first circumferential mode) is f ≈ c/(π·D_m) (c: speed of sound ≈ 343 m/s, D_m: mean cavity diameter). With D_m = 0.55 m (assumed), f ≈ 199 Hz, consistent with the ~200 Hz in the article. Feed-forward ANC that senses road input at the chassis can use the delay before the sound reaches the cabin to offset control latency (general principle)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819698/zf-road-noise-control-chassis/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-bmw-ix4-m-scoop-quad-motor",
+   "date": "2026-12-21",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "4WD",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "BMW「iX4 M」とみられる試作車をスクープ　電動M3の4モーター（約850ps）を流用する可能性",
+    "summary": "Responseのスクープ班が、ノイエクラッセ第3弾の電動SUVクーペ「iX4」の高性能版とみられる試作車を撮影した。ボンネットに2つの開口部があり、ホイールは前21インチ・後22インチの異径。電動M3の4モーター技術を使い約850psを狙う可能性があるとしているが、メーカーの発表はない。iX4は2026年10月発表、海外で2027年3月発売予定で、上位の「iX4 M60 xDrive」は2モーター・612ps・875Nm・0-100km/h 3.9秒（暫定値）とされる。",
+    "note": "4輪独立モーターでは機械式デフなしで各輪の駆動力を決められ、ヨーモーメントは Mz = (F_xFR−F_xFL)·t_f/2 + (F_xRR−F_xRL)·t_r/2（F_x：各輪駆動力、t_f/t_r：前後トレッド）。前後・左右の配分を個別に与えられるため、トルクベクタリングとトラクション制御を同じ制御器で扱える。参考に、BMWが12月14日に示した電動M3の暫定値は4モーター合計約625kW（約850ps）・1,200Nmで、2027年1月6日のCESで公開予定。iX4 Mへの採用は推測段階。"
+   },
+   "en": {
+    "title": "Scoop: BMW 'iX4 M' prototype spotted; may borrow the electric M3's four-motor setup (about 850 PS)",
+    "summary": "Response's spy team photographed what appears to be a high-performance version of the iX4, the third Neue Klasse model and an electric SUV coupe. It has two openings in the hood and staggered 21-inch front and 22-inch rear wheels. The report says it may use the electric M3's four-motor technology to reach about 850 PS, but BMW has not announced it. The iX4 was revealed in October 2026 and goes on sale abroad in March 2027; the iX4 M60 xDrive above it has two motors, 612 PS, 875 Nm and 0-100 km/h in 3.9 s (provisional figures).",
+    "note": "With one motor per wheel, each wheel's drive force is set without a mechanical differential, and yaw moment is Mz = (F_xFR − F_xFL)·t_f/2 + (F_xRR − F_xRL)·t_r/2 (F_x: wheel drive force, t_f/t_r: front/rear track). Because front-rear and left-right splits can be set independently, torque vectoring and traction control can run in one controller. For reference, BMW's provisional figures for the electric M3 (December 14) are about 625 kW (about 850 PS) and 1,200 Nm from four motors, with a reveal at CES on January 6, 2027. Its use in an iX4 M is speculation at this stage."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/21/420485.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-bmw-electric-m3-vs-m4-gt4-ricard",
+   "date": "2026-12-21",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "4WD",
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "BMW電動M3、ポール・リカールでM4 GT4 Evoと7種目で比較し4勝　0-400m 9.91秒",
+    "summary": "BMW Mは、2027年1月のCESで公開予定の電動M3と、レース車両M4 GT4 Evoをフランスのポール・リカール・サーキットで7種目対決させ、電動M3が4種目、GT4が3種目で勝った。電動M3の0-1/4マイル（約402m）は9.91秒、0-60mph（約97km/h）は3秒未満と報じられている。",
+    "note": "0-60mph（26.8m/s）を3.0秒で加速する平均加速度は a=26.8/3.0≈8.9m/s²≈0.91G。駆動輪で出せる加速度の上限は a ≤ μ·g·(駆動輪荷重/車重)で、2WDでは荷重比が1未満のためμ≈0.9級が必要になる場面でも4輪駆動なら荷重比1で μ≥0.91 が条件になる（加速時の荷重移動・空力は無視した概算）。4輪独立モーターは各輪のスリップ率を個別に制御できるため、この上限付近を使いやすい。"
+   },
+   "en": {
+    "title": "BMW's electric M3 beats the M4 GT4 Evo in 4 of 7 challenges at Paul Ricard; quarter mile in 9.91 seconds",
+    "summary": "BMW M pitted the electric M3, due to be revealed at CES in January 2027, against the M4 GT4 Evo race car in seven challenges at Circuit Paul Ricard in France; the electric M3 won four and the GT4 won three. The electric M3 ran the quarter mile in 9.91 seconds and reportedly reaches 60 mph in under 3 seconds.",
+    "note": "Reaching 60 mph (26.8 m/s) in 3.0 s means an average acceleration of 26.8/3.0 ≈ 8.9 m/s² ≈ 0.91 g. The limit at the driven wheels is a ≤ μ·g·(driven-axle load/total weight). For 2WD that ratio is below 1, while with AWD it is 1, so the condition becomes μ ≥ 0.91 (rough estimate ignoring load transfer and aero). Independent motors at each wheel can control each wheel's slip ratio separately, making it easier to run near this limit."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819506/bmw-m3-electric-quarter-mile/"
+    },
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-nio-et5t-launch-first-single-motor",
+   "date": "2026-12-20",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "NIO新型ET5T発売、NIOブランド初の単モーター仕様で電池込み27.88万元（6.44%値下げ）",
+    "summary": "NIOは全面刷新したET5ツーリング（ET5T）を発売し、NIOブランド初の単モーター仕様を設定した。電池込みの開始価格は6.44%下がり27.88万元（約4.16万ドル）。李斌CEOは受注台数を公表していないが、発売後の同期間比でNIOブランド過去最高の予約数になったと述べ、900V高電圧プラットフォームの成熟で単モーター仕様が航続距離とフロントトランク容量を大きく伸ばせたと説明した。",
+    "note": "同じ出力なら電流は I=P/V に反比例するため、900V系は400V系の約0.44倍の電流で済み、配線抵抗Rが同じなら導通損失 I²R は約0.2倍になる（一般論、ET5Tの実際の電圧・抵抗値は不明）。単モーター化ではフロントモーターと減速機の質量と引きずり損失がなくなり、空いた空間をフロントトランクに使える。航続距離の具体値は記事に記載がない。"
+   },
+   "en": {
+    "title": "Nio launches the new ET5T with the brand's first single-motor version, starting at 278,800 yuan with battery (6.44% lower)",
+    "summary": "Nio launched the all-new ET5 Touring (ET5T) and added the first single-motor version for the Nio brand. The starting price including the battery fell 6.44% to 278,800 yuan (about $41,600). CEO William Li did not give order numbers but said pre-orders were a record for the Nio brand over the same post-launch period, and that the maturity of the 900 V platform let the single-motor version gain substantially in range and frunk space.",
+    "note": "At a given power, current scales as I = P/V, so a 900 V system draws about 0.44× the current of a 400 V system, and with the same wiring resistance R the conduction loss I²R falls to about 0.2× (general principle; the ET5T's actual voltage and resistance are not given). Dropping the front motor removes the mass and drag losses of the front motor and reducer, and frees space for the frunk. No specific range figure is given in the article."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/20/nio-new-et5t-pre-orders-record-high-for-main-brand/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-china-2026-recalls-10-8m-door-gb48001",
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "中国の2026年リコール届出は12月17日までに1,081.9万台分、テスラが53%　ドア非常開放の不具合が最多",
+    "summary": "消費者報道（Consumer Reports China）が国家市場監督管理総局の欠陥製品リコール技術センターの届出を集計したところ、2026年のリコールは12月17日までに56社・99件、計1,081.9万台分だった。最大の不具合分類はドアの非常時開放に関するもので、ドアハンドルを規定する新国家標準GB 48001-2026が2027年1月1日から段階適用される直前に増えた。テスラが全体の53%を占めるが、同じ車両への重複キャンペーンを含む延べ数で、実車台数ではない。",
+    "note": "延べ件数と実車台数の差に注意：同一車両がk回のリコール対象になると延べ数はk倍に数えられる。比較時は実車ベース（ユニークVIN）での集計が必要で、記事の数字は延べ数。GB 48001-2026の具体的な要求（機械式開放の位置・操作力など）は今回の記事要約には記載がなく要確認。"
+   },
+   "en": {
+    "title": "China logged 10.82 million vehicle recall entries in 2026 through December 17, Tesla 53%; door emergency release is the top defect",
+    "summary": "Consumer Reports China tallied filings with the Defective Product Recall Technical Center and counted 10.819 million recall entries for 2026 through December 17, across 99 notices from 56 automakers. The largest defect category was emergency door opening, rising just before the new national door-release standard GB 48001-2026 starts phasing in on January 1, 2027. Tesla accounts for 53%, but the figure counts overlapping campaigns on the same vehicles rather than unique vehicles.",
+    "note": "Mind the gap between entries and vehicles: a vehicle covered by k recalls is counted k times. Comparisons need unique-VIN counts; the article's numbers are entries. The specific requirements of GB 48001-2026 (mechanical release location, operating force, etc.) are not in this summary and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820053/china-recall-figure-explained/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-jaguar-ipace-90pct-battery-limit",
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "電池",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジャガーI-PACE、発火リスクで電池の使用容量を恒久的に90%へ制限　英国で2019〜2021年型1万7,700台",
+    "summary": "Mail Onlineの報道を引用したelectriveによると、英国では2019〜2021年型のI-PACE 1万7,700台が高電圧電池の過熱による発火リスクの対象になっている。JLRは2026年4月に、90%を超えて充電しない、屋内で充電しない、建物の近くに駐車しない、と所有者に呼びかけていた。今回のソフト更新で充電上限が元の容量の90%に制限され、走行距離が15万マイル（約24.1万km）を超えた車両はさらに厳しく制限されるという。",
+    "note": "航続距離は使用可能エネルギーにほぼ比例するため、WLTP 470kmの90%で理論上約423km。高SOC側を使わない理由は、満充電付近では負極電位が下がりリチウム析出や発熱反応が起きやすく、内部短絡時の放出エネルギーも大きいため（一般論）。15万マイル超の車両の具体的な上限値は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Jaguar I-Pace gets a permanent 90% battery limit over fire risk; 17,700 2019–2021 models affected in the UK",
+    "summary": "Citing Mail Online, electrive reports that 17,700 I-Pace models from the 2019–2021 model years in the UK face a fire risk from high-voltage battery overheating. In April 2026 JLR had already told owners not to charge above 90%, not to charge in enclosed spaces and not to park near buildings. A software update now limits charging to 90% of original capacity, and cars that have covered more than 150,000 miles (about 241,400 km) face a stricter limit.",
+    "note": "Range is roughly proportional to usable energy, so 90% of the 470 km WLTP rating leaves about 423 km in theory. Avoiding high SOC helps because near full charge the anode potential falls, making lithium plating and exothermic reactions more likely, and more energy is released in an internal short (general principle). The specific limit for cars over 150,000 miles is not in the article and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/22/jaguar-i-pace-receives-battery-lock-amid-fire-risk-concerns/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bmw-gen6-cylindrical-765whl",
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "BMWノイエクラッセのGen6円筒セル、体積エネルギー密度765Wh/Lで従来の角形Gen5比20%超向上",
+    "summary": "Carscoopsの解説記事によると、BMWの第6世代（Gen6）電池セルは体積エネルギー密度が最大765Wh/Lで、従来の角形Gen5セルより20%以上高い。新型i3 50 xDriveは20インチ装着でEPA航続468マイル（753km）、最大440kWで充電でき、旧i4 xDrive40の268マイル（431km）・205kW（19インチ）から大きく伸びた。",
+    "note": "パック容量は E ≈ ρ_v·V_cell·η_pack（ρ_v：セル体積エネルギー密度、V_cell：セル総体積、η_pack：パック内のセル体積比）。セル密度が20%上がると、同じ体積なら容量も約1.2倍。i3とi4の航続差（753/431≈1.75倍）はセル密度だけでは説明できず、パック容量・効率・車両の違いを含む。円筒形を選んだ理由の詳細は今回のfactsにはなく要確認。"
+   },
+   "en": {
+    "title": "BMW's Neue Klasse Gen6 round cells reach 765 Wh/L, more than 20% denser than the old prismatic Gen5",
+    "summary": "According to a Carscoops explainer, BMW's sixth-generation (Gen6) battery cells reach up to 765 Wh/L, more than 20% above the previous prismatic Gen5 cells. The new i3 50 xDrive is rated at 468 miles (753 km) EPA on 20-inch wheels and charges at up to 440 kW, compared with 268 miles (431 km) and 205 kW for the older i4 xDrive40 on 19-inch wheels.",
+    "note": "Pack energy is E ≈ ρ_v·V_cell·η_pack (ρ_v: cell volumetric energy density, V_cell: total cell volume, η_pack: share of pack volume taken by cells). A 20% denser cell gives about 1.2× the energy in the same volume. The range gap between the i3 and i4 (753/431 ≈ 1.75×) cannot be explained by cell density alone; it also includes pack size, efficiency and vehicle differences. The detailed reasons for choosing round cells are not in the extracted facts and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2349103/bmw-gen6-ev-batteries/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-byd-t5-flash-charging-1000v",
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "電池"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、商用車にも「フラッシュ充電」　1,000V系の小型トラックT5は10→70%を8分、10→97%を15分",
+    "summary": "BYDは第2世代ブレードバッテリーとフラッシュ充電を商用車に広げ、1,000V高電圧構成の小型トラック「T5」を投入した。SOC10%から70%まで8分、97%まで15分で充電でき、乗用車用のフラッシュ充電器を共用できる。BYDの商用NEV販売は1〜11月で前年同期比30.66%増の6万7,158台。",
+    "note": "平均Cレートは ΔSOC/時間 で、10→70%（60%）を8分なら 0.6/(8/60)=4.5C、10→97%を15分なら 0.87/(15/60)≈3.5Cとなり、高SOC側で電流を絞っていることが読み取れる。電池容量は記事にないため、充電電力の絶対値は不明。"
+   },
+   "en": {
+    "title": "BYD brings flash charging to commercial vehicles: the 1,000 V T5 light truck charges 10–70% in 8 minutes and 10–97% in 15",
+    "summary": "BYD is extending its second-generation Blade Battery and flash charging to commercial vehicles with the T5 light truck, which uses a 1,000 V architecture. It charges from 10% to 70% in 8 minutes and to 97% in 15 minutes, and shares flash chargers with passenger cars. BYD's commercial NEV sales rose 30.66% year on year to 67,158 units in January–November.",
+    "note": "Average C-rate is ΔSOC/time: 60% in 8 minutes is 0.6/(8/60) = 4.5C, while 87% in 15 minutes is ≈ 3.5C, showing the current is tapered at high SOC. The battery capacity is not given, so the absolute charging power is unknown."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/24/byd-commercial-vehicles-enter-flash-charging-era/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-19-equipmake-hillcrest-800v-inverter",
+   "date": "2026-12-19",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "Equipmake とHillcrest、大型車向け800Vインバーターを共同開発　ピーク効率99.7%、サージ電圧を50%→4%に",
+    "summary": "英Equipmakeとパワーエレクトロニクスの加Hillcrestは、大型EVとオフハイウェイ機械向けの800V駆動用インバーターを共同開発する。Hillcrestによると試験室でのピーク効率は99.7%で、従来のSiCインバーターとのベンチ比較でモーター端子の電圧オーバーシュートが約50%から4%に、高周波ノイズが約25dB下がった。同じ航続距離をより小さい電池で実現できるとしており、最初の試作品は2027年半ばの予定。",
+    "note": "損失は P_loss = P·(1−η)。300kW出力（仮定値）で η=99.7%なら0.9kW、η=98.5%（仮定値）なら4.5kW。端子のピーク電圧は V_pk ≈ V_dc·(1+OS)で、800V・OS 50%なら約1,200V、OS 4%なら約832Vとなり、モーター巻線の絶縁負担（部分放電）とベアリング電食のリスクが下がる。25dBの低減は振幅で約1/18。"
+   },
+   "en": {
+    "title": "Equipmake and Hillcrest develop an 800 V inverter for heavy vehicles: 99.7% peak efficiency, overshoot cut from 50% to 4%",
+    "summary": "UK-based Equipmake and power-electronics firm Hillcrest are developing an 800 V traction inverter for heavy-duty EVs and off-highway machinery. Hillcrest reports 99.7% peak efficiency in the lab, and in bench tests against a conventional SiC inverter, motor-terminal voltage overshoot fell from about 50% to 4% and high-frequency emissions dropped by about 25 dB. The companies say this could allow smaller battery packs for the same range, with a first prototype expected in mid-2027.",
+    "note": "Loss is P_loss = P·(1−η). At 300 kW (assumed), η = 99.7% gives 0.9 kW and η = 98.5% (assumed) gives 4.5 kW. Terminal peak voltage is V_pk ≈ V_dc·(1+OS): about 1,200 V at 800 V with 50% overshoot versus about 832 V at 4%, reducing insulation stress (partial discharge) in the motor windings and the risk of bearing erosion. A 25 dB reduction is about 1/18 in amplitude."
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/19/equipmake-and-hillcrest-target-smaller-batteries-with-new-800v-inverter/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-resonac-infineon-200mm-sic-epi",
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "レゾナック、インフィニオンに200mm SiCエピタキシャルウェハーを複数年供給",
+    "summary": "インフィニオンとレゾナックは、200mm（8インチ）SiCエピタキシャル材料の新たな複数年供給契約を結んだ。インフィニオンのSiC生産を150mmから200mmへ移行させるためのもので、調達先を増やして供給網を強くする狙い。用途は電動車、再生可能エネルギー、AIデータセンターの電源などとしている。",
+    "note": "ウェハー面積は直径の2乗に比例し、(200/150)²≈1.78倍。端部ロスを無視すれば1枚あたりのチップ数も約1.8倍になり、チップ単価の低減につながる。SiC MOSFETはSi IGBTより導通・スイッチング損失が小さく、インバーター効率の向上に効く（一般論）。"
+   },
+   "en": {
+    "title": "Resonac to supply Infineon with 200 mm SiC epitaxial wafers under a multi-year deal",
+    "summary": "Infineon and Resonac signed a new multi-year supply agreement for 200 mm (8-inch) silicon carbide epitaxial material. It supports Infineon's move from 150 mm to 200 mm SiC production and diversifies its sources to strengthen the supply chain. Target uses include electric vehicles, renewable energy and AI data center power.",
+    "note": "Wafer area scales with diameter squared: (200/150)² ≈ 1.78×. Ignoring edge loss, chips per wafer rise by about 1.8×, lowering cost per chip. SiC MOSFETs have lower conduction and switching losses than Si IGBTs, which improves inverter efficiency (general principle)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/24/420628.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-mcc-jsw-6inch-gan-substrate",
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "三菱ケミカルと日本製鋼所、低欠陥の6インチGaN基板を開発　低圧酸性アモノサーマル法で4インチから大口径化",
+    "summary": "三菱ケミカルと日本製鋼所は、パワー半導体用の窒化ガリウム（GaN）単結晶基板を4インチから6インチに大口径化した。製法は東北大学との共同研究に基づく低圧酸性アモノサーマル法で、時間をかけて結晶を育てることで欠陥を減らす。JSW室蘭製作所には2021年5月に量産実証設備が完成し、同年11月に4インチ結晶の成長を確認していた。用途としてデータセンター、EV、通信・レーダー用高周波デバイスを挙げている。",
+    "note": "基板面積は (150/100)²=2.25倍。GaN-on-GaN（同種基板）の縦型デバイスは、Si基板上GaNより結晶欠陥が少なく高耐圧化しやすいため、車載インバーター級の電圧への適用が期待される（一般論、車載採用の時期は記事に記載なし）。"
+   },
+   "en": {
+    "title": "Mitsubishi Chemical and JSW develop a low-defect 6-inch GaN substrate, scaling up from 4 inches with a low-pressure acidic ammonothermal method",
+    "summary": "Mitsubishi Chemical and Japan Steel Works have scaled their gallium nitride (GaN) single-crystal substrate for power semiconductors from 4 inches to 6 inches. The low-pressure acidic ammonothermal method, based on joint research with Tohoku University, grows crystals slowly to reduce defects. A mass-production demonstration facility was completed at JSW's Muroran plant in May 2021, and 4-inch crystal growth was confirmed there that November. Target uses include data centers, EVs and high-frequency devices for communications and radar.",
+    "note": "Substrate area rises by (150/100)² = 2.25×. Vertical GaN-on-GaN devices have fewer crystal defects than GaN on silicon and can reach higher breakdown voltages, so they are expected to suit automotive inverter voltages (general principle; no timing for automotive use is given)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/23/420586.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-toyota-2027-plan-10m-hev-5-3m",
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "Global",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "トヨタ、2027年の世界生産計画は約1,000万台（約3%増）　うちHVは530万台で過半",
+    "summary": "Motor1によると、トヨタは2027年に世界で約1,000万台を生産する計画で、2026年比で約3%増える。ハイブリッド車は2026年見込みの505万台から530万台に増やす計画。Motor1の計算ではHVが計画生産台数の約53%を占める。",
+    "note": "HV比率 = 530万/1,000万 = 53%。HVの増加分は25万台で、全体の増加分（1,000万×3%/1.03≈29万台）の大半をHVが占める計算になる（概算）。"
+   },
+   "en": {
+    "title": "Toyota plans to build about 10 million vehicles in 2027 (up about 3%), with hybrids at 5.3 million, more than half",
+    "summary": "According to Motor1, Toyota plans to build about 10 million vehicles worldwide in 2027, roughly 3% more than in 2026. It plans 5.3 million hybrids, up from an estimated 5.05 million in 2026. By Motor1's calculation, hybrids would be about 53% of planned production.",
+    "note": "Hybrid share = 5.3M/10M = 53%. Hybrids add 250,000 units, which is most of the total increase (10M × 3%/1.03 ≈ 290,000 units) (rough estimate)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819840/toyota-10-million-cars-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-subaru-electric-wilderness-teaser",
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "Global",
+   "tags": [
+    "4WD"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "スバル、初の電動「Wilderness」を予告　2027年1月5日に公開",
+    "summary": "スバル欧州はSNSで、電動の「Wilderness」モデルを2027年1月5日に公開すると予告した。ベースとなるEVの車名は明かしていない。スバルのEVにはすでに悪路志向の「トレイルシーカー」（デュアルモーターAWD、2025年ニューヨークショーで公開）と、3列シートの「ゲッタウェイ」（2028年型、未発売）がある。",
+    "note": "デュアルモーターAWDは前後軸にそれぞれモーターを持ち、プロペラシャフトなしで前後配分を電気的に変えられる。前後駆動力 F_f+F_r=F_total を、前後輪の接地荷重比 W_f:W_r に近い比で配分すると両軸の摩擦円の使用率がそろい、悪路でのトラクション確保に有利（一般論）。ベース車や仕様は不明。"
+   },
+   "en": {
+    "title": "Subaru teases its first electric Wilderness model ahead of a January 5, 2027 reveal",
+    "summary": "Subaru Europe announced on social media that an electric Wilderness model will debut on January 5, 2027, without naming the base EV. Subaru's EV lineup already includes the adventure-oriented Trailseeker, a dual-motor AWD model shown at the 2025 New York show, and the three-row Getaway, a 2028 model-year SUV not yet on sale.",
+    "note": "Dual-motor AWD has a motor on each axle and can vary the front-rear split electrically without a propeller shaft. Splitting drive force F_f + F_r = F_total close to the axle load ratio W_f:W_r evens out friction-circle use on both axles, which helps traction off-road (general principle). The base vehicle and specs are unknown."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819544/subaru-electric-wilderness-teaser/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-jeep-wrangler-eps-harness-recall-20522",
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "品質",
+    "シャシー"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ジープ「ラングラー」など2万522台をリコール　電動パワステポンプの電源ハーネス接続不良で過熱・火災のおそれ",
+    "summary": "ステランティスジャパンは12月23日、ジープ「ラングラー」「ラングラー アンリミテッド」「グラディエーター」の3車種9型式、2020年11月〜2025年3月輸入の計2万522台のリコールを国土交通省に届け出た。製造工程の不備で電動式パワーステアリングポンプと電源ハーネスが正しく接続されていないものがあり、コネクターの抵抗が増えて周辺部品が過熱し、最悪の場合は火災になる。全車で接続状態を点検し、不適切なら両部品を交換する。不具合1件、事故1件が報告されている。",
+    "note": "接触部の発熱は P = I²·R。電流80A（仮定値）で接触抵抗が1mΩから10mΩ（仮定値）に増えると、発熱は6.4Wから64Wへ10倍になる。電動油圧式のポンプは据え切りなど高負荷時に大電流を流すため、接続不良の影響が表れやすい（推測）。"
+   },
+   "en": {
+    "title": "Jeep recalls 20,522 Wrangler and related models in Japan: poor power-harness connection to the electric power steering pump can overheat and cause fire",
+    "summary": "On December 23, Stellantis Japan filed a recall with MLIT for 20,522 vehicles across three models and nine types: the Jeep Wrangler, Wrangler Unlimited and Gladiator imported from November 2020 to March 2025. Due to an improper manufacturing process, some electric power steering pumps are not properly connected to their power harness, so connector resistance rises and nearby parts overheat, which in the worst case can lead to fire. All vehicles will be inspected, and both parts replaced if the connection is faulty. One defect and one accident have been reported.",
+    "note": "Contact heating is P = I²·R. At 80 A (assumed), if contact resistance rises from 1 mΩ to 10 mΩ (assumed), heat rises tenfold from 6.4 W to 64 W. An electro-hydraulic pump draws high current under heavy load such as steering at standstill, so a poor connection shows up more easily (speculation)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/26/420731.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-kba-audi-cariad-l4-autobahn-test",
+   "date": "2026-12-24",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "EU",
+   "tags": [
+    "規制",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "独KBA、アウディとCariadにアウトバーンでのレベル4公道試験を承認　130km/hまで、120秒以内の引き継ぎ条件",
+    "summary": "ドイツ連邦自動車庁（KBA）は12月22日、アウディとCariadが共同で行うレベル4自動運転システムの公道試験を承認した。ドイツの高速道路で130km/hまでの検証が可能になる一方、試験ではドライバーが120秒以内に運転を引き継げることが求められる。レベル4は、定められた運行設計領域（ODD）内で人が引き継げない状況も含めてシステムが運転を担う段階。",
+    "note": "130km/h=36.1m/sで120秒走ると約4.33km。システムは引き継ぎ要求後もこの距離を自力で安全に走り切る必要があり、その間に故障・ODD逸脱が起きた場合のミニマルリスク運転（路肩停止など）の設計が要件になる（一般論）。"
+   },
+   "en": {
+    "title": "Germany's KBA approves Audi and Cariad Level 4 testing on the Autobahn up to 130 km/h, with a 120-second takeover requirement",
+    "summary": "On December 22, Germany's Federal Motor Transport Authority (KBA) approved a joint Audi and Cariad program to test a Level 4 driving system on public roads. It allows validation at up to 130 km/h on German highways, while drivers in the tests must still retake control within 120 seconds. Level 4 means the system drives within a defined operational design domain, including situations where a human cannot realistically take over.",
+    "note": "At 130 km/h (36.1 m/s), 120 seconds covers about 4.33 km. The system must drive that distance safely on its own after a takeover request, so a minimal-risk maneuver (such as stopping on the shoulder) for faults or ODD exits during that time is a design requirement (general principle)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/819979/audi-level-4-autobahn-testing/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-mlit-support-car-2-logo",
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "国交省、「サポカー2.0」の普及啓発ロゴを決定　8つの先進安全技術でベーシックI〜IIIの3区分",
+    "summary": "国土交通省は12月22日、高度化した衝突被害軽減ブレーキやドライバーモニタリングシステムなどの普及を目的とする「サポカー2.0」のロゴを決めた。サポカー2.0は従来の「サポカー」「サポカーS」を発展させ、運転者全般に推奨する車両の区分で、従来の対象技術を含む8つの先進安全技術の搭載内容に応じて「ベーシックI」「II」「III」に分かれる。コンセプトは2026年7月に公表済みで、今後メーカーや販売店がロゴを使い認知を高める。",
+    "note": ""
+   },
+   "en": {
+    "title": "MLIT finalizes the 'Support Car 2.0' logo; eight advanced safety technologies define three tiers, Basic I–III",
+    "summary": "On December 22, Japan's MLIT finalized the logo for 'Support Car 2.0', which promotes advanced emergency braking, driver monitoring systems and other safety technologies. Support Car 2.0 builds on the earlier 'Support Car' and 'Support Car S' programs as a category recommended for all drivers, and is split into Basic I, II and III according to which of eight advanced safety technologies (including the previous ones) a car has. The concept was published in July 2026, and automakers and dealers will use the logo to raise awareness.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2166953.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-suzuki-spacia-bsm-exit-warning",
+   "date": "2026-12-21",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "ADAS"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "スズキ「スペーシア」シリーズ一部改良、BSM・RCTAを追加しスズキの軽で初の降車時警報を装備",
+    "summary": "スズキはスペーシア、スペーシアカスタム、スペーシアギアを一部改良し、12月21日に発売した。後方から近づく車両を検知するブラインドスポットモニターとリヤクロストラフィックアラートを加え、スズキの軽自動車で初めて降車時の警報機能を付けた。スズキの軽で初めてE10ガソリンにも対応し、価格はスペーシアが155万7,600円（HYBRID G・2WD）から。",
+    "note": ""
+   },
+   "en": {
+    "title": "Suzuki updates the Spacia range with blind-spot monitoring, rear cross-traffic alert and its first kei-car exit warning",
+    "summary": "Suzuki updated the Spacia, Spacia Custom and Spacia Gear and put them on sale on December 21. It added blind-spot monitoring and rear cross-traffic alert to detect vehicles approaching from behind, plus an exit warning, a first for a Suzuki kei car. The range is also Suzuki's first kei car to accept E10 gasoline, and prices start at ¥1,557,600 for the Spacia (HYBRID G, 2WD).",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/21/420496.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-etc-security-standard-change-2031",
+   "date": "2026-12-22",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "ETCのセキュリティ規格を2031年度末に変更、旧規格車載器は順次使用不可に　2027年4月から新規セットアップ停止",
+    "summary": "国土交通省と高速道路会社6社、ITSサービス高度化機構は12月22日、決済情報保護のためETCセキュリティ規格を2031年度末に変更すると発表した。変更後に新規格専用のETCカードへ更新されると、旧規格車載器では認証エラーでバーが開かなくなる。旧規格車載器は2027年4月1日に新規セットアップ、2030年度末に再セットアップの受付を停止する。",
+    "note": ""
+   },
+   "en": {
+    "title": "Japan will change the ETC security standard at the end of FY2031; old on-board units will gradually stop working, with new setups halted from April 2027",
+    "summary": "On December 22, MLIT, six expressway companies and the ITS Technology Enhancement Association announced that the ETC security standard will change at the end of FY2031 to protect payment data. Once cards are renewed to new-standard-only versions, old on-board units will fail authentication and the toll gate bar will not open. New setups of old-standard units stop on April 1, 2027, and re-setups stop at the end of FY2030.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2166926.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-india-etruck-import-duty-40pct",
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "IN",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "インド、電動トラックの輸入関税引き上げを検討　SIAMは基本関税10%→40%（ICE車と同水準）を提案",
+    "summary": "インド政府は2027-28年度予算の策定にあたり、国内生産を守るため電動トラックの輸入関税引き上げを検討している。Mintの報道によると、インド自動車工業会（SIAM）は電動トラックの基本関税（BCD）を10%からICEトラックと同じ40%に上げるよう提案した。政府のVahanデータでは、三一（Sany）は2026-27年度の最初の5カ月で電動トラクター722台を販売し、前年度通年の5台から急増した。",
+    "note": ""
+   },
+   "en": {
+    "title": "India weighs higher import duty on electric trucks; SIAM proposes raising basic customs duty from 10% to 40%, matching ICE trucks",
+    "summary": "As it finalizes the FY2027–28 Union Budget, the Indian government is considering higher import duties on electric trucks to protect domestic manufacturing. According to Mint, the Society of Indian Automobile Manufacturers (SIAM) has proposed raising the basic customs duty on electric trucks from 10% to 40%, the same as for ICE trucks. Government Vahan data show Sany sold 722 electric tractors in the first five months of FY2026–27, up from just five in all of FY2025–26.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/23/india-considers-raising-import-duty-on-electric-trucks/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-waymo-7000-vehicles-15-cities",
+   "date": "2026-12-23",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "ADAS"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "Waymo、無人タクシーが米国15都市で7,000台超に　週700万マイル超・約100万回の乗車",
+    "summary": "Alphabet傘下のWaymoは、米国で運行する無人タクシーが7,000台を超え、15都市に広がったと発表した。2026年初めは5都市で、1年で商用展開の規模を3倍にした。ロボタクシーは毎週700万マイル超を走り、約100万回の乗車を提供している。",
+    "note": "1台あたりの走行距離は 700万/7,000=1,000マイル/週（約1,610km/週、1日約230km）。1乗車あたりの平均は約7マイル（空車回送分を含むため、実際の乗車距離はこれより短い：推測）。"
+   },
+   "en": {
+    "title": "Waymo tops 7,000 driverless taxis across 15 US cities, covering over 7 million miles and nearly 1 million rides a week",
+    "summary": "Alphabet-owned Waymo said it now operates over 7,000 driverless taxis across 15 US cities, up from five cities at the start of 2026, tripling its commercial footprint during the year. Its robotaxis travel over seven million miles a week and deliver nearly one million rides.",
+    "note": "Per vehicle that is 7M/7,000 = 1,000 miles a week (about 1,610 km a week, about 230 km a day). That averages about 7 miles per ride (this includes empty repositioning, so actual trip length is shorter: speculation)."
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/819871/waymo-7000-driverless-taxis/"
     }
    ]
   }
