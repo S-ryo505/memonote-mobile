@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:50:17+09:00",
+ "updated": "2026-12-28T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17174,6 +17174,65 @@
     {
      "name": "InsideEVs",
      "url": "https://insideevs.com/news/819871/waymo-7000-driverless-taxis/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-jp-fy2027-budget-cev-110bn",
+   "date": "2026-12-25",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制",
+    "電池",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "2027年度政府予算案を閣議決定：CEV補助金1100億円を当初予算に計上、フィジカルAI・ロボット関連は約1.2兆円",
+    "summary": "政府は12月25日に2027年度予算案を閣議決定し、EV・PHEV・FCVの購入補助（CEV補助金）として1100億円を計上した。金額は2025年度補正予算と同じだが、補正ではなく当初予算に組み込み、補助単価も見直す。経産省は補助金に頼らない市場への移行の道筋と支援期間を2027年度中に決めるとしており、フィジカルAI・ロボティクス関連には約1兆2000億円（うちマルチモーダルAI基盤モデル開発に8577億4000万円）が付いた。",
+    "note": "当初予算化により、年度初めから枠が見える一方、2025年度補正分は11月下旬に前倒しで受付終了しており（11/18既報）、1台あたり単価×台数=1100億円の制約は変わらない。仮に平均単価75万円なら約14.7万台分（単価は仮定値、実際の車種別単価は要確認）。2027年度中に出口（補助終了時期）を決めるため、2028年度以降の国内EV需要計画の前提として要注視。"
+   },
+   "en": {
+    "title": "Japan's cabinet approves FY2027 budget draft: ¥110bn for CEV purchase subsidies in the initial budget, about ¥1.2 trillion for physical AI and robotics",
+    "summary": "On December 25 the government approved its FY2027 budget draft, setting aside ¥110 billion for the clean-energy vehicle (CEV) purchase subsidy covering EVs, PHEVs and FCVs. The amount matches the FY2025 supplementary budget, but this time it sits in the initial budget, with per-vehicle amounts to be revised. METI says it will decide during FY2027 on a path to a market that does not rely on subsidies and on how long support will last, while physical AI and robotics received about ¥1.2 trillion, including ¥857.74 billion for multimodal AI foundation model development.",
+    "note": "Moving the subsidy into the initial budget makes the pool visible from the start of the fiscal year, but the constraint per-vehicle amount × units = ¥110bn still applies; the FY2025 supplementary pool closed early in late November (reported 11/18). At an average of ¥750,000 per vehicle that covers about 147,000 vehicles (assumed value; actual amounts by model need checking). Since the exit timing will be decided during FY2027, watch it as an input to domestic EV demand plans from FY2028."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420767.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-byd-horizon-stake-5yr-pact",
+   "date": "2026-12-27",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、地平線（Horizon Robotics）の株式を約3.9億香港ドルで追加取得：5年間の包括戦略提携に格上げ",
+    "summary": "BYDは約3億9000万香港ドル（約4980万米ドル）を投じ、地平線機器人（Horizon Robotics、HKEX: 9660）のB種普通株1億1340万株を引き受ける。両社は5年間の戦略協力枠組み協定を結び、協業範囲をスマートドライビングと半導体からエンボディドAI（身体性AI）まで広げる。",
+    "note": "取得単価は 3.9億HKD÷1.134億株 ≒ 3.44 HKD/株（記事の数値からの算出）。ADASのSoC調達先との資本関係強化で、自社開発チップと外部SoCの併用体制を維持する狙いとみられる（推測）。"
+   },
+   "en": {
+    "title": "BYD buys about HK$390 million more of Horizon Robotics, upgrading ties to a five-year comprehensive strategic partnership",
+    "summary": "BYD plans to spend about HK$390 million (about US$49.8 million) to subscribe for 113.4 million Class B ordinary shares of Horizon Robotics (HKEX: 9660). The two companies signed a five-year strategic cooperation framework agreement, widening their work from smart driving and semiconductors to embodied AI.",
+    "note": "The subscription price works out to HK$390M ÷ 113.4M shares ≈ HK$3.44 per share (calculated from the reported figures). Strengthening equity ties with an ADAS SoC supplier likely aims to keep a dual setup of in-house chips and external SoCs (speculation)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss"
     }
    ]
   }
