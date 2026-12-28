@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:05:00+09:00",
+ "updated": "2026-12-29T09:05:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17233,6 +17233,91 @@
     {
      "name": "CnEVPost",
      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-mlit-driverless-no-seat-exemption",
+   "date": "2026-12-28",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "規制",
+    "ADAS"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "国交省、運転席のない自動運転車の型式認可要件を整備　保安基準改正を12月27日に施行",
+    "summary": "国土交通省は12月25日に道路運送車両の保安基準の改正を公布し、12月27日に施行した。国連の自動運転関連規則を国内基準に取り込み、運転者席を持たない車両が型式認可を受けられる条件を定めた。対象は手動で動かす場合の速度が4mph（約6.4km/h）以下に限られる車両で、ハードウェアの基準と公道走行に必要なソフトウェアの許可は別の手続きとして扱う。報道ではテスラのCybercabが恩恵を受ける例として挙げられている。",
+    "note": "4mph×1.609=約6.4km/h。手動操作を移動・退避程度の低速に限定し、通常走行は自動運転システム（ADS）が担う前提の要件と読める（推測）。ステアリングホイール・ペダルを持たない車両では、操舵・制動の冗長系（byWireの二重化）とフォールバック（MRM：最小リスク操作）の要件がどの基準で規定されるかが設計上の論点になる。取り込まれた国連規則の番号や詳細は抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Japan's transport ministry sets type-approval conditions for driverless cars with no driver's seat; amended safety standards took effect December 27",
+    "summary": "Japan's Ministry of Land, Infrastructure, Transport and Tourism published amendments to the Road Transport Vehicle Safety Standards on December 25, and they took effect on December 27. The changes bring UN automated-driving rules into Japanese standards and define when a vehicle without a driver's seat can receive model approval. The exemption only covers vehicles that can be moved manually at 4 mph (about 6.4 km/h) or less, and hardware rules are handled separately from the software clearance needed for public roads. Coverage cites Tesla's Cybercab as one vehicle that stands to benefit.",
+    "note": "4 mph × 1.609 ≈ 6.4 km/h. The requirement appears to limit manual operation to low-speed moving or clearing the vehicle, with normal driving handled by the automated driving system (inference). For vehicles with no steering wheel or pedals, a key design question is which standards govern redundant steering and braking (dual by-wire paths) and fallback behaviour (MRM, minimal risk manoeuvre). The specific UN regulation numbers and details are not in the excerpt and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820144/japan-driverless-car-rules-tesla/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-mini-recall-106k-cluster",
+   "date": "2026-12-28",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BMW北米、MINI計10万6,405台をリコール　ソフト不具合で走行中にメーターの速度・燃料表示が消えるおそれ",
+    "summary": "BMW of North Americaは、ソフトウェアの不具合により走行中にスピードメーターと燃料計の表示が消えるおそれがあるとして、MINI 10万6,405台をリコールする（NHTSA届出番号26V821）。対象は2020〜2024年式のハードトップ、クラブマン、カントリーマン、コンバーチブルで、最も多いのは2021〜2024年式カントリーマンの3万4,172台。BMWは実際に不具合を持つ車両を対象台数の0.7%と見積もっている。",
+    "note": "0.7%×106,405≒745台が実際に不具合を持つ推定台数（記事の数値からの算出）。表示系の不具合で制動・操舵・駆動そのものではないが、FMVSS 101（操作装置・表示）の要件に関わるため、台数10万超の届出になったとみられる（推測、要確認）。"
+   },
+   "en": {
+    "title": "BMW of North America recalls 106,405 Minis: a software fault can blank the speedometer and fuel gauge while driving",
+    "summary": "BMW of North America is recalling 106,405 Mini vehicles because a software fault can make the speedometer and fuel gauge go blank while driving (NHTSA campaign 26V821). The recall covers 2020-2024 Mini Hardtop, Clubman, Countryman and Convertible models, with the largest group being 34,172 Countryman models from 2021-2024. BMW estimates that only 0.7% of the vehicles actually have the defect.",
+    "note": "0.7% × 106,405 ≈ 745 vehicles estimated to actually carry the defect (calculated from the reported figures). This is a display fault rather than a braking, steering or propulsion fault, but it likely triggered a full recall because it touches FMVSS 101 (controls and displays) requirements (speculation, needs confirmation)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820182/mini-recall-cluster-fault/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-astemo-epower3-qashqai-motor-inverter",
+   "date": "2026-12-28",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "EU",
+   "tags": [
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "Astemo、日産の第3世代e-POWER向けにモーター・発電機・インバーターを供給　欧州向け改良型「キャシュカイ」に搭載",
+    "summary": "Astemoは、自社のモーター、発電機、インバーターが日産の第3世代e-POWER用電動ユニットに採用され、欧州向け改良型キャシュカイに搭載されたと発表した。ユニットはジヤトコがシステムインテグレーターとして日産に供給し、Astemoは構成部品をジヤトコに納入する。第3世代e-POWERはモーター、発電機、インバーター、減速機、増速機の5部品を一体化した「5-in-1」構成で、高速走行時の燃費を従来型より改善した。",
+    "note": "e-POWERはシリーズHVで、駆動はモーターのみ。エンジンからタイヤまでの総合効率は η = η_eng·η_gen·η_inv·η_mot（＋減速機効率）となり、高速巡航ではこの変換損失の積が燃費の不利要因になる。増速機は発電機をエンジンより高回転で回し、同じ出力P=T·ωを小さいトルクで得て発電機を小型化する狙いと考えられる（推測）。モーターと発電機は基本的に同じ構造・技術で、役割（駆動/発電）が異なると説明されている。効率値などの数値は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "Astemo supplies the motor, generator and inverter for Nissan's third-generation e-POWER, fitted to the updated European Qashqai",
+    "summary": "Astemo announced that its motor, generator and inverter have been adopted in the electric unit of Nissan's third-generation e-POWER, fitted to the updated Qashqai for Europe. JATCO supplies the unit to Nissan as system integrator, and Astemo delivers the components to JATCO. The third-generation e-POWER combines five main parts, the motor, generator, inverter, reduction gear and step-up gear, in a single \"5-in-1\" unit and improves fuel economy at highway speeds compared with the previous system.",
+    "note": "e-POWER is a series hybrid, so only the motor drives the wheels. Engine-to-wheel efficiency is η = η_eng·η_gen·η_inv·η_mot (times gear efficiency), and at highway cruising the product of these conversion losses is what hurts fuel economy. The step-up gear likely spins the generator faster than the engine, so the same power P = T·ω is produced with lower torque, allowing a smaller generator (speculation). The motor and generator are described as sharing basically the same structure and technology, with different roles (driving versus generating). Efficiency figures are not given in the article and need confirmation."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420811.html"
     }
    ]
   }
