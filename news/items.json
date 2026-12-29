@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:05:00+09:00",
+ "updated": "2026-12-30T09:00:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17318,6 +17318,105 @@
     {
      "name": "Response",
      "url": "https://response.jp/article/2026/12/28/420811.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-nhtsa-tesla-door-handle-ea-3-7m",
+   "date": "2026-12-29",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "品質"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "NHTSA、テスラの電子ドアハンドル調査を技術分析（EA）に格上げ　対象を17万4,290台から約370万台へ拡大",
+    "summary": "NHTSAは2025年9月に始めたテスラの電子ドアハンドル調査をエンジニアリング分析に移し、対象を2021年型モデルYの17万4,290台から推定370万台（約21倍）に広げた。対象は2013〜2026年型モデルS、2016〜2026年型モデルX、2017〜2026年型モデル3、2020〜2026年型モデルY、2023〜2026年型サイバートラック。NHTSAにはハンドルが作動しなくなったという苦情が34件あり、うち29件は人が車内に閉じ込められたとしている。",
+    "note": "報道によると、高電圧系がオフのときドアハンドルとラッチは12V補機電池だけで動く。12V電池の電圧が作動下限を下回ると電動ラッチが解除できず、機械式の非常解除を知らない乗員（特に後席の子ども）が閉じ込められる構図。対策として電圧監視による事前警告や、電源喪失時でも外側から開けられる機械的解除経路の確保が論点になる（推測）。中国GB 48001などドア非常開放の規制強化と同じ流れ。リコールに至るかは要確認。"
+   },
+   "en": {
+    "title": "NHTSA upgrades its Tesla electronic door handle probe to an engineering analysis, expanding it from 174,290 to about 3.7 million vehicles",
+    "summary": "NHTSA has moved its Tesla electronic door handle investigation, opened in September 2025, to an engineering analysis and widened it from 174,290 units of the 2021 Model Y to an estimated 3.7 million vehicles, about 21 times as many. It now covers the 2013-2026 Model S, 2016-2026 Model X, 2017-2026 Model 3, 2020-2026 Model Y and 2023-2026 Cybertruck. The agency has 34 complaints of handles that stopped working, 29 of which say someone was trapped inside.",
+    "note": "According to the reports, when the high-voltage system is off, the door handles and latches run only on the 12 V auxiliary battery. If that battery's voltage drops below the actuator's working limit, the electric latch cannot release, and occupants who do not know the mechanical emergency release (especially children in the rear) can be trapped. Likely discussion points are early warnings based on voltage monitoring and a mechanical path to open the door from outside after power loss (speculation). It fits the same trend as tighter emergency door-opening rules such as China's GB 48001. Whether it leads to a recall needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/820354/tesla-door-handle-probe-expanded/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-china-2027-nev-subsidy-direct-6pct",
+   "date": "2026-12-29",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "中国、2027年の買い替え補助を改定：NEVの新規購入にも6%補助、ガソリン乗用車は対象外に",
+    "summary": "中国の国家発展改革委員会（NDRC）と財政部は12月28日付の共同通知で、2027年の大規模設備更新・消費財買い替え政策の調整を公表した。中央政府の補助を買い替えだけでなくNEVの新規購入にも広げて6%を補助し、新エネルギーのピックアップトラックを対象に加える一方、従来のガソリン乗用車への補助は終了する。乗連会（CPCA）の崔東樹秘書長は、2027年の乗用車小売の伸び予測を約2%から約3%（1,900万台）に、NEVの小売浸透率予測を約75%に引き上げた。",
+    "note": "崔氏は、ガソリン車を補助から外すことが国内市場と輸出の重荷になるとの見方も示している。補助率6%の上限額や適用期間は記事の抜粋に記載がなく要確認。"
+   },
+   "en": {
+    "title": "China revises its 2027 trade-in program: a 6% subsidy now also covers direct NEV purchases, while gasoline passenger cars are dropped",
+    "summary": "China's National Development and Reform Commission (NDRC) and Ministry of Finance released a joint notice dated December 28 adjusting the 2027 large-scale equipment upgrade and consumer goods trade-in policy. Central subsidies are extended from trade-ins to direct purchases of new NEVs at 6%, new energy pickup trucks are added, and incentives for conventional gasoline passenger cars end. CPCA secretary-general Cui Dongshu raised his 2027 passenger car retail growth forecast from about 2% to about 3% (19 million units) and expects NEV retail penetration of about 75%.",
+    "note": "Cui also said that excluding gasoline cars from the subsidy will weigh on the domestic market and exports. The cap on the 6% subsidy and the application period are not stated in the excerpts and need confirmation."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/?ref=rss"
+    },
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/29/cpca-cui-china-2027-auto-subsidy-policy-beats-expectations-raises-forecasts/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-alpine-a390-rear-inverter-stop-drive",
+   "date": "2026-12-29",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "アルピーヌ「A390」約2,200台に使用停止指示　後軸インバーターの過熱で火災のおそれ",
+    "summary": "ルノーは、後軸モーター用インバーターに過熱して火災につながるおそれのある不具合が見つかったとして、世界で約2,200台のアルピーヌA390の所有者に直ちに運転をやめるよう求めた。うちフランスは1,152台で、12月24日にアルピーヌのアプリでリコール（社内コード0FJ2）が通知された。対象は2026年型のGTとGTSとみられ、対象車は自走で整備工場に持ち込まないよう指示されている。",
+    "note": "インバーターの損失はおおむね P_loss ≈ P_cond + P_sw（導通損失 ≈ I_rms²·R_on、スイッチング損失 ∝ f_sw·V_dc·I）で、素子の接合温度は T_j = T_coolant + P_loss·R_th で決まる。部品不良で R_on や熱抵抗 R_th が増えると T_j が上がり、過熱から火災に至る経路が考えられる（推測）。不具合部品の具体名や原因は記事に記載がなく要確認。後軸インバーターが停止すると後輪駆動力を失い、AWD制御にも影響する。"
+   },
+   "en": {
+    "title": "Alpine tells owners of about 2,200 A390s to stop driving over a rear-axle inverter that can overheat and cause a fire",
+    "summary": "Renault has asked owners of about 2,200 Alpine A390s worldwide to stop driving immediately after finding a fault in the rear-motor inverter that can overheat and create a fire risk. Of these, 1,152 cars are in France, where the recall (internal code 0FJ2) was announced through the Alpine app on December 24. The affected cars appear to be 2026 model year GT and GTS versions, and owners are told not to drive them to the workshop under their own power.",
+    "note": "Inverter losses are roughly P_loss ≈ P_cond + P_sw (conduction loss ≈ I_rms²·R_on, switching loss ∝ f_sw·V_dc·I), and the junction temperature is T_j = T_coolant + P_loss·R_th. If a faulty part raises R_on or the thermal resistance R_th, T_j rises, which is a possible path from overheating to fire (speculation). The specific faulty component and root cause are not given in the articles and need confirmation. If the rear inverter shuts down, the rear wheels lose drive, which also affects AWD control."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall/"
+    },
+    {
+     "name": "electrive",
+     "url": "https://www.electrive.com/2026/12/29/alpine-a390-recall-manufacturer-issues-immediate-driving-ban-for-esuv/"
     }
    ]
   }
