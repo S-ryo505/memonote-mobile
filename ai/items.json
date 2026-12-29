@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:05:00+09:00",
+  "updated": "2026-12-29T09:10:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -13486,6 +13486,96 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-claude-3d-builds-beta",
+      "date": "2026-12-29",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "仕事で使える",
+        "画像・動画",
+        "モデル"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Anthropic、対話で3Dモデルを作る「Claude 3D Builds」β版を公開　物理シミュレーションでの動作確認や簡易強度評価にも対応",
+        "summary": "Anthropicは12月21日、ClaudeのArtifacts機能の一つとして「Claude 3D Builds」のβ版を公開した。寸法・特徴・製作方法を文章で伝えると3Dモデルを生成し、チャットやモデル上へのコメントで修正、旧版への復元もできる。物理シミュレーションによる動作確認と簡易的な強度評価を備え、出力データは3Dプリンタ用ソフトや他のCADで読み込める。",
+        "note": "仕事での使いどころ：治具・ブラケット・試作カバーなどの形状案を、CAD担当に依頼する前に自分で叩き台として作り、寸法の議論に使う。注意点：強度評価は「簡易的」とされており、設計検証の代わりにはならない（精度・解析条件は要確認）。出力形式（STEP等に対応するか）や、社外サービスに図面・寸法情報を入れてよいかは社内規程と合わせて要確認。"
+      },
+      "en": {
+        "title": "Anthropic releases Claude 3D Builds in beta, creating 3D models through conversation, with physics simulation and basic strength checks",
+        "summary": "On December 21, Anthropic released a beta of Claude 3D Builds as part of Claude's Artifacts feature. You describe the features, dimensions and intended manufacturing method in plain language, and it generates a 3D model that you can revise through chat or by commenting directly on the model, with the option to restore earlier versions. It also offers physics simulation to check motion and a simple strength evaluation, and the exported data can be opened in 3D-printer software or other CAD tools.",
+        "note": "How to use it at work: sketch a first draft of a jig, bracket or prototype cover yourself before asking the CAD team, and use it to discuss dimensions. Caveats: the strength evaluation is described as 'simple' and is no substitute for design verification (accuracy and analysis conditions need checking). Also confirm which export formats are supported (e.g. STEP) and whether company rules allow entering drawings or dimensions into an external service."
+      },
+      "src": [
+        {
+          "name": "MONOist（ITmedia）",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-claude-desktop-umber-finch",
+      "date": "2026-12-29",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Claude Desktopの端末確認テスト「Umber Finch」に批判　153件のシステム照会とキーボード・マウス操作の追跡が指摘され、Anthropicが停止",
+        "summary": "Windows版Claude Desktopをオフラインで調べたXユーザーが、「Umber Finch」というモジュールが153件のシステム照会を行い、136項目の報告を作っていたと公表した。テスト中にキーボードやマウスの操作も追跡していたとされ、Anthropicはこの端末確認機能を停止した。AnthropicのAddy Osmani氏は、アカウントの大量不正作成を見つける目的で、チャット内容は読んでいないと説明している。",
+        "note": "仕事での使いどころ：社内PCにAIデスクトップアプリを入れる際、情シスと「アプリが端末から何を収集するか」を確認項目に加えるきっかけになる。注意点：収集内容は第三者ユーザーの調査に基づく報道で、Anthropicの公式な詳細説明は記事抜粋にない（要確認）。同じ報告では、Claude CodeがGitデータなどを別に収集しているとも指摘されており、開発用途では対象データを要確認。"
+      },
+      "en": {
+        "title": "Claude Desktop's 'Umber Finch' device-check test draws criticism after it was found running 153 system queries and tracking keyboard and mouse activity; Anthropic shuts it down",
+        "summary": "An X user who examined the Windows version of Claude Desktop offline reported that a module called 'Umber Finch' ran 153 system queries and produced a report with 136 fields. It was also said to track keyboard and mouse activity during testing, and Anthropic has since disabled the device verification feature. Anthropic's Addy Osmani said the module was meant to detect account farms and did not read users' chats.",
+        "note": "How to use it at work: when installing AI desktop apps on company PCs, add 'what does the app collect from the device?' to the checklist you review with IT. Caveats: the details come from a third-party user's analysis as reported, and the excerpt contains no detailed official explanation from Anthropic (needs checking). The same report says Claude Code separately collects data such as Git data, so check what is collected in development use."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-us-export-controls-act-law",
+      "date": "2026-12-29",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "トランプ米大統領、AI半導体の輸出規制強化法に署名しないが拒否権も使わず　法律として成立へ",
+        "summary": "米議会が先週全会一致で可決した「Export Controls Modernization Act of 2026」について、トランプ大統領は署名しないものの拒否権は行使せず、成立を認めると表明した。法案はNvidiaの最先端「Blackwell」チップの中国への販売を禁じ、政権が特定チップの対中販売を許可する場合は議会への通知を求める。大統領は投稿で、この法律は対中関係に深刻な損害を与えると批判した。",
+        "note": "仕事での使いどころ：AI用GPUや車載向け高性能半導体の調達・納期リスクを見積もる際の前提情報になる。注意点：施行日や対象チップの詳細な範囲は記事抜粋に記載がなく要確認。分析会社は、輸出規制や中国のレアアース規制で2027年に半導体不足が深まる可能性を指摘しているが、影響の大きさは推測の段階。"
+      },
+      "en": {
+        "title": "Trump won't sign the tougher AI chip export control bill but won't veto it either, so it will become law",
+        "summary": "President Trump said he will not sign the Export Controls Modernization Act of 2026, which Congress passed unanimously last week, but will let it become law without a veto. The law bans sales of Nvidia's most advanced Blackwell chips to China and requires the administration to notify Congress when it allows certain chip sales to China. In his post, the president criticized the law as seriously damaging relations with China.",
+        "note": "How to use it at work: treat this as background when estimating procurement and lead-time risks for AI GPUs and high-performance automotive chips. Caveats: the excerpts do not give the effective date or the exact scope of covered chips (needs checking). Analysts say export curbs and China's rare-earth restrictions could deepen the chip crunch in 2027, but the size of the impact is still speculative."
+      },
+      "src": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
         }
       ]
     }
