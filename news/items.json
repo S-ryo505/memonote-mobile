@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:00:00+09:00",
+ "updated": "2026-12-31T08:58:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17417,6 +17417,121 @@
     {
      "name": "electrive",
      "url": "https://www.electrive.com/2026/12/29/alpine-a390-recall-manufacturer-issues-immediate-driving-ban-for-esuv/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-jlr-range-rover-rear-toe-link-recall",
+   "date": "2026-12-30",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "シャシー",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "JLR北米、2027年型レンジローバー/レンジローバー スポーツ1万5,107台をリコール　リヤのトーリンクに不具合",
+    "summary": "NHTSAのリコール番号26V830で、2026年8月10日〜11月11日に生産された2027年型の計1万5,107台（スポーツ8,183台、レンジローバー6,924台）が対象。不具合は後輪のアライメントを保持するリヤ・トーリンク1部品に限られ、JLR北米が12月17日にNHTSAへ届け出た。販売店で無償点検を行う。",
+    "note": "後輪トー角δ_rは後輪スリップ角 α_r = β − l_r·γ/V + δ_r（符号は定義による）に直接入るため、トーリンクが変形・破損すると後輪横力 F_yr = C_r·α_r が変わり、ステア特性が変化する。定常円旋回のスタビリティファクタ K = −(m/L²)·(l_f·C_f − l_r·C_r)/(C_f·C_r)（C_f, C_r は軸あたりのコーナリングパワー）の観点では、後輪の実効コーナリングパワーC_r低下はオーバーステア方向への変化となる（一般論）。不具合の具体的な内容（強度不足・締結不良など）は記事に記載がなく要確認。"
+   },
+   "en": {
+    "title": "JLR North America recalls 15,107 2027 Range Rover and Range Rover Sport SUVs over rear toe links",
+    "summary": "NHTSA campaign 26V830 covers 15,107 model-year 2027 vehicles built between August 10 and November 11, 2026: 8,183 Range Rover Sports and 6,924 Range Rovers. The problem is limited to one part, the rear toe link that keeps each rear wheel's alignment in place, and JLR North America filed the report with NHTSA on December 17. Dealers will inspect the vehicles free of charge.",
+    "note": "Rear toe angle δ_r enters the rear slip angle directly, α_r = β − l_r·γ/V + δ_r (sign depends on convention), so a deformed or broken toe link changes the rear lateral force F_yr = C_r·α_r and therefore the handling balance. In terms of the steady-state stability factor K = −(m/L²)·(l_f·C_f − l_r·C_r)/(C_f·C_r) (C_f, C_r per axle), a lower effective rear cornering stiffness C_r shifts the car toward oversteer (general principle). The exact nature of the defect (strength, fastening, etc.) is not in the article and needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-stellantis-exits-starplus-samsung-sdi",
+   "date": "2026-12-30",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "ステランティス、サムスンSDIとの米電池合弁StarPlus Energyから撤退　49%持分をSDIへ売却",
+    "summary": "ステランティスは、2022年に設立した合弁StarPlus Energyの49%持分をサムスンSDIが買い取ることで合意したと発表した。合弁はインディアナ州ココモにEV用電池工場2棟を建設する計画で、今後はサムスンSDIが単独で所有する。",
+    "note": "OEMが電池セル内製（合弁）から外部調達に戻す動き。セル調達は容量（GWh）×セル単価（$/kWh）で費用が決まり、自社の需要が工場能力を下回ると稼働率低下による固定費負担が増えるため、需要見通しの下方修正が背景にあると考えられる（推測、記事に理由の記載は要確認）。"
+   },
+   "en": {
+    "title": "Stellantis exits its U.S. battery JV StarPlus Energy, selling its 49% stake to Samsung SDI",
+    "summary": "Stellantis said it has agreed to sell its 49% stake in StarPlus Energy, the joint venture set up in 2022, to Samsung SDI. The venture planned two EV battery plants in Kokomo, Indiana, and Samsung SDI will now be the sole owner.",
+    "note": "This is an OEM stepping back from in-house (JV) cell production toward external sourcing. Cell cost scales with capacity (GWh) × cell price ($/kWh), and when the automaker's own demand falls below plant capacity, low utilization raises the fixed-cost burden, so a lower demand outlook is a likely background (speculation; the stated reason should be confirmed)."
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-leapmotor-gotion-100gwh-3yr",
+   "date": "2026-12-30",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "CN",
+   "tags": [
+    "電池",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "零跑汽車（Leapmotor）、国軒高科と3年間100GWhの電池供給契約",
+    "summary": "Leapmotorは国軒高科（Gotion）と3年で100GWhの戦略的電池協力契約を結んだ。160万〜200万台分に相当し、過去6年間の納入実績50GWhの2倍にあたる。国軒はLeapmotor向けに累計1億個目のセルを納入した。",
+    "note": "1台あたり容量の目安：100GWh ÷ 160万〜200万台 = 約50〜62.5kWh/台（記事の数値からの計算）。年平均では約33GWh/年で、過去6年平均（50GWh÷6 ≈ 8.3GWh/年）の約4倍のペースになる。"
+   },
+   "en": {
+    "title": "Leapmotor signs a three-year, 100 GWh battery supply deal with Gotion",
+    "summary": "Leapmotor has signed a three-year, 100 GWh strategic battery cooperation agreement with Gotion High-tech. That is enough for 1.6 to 2 million vehicles and twice the 50 GWh Gotion delivered over the previous six years. Gotion has also delivered its 100 millionth cell to Leapmotor.",
+    "note": "Implied pack size: 100 GWh ÷ 1.6–2 million vehicles ≈ 50–62.5 kWh per vehicle (calculated from the article's figures). On an annual basis that is about 33 GWh/year, roughly four times the past six-year average (50 GWh ÷ 6 ≈ 8.3 GWh/year)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-honda-nissan-equity-tieup-nhk",
+   "date": "2026-12-30",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "ホンダ、日産との資本提携を検討とNHK報道　トヨタのHV提案は資本提携なしで別途進行",
+    "summary": "NHKの報道として、ホンダが日産との資本提携を検討していると伝えられた。両社は三菱自動車も交えて2024年12月〜2025年2月に経営統合を協議したが破談している。一方、トヨタによるハイブリッドの提案は資本提携を伴わずに別に進んでいるという。",
+    "note": "報道ベースで両社の公式発表はない（要確認）。"
+   },
+   "en": {
+    "title": "Honda is exploring an equity tie-up with Nissan, NHK reports; Toyota's hybrid proposal proceeds separately without a capital alliance",
+    "summary": "According to an NHK report, Honda is considering a capital tie-up with Nissan. The two companies, with Mitsubishi also involved, discussed a full merger from December 2024 to February 2025 before the talks collapsed. Separately, Toyota's hybrid proposal is moving ahead without any capital alliance.",
+    "note": "Based on media reports; neither company has made an official announcement (needs confirmation)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820398/honda-nissan-capital-alliance/"
     }
    ]
   }
