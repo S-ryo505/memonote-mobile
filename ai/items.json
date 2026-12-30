@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:10:00+09:00",
+  "updated": "2026-12-30T09:00:04+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -13576,6 +13576,68 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-gemini4-code-leak",
+      "date": "2026-12-30",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ",
+        "モデル"
+      ],
+      "prio": 3,
+      "conf": "primary",
+      "ja": {
+        "title": "Google、サイバー攻撃で「Gemini 4 Hydrogen」「Gemini 4 Carbon」のコード流出を公表　従業員の認証情報が侵入経路",
+        "summary": "Googleは12月29日（現地時間）、12月24〜25日に攻撃者が従業員の認証情報に関わる脆弱性を突いて独立したテスト環境に侵入し、提供中のGemini 4 HydrogenとGemini 4 Carbonのコードを複製したと発表した。同社は利用者データへのアクセスの形跡は見つかっていないとし、一般向けサービスへの影響もないとしている。あわせて、AI各社が同様の脅威に直面しているとして業界での連携を呼びかけた。",
+        "note": "仕事での使いどころ：Geminiを業務利用している部署には「顧客データへの影響は確認されていない」という公式見解を共有できる。自社でも、テスト・検証環境のアカウント管理（多要素認証、退職者・委託先IDの棚卸し）を見直す事例として使える。注意点：流出したのがモデルの重みを含むかどうかは明らかにされておらず要確認。今後の調査で影響範囲の説明が変わる可能性がある（推測）。"
+      },
+      "en": {
+        "title": "Google says attackers stole code for Gemini 4 Hydrogen and Gemini 4 Carbon via an employee-credential flaw",
+        "summary": "On December 29 (US time), Google announced that on December 24–25 an attacker exploited a vulnerability involving an employee's credentials, got into a standalone testing environment, and copied code for its widely available Gemini 4 Hydrogen and Gemini 4 Carbon models. Google says it found no sign that user data was accessed and that public services were not affected. It also urged the AI industry to cooperate, since other companies face similar threats.",
+        "note": "How to use it at work: you can share Google's position that no customer data impact has been found with teams using Gemini. It is also a good case for reviewing account controls on your own test environments (multi-factor authentication, audits of former-employee and contractor IDs). Caveats: it has not been made clear whether model weights were included; needs confirmation. The described scope may change as the investigation continues (speculation)."
+      },
+      "src": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-codex-cloud-ios-preview",
+      "date": "2026-12-30",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "コーディング",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "OpenAIのCodex Cloud、iPhone・iPadアプリをブラウザ上で操作確認できるプレビューに対応　Xcode不要",
+        "summary": "OpenAIのCodex Cloudで、開発中のiPhone・iPadアプリをブラウザ上で動かして確認できる対話型プレビューが使えるようになった。デスクトップとiPhone本体で利用でき、対象はChatGPT Plus、Pro、Businessで、Xcodeの準備は不要。Android・Apple Watchアプリのプレビューには対応せず、実機へのインストールには引き続きXcodeを入れたMacが必要。",
+        "note": "仕事での使いどころ：社内向けの簡易iPhoneアプリ（点検記録、チェックリストなど）の試作画面を、Mac環境を持たない担当者とも共有してレビューできる。iPhoneで試すには、クラウド環境の所有アカウントでサインインし、チャット内の非公開リンクを開く。注意点：コードがクラウド側に置かれるため、社外秘のソースを扱えるかは社内規程の確認が必要。Enterpriseプランでの提供有無は記事に記載がなく要確認。"
+      },
+      "en": {
+        "title": "OpenAI's Codex Cloud adds browser previews of iPhone and iPad apps, no Xcode needed",
+        "summary": "Codex Cloud now offers interactive previews that let you run iPhone and iPad apps under development in the browser. It works on desktop and on the iPhone itself for ChatGPT Plus, Pro, and Business users, with no Xcode setup. Android and Apple Watch apps cannot be previewed, and installing an app on a device still requires a Mac with Xcode.",
+        "note": "How to use it at work: you can share and review prototypes of simple internal iPhone apps (inspection logs, checklists) with colleagues who don't have a Mac. To try it on an iPhone, sign in with the account that owns the cloud environment and open the private link in the chat. Caveats: the code lives in the cloud, so check company rules before using confidential source code. Whether Enterprise plans are included is not stated; needs confirmation."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
         }
       ]
     }
