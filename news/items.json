@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:58:00+09:00",
+ "updated": "2027-01-01T08:58:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17532,6 +17532,129 @@
     {
      "name": "Motor1",
      "url": "https://www.motor1.com/news/820398/honda-nissan-capital-alliance/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-trump-signs-cvsa-china-car-ban-2042",
+   "date": "2026-12-31",
+   "kind": "flash",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "トランプ大統領、中国車を少なくとも2042年まで米国市場から締め出す法案に署名　商務省は期限の無期限延長が可能に",
+    "summary": "トランプ大統領が12月30日（米国時間・水曜）、中国製乗用車の米国への輸入・米国内での生産・販売を15年間（少なくとも2042年まで）禁じる法案に署名し、法律として成立した。商務省は国家安全保障を理由に乗用車の禁止期間を無期限に延長でき、中国製の大型トラック・バスへの規制も2032年まで延びる。署名前の時点でも、100%の輸入関税などにより中国ブランド車は米国で販売されていなかった。",
+    "note": "12月18日の下院最終可決（405対7）を受けた署名で、一連の「Connected Vehicle Security Act of 2026」審議の決着。米国で中国資本が関与する車両・部品を扱う場合、施行規則（商務省）の詳細は要確認。"
+   },
+   "en": {
+    "title": "Trump signs law barring Chinese cars from the U.S. market through at least 2042; Commerce can extend the ban indefinitely",
+    "summary": "President Trump signed legislation on Wednesday, December 30 (U.S. time), banning the import, U.S. production and sale of Chinese passenger vehicles for 15 years, through at least 2042. The Commerce Department may extend the passenger-car ban indefinitely on national-security grounds, and restrictions on Chinese heavy-duty trucks and buses are extended to 2032. Even before the law, no Chinese-branded vehicles were sold in the U.S., partly due to a 100% import tariff.",
+    "note": "This signature concludes the Connected Vehicle Security Act of 2026 process after the House's final 405-7 vote on December 18. Details of Commerce's implementing rules for vehicles and parts with Chinese involvement need confirmation."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/?ref=rss"
+    },
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-marelli-chapter11-plan-confirmed",
+   "date": "2026-12-31",
+   "kind": "flash",
+   "cat": "supplier",
+   "region": "Global",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "マレリ、米連邦倒産裁判所がチャプター11の再建計画を認可　40億ユーロ超の債務を削減",
+    "summary": "自動車部品大手のマレリ・ホールディングスは12月29日、米デラウェア州連邦倒産裁判所が米東部時間28日に同社の連邦倒産法第11章に基づく再建計画を認可したと発表した。債務削減額は40億ユーロ超。同社は2022年に国内で民事再生を終えた後も約6,500億円の債務が残り、2025年6月11日に日本の持ち株会社を含むグループ76社でチャプター11を申請、申請時に債権者から11億ドルのDIPファイナンスの確約を得ていた。",
+    "note": ""
+   },
+   "en": {
+    "title": "U.S. bankruptcy court confirms Marelli's Chapter 11 reorganization plan, cutting more than €4 billion of debt",
+    "summary": "Auto parts maker Marelli Holdings announced on December 29 that the U.S. Bankruptcy Court in Delaware confirmed its Chapter 11 reorganization plan on December 28 (U.S. Eastern Time), reducing debt by more than €4 billion. About ¥650 billion of debt remained even after its 2022 civil rehabilitation in Japan, so on June 11, 2025, 76 group companies including the Japanese holding company filed for Chapter 11, securing a $1.1 billion DIP financing commitment from creditors at filing.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/31/420891.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-hyundai-rear-lca-recall-26v825",
+   "date": "2026-12-31",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "US",
+   "tags": [
+    "シャシー",
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ヒョンデ/ジェネシス、米国で14,801台をリコール（NHTSA 26V825）　鋳造不良のリヤロワコントロールアームが破損のおそれ",
+    "summary": "ヒョンデとジェネシスは米国で14,801台をリコールする（NHTSAリコール番号26V825）。リヤのロワコントロールアームの鋳造時に材料の不均一が生じ、亀裂から最終的に破断するおそれがある。対象は5車種系列で、パリセード、アイオニック6 N、ジェネシスGV60などが含まれる。",
+    "note": "ロワコントロールアームは横力F_y・前後力F_x・ばね/ダンパー反力を車体へ伝える部材で、破断すると当該輪のトー・キャンバー・ホイールセンター位置が拘束されなくなり、後輪横力 F_yr = C_r·α_r が保てずヨー安定性（スタビリティファクタ K = −m/(2l²)·(l_f·C_f − l_r·C_r)/(C_f·C_r) の符号に関わる後輪側コーナリング剛性 C_r）が失われる。鋳造欠陥（巣・介在物）は疲労き裂の起点となるため、繰返し荷重下で進展して破断に至る推測。5車種の残り2車種と製造期間は要確認。"
+   },
+   "en": {
+    "title": "Hyundai/Genesis recall 14,801 vehicles in the U.S. (NHTSA 26V825) over rear lower control arms that may crack due to casting defects",
+    "summary": "Hyundai and Genesis are recalling 14,801 vehicles in the U.S. under NHTSA recall 26V825. Material irregularities from casting of the rear lower control arm can cause it to crack and eventually break. The recall covers five model lines, including the Palisade, Ioniq 6 N and Genesis GV60.",
+    "note": "The lower control arm transmits lateral force F_y, longitudinal force F_x and spring/damper reactions to the body. If it breaks, toe, camber and wheel-center position at that corner are no longer constrained, so the rear lateral force F_yr = C_r·α_r cannot be maintained and yaw stability is lost (C_r is the rear cornering stiffness that determines the sign of the stability factor K = −m/(2l²)·(l_f·C_f − l_r·C_r)/(C_f·C_r)). Casting defects such as porosity or inclusions act as fatigue-crack initiation sites that grow under cyclic loading until fracture (inference). The remaining two model lines and build dates need confirmation."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-subaru-impreza-jp-production-end",
+   "date": "2027-01-01",
+   "kind": "flash",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "戦略",
+    "4WD"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "スバル、「インプレッサ」日本仕様車の生産を2027年夏ごろに終了と発表　1992年発売から約35年",
+    "summary": "スバルは2027年1月1日、インプレッサの日本仕様車の生産を今夏に終える方針を公表した。理由は顧客ニーズの多様化など販売環境の変化を受けた商品ラインアップの見直しで、注文受付の終了時期は生産・受注状況により変わる場合があるとしている。海外市場向けの扱いには触れていない。インプレッサは1992年11月発売、現行6代目は2023年に国内発売され、2026年9月に改良を受けていた。",
+    "note": "インプレッサは水平対向エンジン＋4WDを量産小型車に展開した車種で、5代目（2016年）はSGPを初採用した。国内のスバル小型ハッチ/セダン系の後継設定は記事中に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Subaru to end production of the Japan-spec Impreza around summer 2027, about 35 years after its 1992 launch",
+    "summary": "On January 1, 2027, Subaru announced it will end production of the Japan-spec Impreza this summer. It cited a review of its lineup in response to a changing sales environment, including more diverse customer needs, and said the end of order-taking may vary with production and order status. It did not mention overseas markets. The Impreza launched in November 1992; the current sixth generation went on sale in Japan in 2023 and was updated in September 2026.",
+    "note": "The Impreza brought the boxer-engine-plus-AWD layout to a mass-market compact car, and the fifth generation (2016) was the first to use the Subaru Global Platform. The article does not mention a domestic successor (needs confirmation)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2027/01/01/420899.html"
+    },
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/2167800.html"
     }
    ]
   }
