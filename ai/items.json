@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:00:04+09:00",
+  "updated": "2026-12-31T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -13638,6 +13638,65 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-opus56-zdr-30day-retention",
+      "date": "2026-12-31",
+      "kind": "flash",
+      "cat": "tool",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "モデル",
+        "仕事で使える"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "Anthropic、Claude Opus 5.6はZDR契約企業でも入出力を30日間保存へ　Opus 5.5は対象外",
+        "summary": "Anthropicは、ゼロデータ保持（ZDR）契約を結んでいる企業であっても、Claude Opus 5.6のプロンプトと応答を標準で30日間保存する方針に変えた。理由として、標的型ジェイルブレイク、国家による諜報活動、データを使った恐喝への対策を挙げている。データは30日後に自動削除されるが、セキュリティ警報や法的義務がある場合はそれより長く残る。Opus 5.5と、Claudeアプリを使う一般利用者はこの変更の影響を受けない。",
+        "note": "仕事での使いどころ：API経由でClaudeを社内システムに組み込んでいる場合、利用モデルとデータ取扱い条件の見直し材料になる。例外の道は3つ：①社内利用や、利用者の入力を直接受け付けないアプリでの利用なら例外申請できる、②Opus 5.5に切り替える、③自動セキュリティチェックとZDRを組み合わせたベータ版「Enterprise Frontier Safeguards」を試す。注意点：機密の設計情報や顧客データを送っている場合、契約上のデータ保持条件と社内の情報管理規程に合うか、情報システム部門・法務と確認が必要。自社が例外の対象になるかどうかの基準は記事からは分からず要確認。"
+      },
+      "en": {
+        "title": "Anthropic will keep Claude Opus 5.6 prompts for 30 days, even under Zero Data Retention deals; Opus 5.5 is exempt",
+        "summary": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default, even for companies that have Zero Data Retention (ZDR) agreements. It cites protection against targeted jailbreaks, state-sponsored espionage, and data extortion. The data is deleted automatically after 30 days unless a security alert or legal obligation requires keeping it longer. Opus 5.5 and consumers using the Claude apps are not affected.",
+        "note": "How to use it at work: if you've built Claude into internal systems via the API, this is a reason to review which model you use and the data-handling terms. There are three ways around it: (1) apply for an exception if you use Opus 5.6 internally or in apps that don't take input directly from users, (2) switch to Opus 5.5, or (3) try the beta of Enterprise Frontier Safeguards, which combines automated security checks with ZDR. Caveats: if you send confidential design data or customer data, check with IT and legal whether this fits your contract and internal data rules. The article doesn't say exactly which companies qualify for the exception; needs confirmation."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-korea-ai-agent-call-guideline",
+      "date": "2026-12-31",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "all",
+      "tags": [
+        "規制",
+        "エージェント"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "韓国政府、AIエージェントからの電話に対応する緊急ガイドライン　職員の判断で切断可能に",
+        "summary": "韓国政府は、個人向けAIアシスタントが代わりに電話をかけるケースが増え、公的窓口の回線がふさがっているとして、公的機関向けの緊急ガイドラインを出した。繰り返しの発信、長時間の回線占有、暴言、AIであることを名乗らない場合などに、職員が自分の判断で通話を切ってよいとした。AIエージェントアプリ「Pickle」だけで、週間利用者は10月下旬から12月初めにかけて約50倍の約117万人に増えている。",
+        "note": "仕事での使いどころ：電話応対をAIエージェントに任せる仕組み（問い合わせ代行、予約、取引先への確認電話など）を検討する際、相手側が「AIからの電話」をどう扱うかの先行事例になる。政府はAI通話を禁止せず、提供事業者にAIであることの明示と悪用防止フィルターを求めている。注意点：これは韓国の公的機関向けの指針で、日本の企業に直接適用されるものではない。日本で同様の指針が出るかは不明（推測の域）。"
+      },
+      "en": {
+        "title": "South Korea issues emergency guidelines letting public staff hang up on AI agent calls",
+        "summary": "With more people letting personal AI assistants make calls for them, government helplines in South Korea are getting tied up, so the government issued emergency guidelines for public agencies. Staff may now decide to end a call if an AI agent calls repeatedly, ties up the line too long, uses insults, or doesn't say it is an AI. The AI agent app Pickle alone grew to about 1.17 million weekly users by early December, about 50 times its level in late October.",
+        "note": "How to use it at work: if you're considering AI agents that make phone calls (handling inquiries, bookings, confirmation calls to suppliers), this is an early example of how the other side may treat calls from an AI. The government isn't banning AI calls; it is asking providers to make clear when an AI is on the line and to filter out abuse. Caveats: these guidelines are for Korean public agencies and don't apply directly to Japanese companies. Whether Japan will issue similar guidance is unknown (speculation)."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
         }
       ]
     }
