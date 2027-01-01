@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:05:00+09:00",
+  "updated": "2027-01-01T09:05:00+09:00",
   "items": [
     {
       "id": "2026-11-26-gpt62-usage-billing-fix",
@@ -13697,6 +13697,63 @@
         {
           "name": "The Decoder",
           "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-us-pqc-priority-algorithms",
+      "date": "2026-12-31",
+      "kind": "flash",
+      "cat": "reg",
+      "level": "intermediate",
+      "tags": [
+        "セキュリティ",
+        "規制"
+      ],
+      "prio": 2,
+      "conf": "report",
+      "ja": {
+        "title": "米5機関、耐量子暗号へ優先して置き換える暗号方式を指定　DSAに加えP-256・Ed25519も早期移行を要請",
+        "summary": "ODNI・ONCD・NSA・CISA・NISTの米5機関は12月30日の共同声明で、企業が耐量子暗号（PQC）へ優先的に切り替えるべき公開鍵暗号を挙げた。対象はDSAや、IKEグループ22・23・24などの旧式Diffie-Hellman、さらにP-256とEd25519。The Decoderによると、AnthropicとOpenAIの数学研究がきっかけの一つだが、機関側はその詳細を公表していない。",
+        "note": "仕事での使いどころ：車載ECUのセキュアブート・OTA署名・V2X・社内VPNなどで使っている署名・鍵交換方式を棚卸しし、P-256/Ed25519/DSAの使用箇所を一覧にしておく。注意点：米国機関の勧告で、日本や車両の法規（UN-R155等）への直接の影響は要確認。各方式の移行期限や「どの程度危険か」の具体的な根拠は記事の要約からは読み取れない。"
+      },
+      "en": {
+        "title": "Five US agencies name the algorithms to replace first for post-quantum crypto, including P-256 and Ed25519",
+        "summary": "In a joint statement on December 30, five US agencies (ODNI, ONCD, NSA, CISA and NIST) listed the public-key algorithms companies should move to post-quantum cryptography (PQC) first. The list includes DSA, outdated Diffie-Hellman groups such as IKE groups 22, 23 and 24, and also P-256 and Ed25519. According to The Decoder, math research by Anthropic and OpenAI helped prompt the warning, but the agencies have not disclosed the details.",
+        "note": "How to use it at work: take stock of the signature and key-exchange schemes used in ECU secure boot, OTA signing, V2X and corporate VPNs, and list where P-256, Ed25519 or DSA appear. Caveats: this is US agency guidance; any direct impact on Japanese rules or vehicle regulations (e.g., UN R155) needs confirmation. The summary does not give migration deadlines or concrete evidence of how weak each scheme is."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-anthropic-security-top-priority",
+      "date": "2026-12-31",
+      "kind": "flash",
+      "cat": "biz",
+      "level": "all",
+      "tags": [
+        "セキュリティ"
+      ],
+      "prio": 3,
+      "conf": "report",
+      "ja": {
+        "title": "Anthropic、今週のハッカー侵入を阻止と説明　アモデイCEOは来年の最優先課題をセキュリティに",
+        "summary": "The Decoderによると、Googleで「Gemini 4」のコードが流出したのと同じ週に、Anthropicは攻撃者の侵入を防いだ。ダリオ・アモデイCEOは運も大きかったと述べ、優秀な開発者の一部をセキュリティ担当に移し、来年はセキュリティを最優先にするとしている。",
+        "note": "仕事での使いどころ：AI事業者を選ぶ際のセキュリティ確認項目（侵入事案の公表方針、モデルや顧客データの保護体制）を見直すきっかけにする。注意点：攻撃の手口・規模・顧客データへの影響は要約に書かれておらず要確認。「防いだ」は会社側の説明に基づく。"
+      },
+      "en": {
+        "title": "Anthropic says it kept hackers out this week; CEO Dario Amodei makes security next year's top priority",
+        "summary": "According to The Decoder, Anthropic kept attackers out in the same week that code for Google's Gemini 4 models was stolen. CEO Dario Amodei said luck can play a big role, and the company has moved some of its best developers into security roles and will make security its top priority next year.",
+        "note": "How to use it at work: use this as a prompt to review the security questions you ask AI vendors, such as how they disclose intrusions and how they protect models and customer data. Caveats: the summary does not describe the attack method, its scale or any effect on customer data, so these need confirmation. The claim that the attack was stopped comes from the company."
+      },
+      "src": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
         }
       ]
     }
