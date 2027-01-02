@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:58:00+09:00",
+ "updated": "2027-01-02T09:55:00+09:00",
  "items": [
   {
    "id": "2026-10-24-nhtsa-cyan-ads-lamp",
@@ -17655,6 +17655,665 @@
     {
      "name": "Car Watch",
      "url": "https://car.watch.impress.co.jp/docs/news/2167800.html"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-us-canada-auto-tariff-35pct",
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 3,
+   "conf": "report",
+   "ja": {
+    "title": "トランプ大統領、カナダ製の車両と主要自動車部品への関税を25%から35%へ引き上げる命令に署名",
+    "summary": "米国はカナダで生産された車両と主要部品に課す関税を25%から35%に上げる命令に署名した。課税対象はカナダ製車両のうち米国産でない部分で、発効時期は連邦官報での告示次第とされる。カナダ政府は内容を精査し対抗措置を検討すると表明した。",
+    "note": "関税額の目安：Duty = 0.35 × V × (1 − s_US)。V=車両の課税価格、s_US=米国産部品の価値比率。例：V=4万ドル、s_US=0.5（仮定値）なら 0.35×40,000×0.5=7,000ドル（25%時は5,000ドル、+2,000ドル）。米国産比率の算定方法（USMCAの原産地規則との関係）は要確認。"
+   },
+   "en": {
+    "title": "Trump signs order raising tariff on Canadian-built vehicles and core auto parts from 25% to 35%",
+    "summary": "The US signed an order raising the tariff on Canadian-built vehicles and core parts from 25% to 35%. The duty applies to the non-US content of Canadian-built vehicles, and the effective date depends on a Federal Register notice. Canada said it is reviewing the measure and will take appropriate action.",
+    "note": "Rough duty: Duty = 0.35 × V × (1 − s_US), where V is customs value and s_US the US-content share. Example with assumed V = $40,000 and s_US = 0.5: 0.35×40,000×0.5 = $7,000 (vs $5,000 at 25%). How US content is counted (vs USMCA rules of origin) needs confirmation."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-byd-dec-2026-sales-flat",
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、12月のNEV販売48万3,860台（前年同月比+15.10%）　2026年通年は前年並み",
+    "summary": "BYDの2026年12月のNEV販売は48万3,860台で、前年同月比15.10%増、前月比3.26%減だった。月次表を合計すると2026年通年は約460.6万台で、2025年（約460.2万台）とほぼ同じ水準。1〜3月は前年を大きく下回り、5月以降に前年超えへ転じた。",
+    "note": "通年値は記事の月次表を筆者が合計：2026年=4,605,774台、2025年=4,602,436台 → 伸び率=(4,605,774/4,602,436−1)×100≈+0.07%。1Q合計は2026年700,463台 vs 2025年1,000,804台（−30%）、年後半で回復した形。"
+   },
+   "en": {
+    "title": "BYD sells 483,860 NEVs in December (+15.10% YoY); full-year 2026 flat",
+    "summary": "BYD sold 483,860 NEVs in December 2026, up 15.10% year-on-year and down 3.26% month-on-month. Summing the monthly table gives about 4.606 million units for 2026, almost identical to 2025 (about 4.602 million). Sales were far below the prior year in January–March and moved above it from May.",
+    "note": "Full-year totals summed from the article's monthly table: 2026 = 4,605,774; 2025 = 4,602,436 → growth ≈ +0.07%. Q1 was 700,463 vs 1,000,804 (−30%), recovered in the second half."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-geely-2026-sales-2027-target",
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "吉利汽車、2026年販売は312万533台（+3.17%）で過去最高も目標345万台に届かず　2027年目標は350万台",
+    "summary": "吉利汽車（Geely Auto）の2026年通年販売は312万533台で前年比3.17%増、過去最高だったが年間目標の345万台には未達だった。12月単月は26万2,632台。2027年の販売目標は350万台に設定した。",
+    "note": "目標達成率=3,120,533/3,450,000≈90.5%。2027年目標350万台の達成には前年比+12.2%（3,500,000/3,120,533−1）が必要。"
+   },
+   "en": {
+    "title": "Geely Auto sold 3,120,533 cars in 2026 (+3.17%), a record but short of its 3.45M target; 2027 target set at 3.5M",
+    "summary": "Geely Auto's full-year 2026 sales reached 3,120,533 units, up 3.17% and a record high, but below its 3.45 million annual target. December sales were 262,632 units. The company set its 2027 sales target at 3.5 million.",
+    "note": "Target achievement = 3,120,533/3,450,000 ≈ 90.5%. Reaching 3.5M in 2027 requires about +12.2% growth."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-huawei-shangjie-saic-lead",
+   "date": "2027-01-01",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "CN",
+   "tags": [
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "ファーウェイ、HIMAブランド「尚界（Shangjie）」の主導権を上汽集団に移すと報道　問界に続く「軽い」協業モデル",
+    "summary": "36Krの報道によると、ファーウェイと上汽集団（SAIC）はHIMA傘下の尚界ブランドの協業形態を見直し、今後のモデルでは商品定義・デザイン・販売網・サービス網をSAICが主導する。2026年9月の問界（Aito）に続くHIMA内の協業見直しとされる。両社の公式発表ではなく、業界関係者の話に基づく報道。",
+    "note": ""
+   },
+   "en": {
+    "title": "Huawei reportedly hands leadership of HIMA brand Shangjie to SAIC in a lighter cooperation model, following Aito",
+    "summary": "According to 36Kr, Huawei and SAIC are revising their Shangjie cooperation so that SAIC leads product definition, design, retail channels and the service network for future models. It follows the September 2026 change to the Aito cooperation model within HIMA. The report cites industry sources, not an official announcement.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/huawei-hands-shangjie-leadership-to-saic-report/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-miit-supplier-payment-inspection",
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "CN",
+   "tags": [
+    "規制",
+    "戦略"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "中国MIITと市場監管総局、BYD・賽力斯・上汽と電池の欣旺達・中創新航でサプライヤー支払期日の現地検査",
+    "summary": "工業情報化部（MIIT）は国家市場監督管理総局（SAMR）と合同で、第三者機関の専門家によるサプライヤー支払条件の現地監督検査を行ったと発表した。対象は完成車のBYD・賽力斯（Seres）・上汽と、電池メーカーの欣旺達（Sunwoda）・中創新航（CALB）。11月には中国汽車工業協会（CAAM）がMIITの委託で主要完成車17社の支払評価を公表している。",
+    "note": "出典はMIITの声明を伝えた報道（conf=primaryは声明ベースとして扱った）。中国では2025年に主要OEMが「支払期日60日以内」を表明しており、今回の検査はその履行確認と推測（要確認）。"
+   },
+   "en": {
+    "title": "China's MIIT and SAMR conduct on-site checks of supplier payment terms at BYD, Seres, SAIC, Sunwoda and CALB",
+    "summary": "MIIT said it worked with SAMR and third-party experts to carry out on-site supervisory inspections of payment-term management at automakers BYD, Seres and SAIC and battery makers Sunwoda and CALB. In November, CAAM, commissioned by MIIT, published an annual payment assessment covering 17 major automakers.",
+    "note": "Based on a report of MIIT's statement. Major Chinese OEMs pledged in 2025 to pay suppliers within 60 days; this inspection is presumably a compliance check (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-byd-gods-eye-c-city-noa-ota",
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "CN",
+   "tags": [
+    "ADAS",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "BYD、エントリー向け「天神之眼C」に市街地ナビ支援を無償OTA　約300万台が対象、1万ドル未満の「シーガル」も",
+    "summary": "BYDは12月27日、同社最大規模の運転支援OTAを開始し、最下位システムの天神之眼C（God's Eye C）に市街地ナビゲーション支援を追加した。対象は中国の約300万台で、価格1万ドル未満のシーガル（海鴎）も含む。第1弾は方程豹 豹7、漢、宋Pro、ドルフィン、シーライオン06などから配信した。",
+    "note": "天神之眼Cはカメラ主体の構成とされ、市街地NOAは交差点・右左折・信号判断を含むため、高速道路NOAより認識・計画の要求が高い。制御面では横方向（EPSへの操舵角/トルク指令）と縦方向（駆動/回生/摩擦ブレーキ配分）の協調が要る。センサー構成・演算チップの詳細はこの記事からは不明（要確認）。"
+   },
+   "en": {
+    "title": "BYD adds free city navigation assist to entry-level God's Eye C via OTA, covering about 3 million cars including the sub-$10K Seagull",
+    "summary": "On December 27 BYD began its largest driver-assistance OTA update, adding city navigation assistance to its entry-level God's Eye C system. It covers about 3 million vehicles in China, including the Seagull priced under $10,000. The first wave includes the Fang Cheng Bao Tai 7, Han, Song Pro, Dolphin and Sealion 06.",
+    "note": "City NOA handles intersections, turns and signals, so perception and planning demands exceed highway NOA. On the control side it needs coordinated lateral (EPS angle/torque commands) and longitudinal (drive/regen/friction-brake blending) control. Sensor set and compute chip are not stated here (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Electrek",
+     "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-mitsubishi-pajero-phev-mech-4wd",
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "4WD"
+   ],
+   "prio": 3,
+   "conf": "rumor",
+   "ja": {
+    "title": "三菱、新型「パジェロ」のPHEV版を検討　機械式4WDを維持する方向と技術者コメント",
+    "summary": "三菱の技術者のコメントから、新型パジェロにPHEVを設定する場合も、悪路走行向けに機械式の4WDを残す方向と報じられた。現行パジェロは2026年12月17日に日本で発売され、2.4Lターボディーゼル（約200hp・354lb-ft）と8速ATのみ、牽引能力は3,500kg（ブレーキ付き）。パジェロとトライトンの共通プラットフォームでハイブリッドPTを少なくとも12か月試験しているとされる。",
+    "note": "機械式4WDを残す意味：エンジン→変速機→トランスファー→前後デフと機械的に結ばれるため、低μ・高負荷でも駆動力を前後に確実に配分できる。車輪トルク T_w = T_e·i_g·i_t·i_f·η（i_g=変速比、i_t=トランスファー比（Lo時）、i_f=終減速比）。Lo比2.5程度（仮定値）なら同じエンジントルクで車輪トルクが約2.5倍。後軸モーターだけのe-4WDでは連続高負荷でモーター・インバーターの熱制約が出やすい（一般論・推測）。PHEVの具体的構成は未発表。単位換算：354lb-ft×1.3558≈480N·m。"
+   },
+   "en": {
+    "title": "Mitsubishi considering a Pajero PHEV that keeps mechanical 4WD, engineer comments suggest",
+    "summary": "Engineering comments indicate that any plug-in hybrid version of the new Pajero would keep mechanical 4WD for demanding off-road use. The current Pajero went on sale in Japan on December 17, 2026 with only a 2.4-liter turbodiesel (about 200 hp, 354 lb-ft) and an eight-speed automatic, rated to tow 3,500 kg braked. Mitsubishi has reportedly tested hybrid powertrains on the shared Pajero/Triton platform for at least 12 months.",
+    "note": "Why keep mechanical 4WD: engine, gearbox, transfer case and front/rear differentials are mechanically linked, so drive torque is reliably split front/rear on low-mu, high-load terrain. Wheel torque T_w = T_e·i_g·i_t·i_f·η; a low-range ratio of about 2.5 (assumed) multiplies wheel torque by ~2.5. A rear-motor-only e-4WD tends to hit motor/inverter thermal limits under sustained load (general point, speculative). The PHEV layout is not announced. 354 lb-ft ≈ 480 N·m."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820277/mitsubishi-pajero-phev-4wd/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-vw-golf-r-torque-vectoring-fuji",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "4WD",
+    "制御",
+    "シャシー",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "VW「ゴルフR」8.5世代をサーキット試乗　4MOTION＋後軸「Rパフォーマンストルクベクタリング」とDCC",
+    "summary": "Car Watchが富士スピードウェイのショートコースで改良型ゴルフR/ゴルフGTIを比較した。ゴルフRのEA888 Evo4はGTIの圧縮比9.6を9.3に下げ大型タービンを組み合わせて333PS/420Nm、GTIのFFに対して4MOTIONを採用する。8代目からは後軸で左右の駆動力差を作る「Rパフォーマンストルクベクタリング」を備え、レースモードでは可変ダンパーDCCの減衰が高まる。",
+    "note": "後軸トルクベクタリングのヨーモーメント：Mz = (F_x,RR − F_x,RL)·t_r/2 = ΔT·t_r/(2·r_w)。ΔT=左右輪トルク差、t_r=後トレッド、r_w=タイヤ有効半径。例：ΔT=1,000N·m、t_r=1.54m、r_w=0.33m（いずれも仮定値）→ Mz≈2,330N·m。旋回外輪へトルクを寄せるとアンダーステアを打ち消す方向のヨーモーメントが出る。VWの方式は左右2つの多板クラッチで後輪への配分を変える構造（記事外情報、要確認）。"
+   },
+   "en": {
+    "title": "VW Golf R (Mk8.5) track test: 4MOTION with rear 'R-Performance Torque Vectoring' and DCC",
+    "summary": "Car Watch compared the updated Golf R and Golf GTI on Fuji Speedway's short course. The Golf R's EA888 Evo4 lowers compression from the GTI's 9.6 to 9.3 and adds a larger turbo for 333 PS/420 Nm, with 4MOTION AWD versus the GTI's FWD. Since the eighth generation it has R-Performance Torque Vectoring, which varies drive force between the rear wheels, and in Race mode the DCC adaptive dampers firm up.",
+    "note": "Rear torque-vectoring yaw moment: Mz = ΔT·t_r/(2·r_w). With assumed ΔT = 1,000 N·m, t_r = 1.54 m, r_w = 0.33 m → Mz ≈ 2,330 N·m. Sending torque to the outer wheel creates a yaw moment that counters understeer. VW's system uses two multi-plate clutches at the rear (outside the article; to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/impression/2167259.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-alfa-tonale-police-chassis",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "シャシー"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "アルファロメオ、伊警察の指摘を受け「トナーレ」警察車両のシャシーを改良　タイヤ幅+20mm・18インチ化",
+    "summary": "2025年にイタリア国家憲兵（カラビニエリ）がトナーレの操縦性と動力性能を警察車両として不十分と指摘していた。アルファロメオはフェイスリフトに合わせて警察向け仕様のサスペンション・ブレーキ・シャシーを見直し、改良型の1台目を国家警察（既に旧型850台を運用）に納入した。ホイールは17→18インチ、タイヤ幅は従来比20mm拡大された。",
+    "note": "タイヤ幅の拡大は主にコーナリングスティフネスC_αの増加として効く。線形域の横力 F_y ≈ C_α·α。最大横力は F_y,max ≈ μ·F_z で幅だけでは大きく変わらないが、接地面の温度・圧力分布が改善しμの実効値が上がることが多い（一般論）。サスペンション・ブレーキ変更の具体値は記事に無し（要確認）。"
+   },
+   "en": {
+    "title": "Alfa Romeo upgrades Tonale police cars after Italian police criticism: 18-inch wheels, tires 20 mm wider",
+    "summary": "In 2025 Italy's Carabinieri said the Tonale's handling and performance were inadequate for police use. With the facelift, Alfa Romeo revised the suspension, brakes and chassis of police-fleet models and delivered the first updated car to the State Police, which already runs 850 pre-facelift units. Wheels grow from 17 to 18 inches and tires are 20 mm wider.",
+    "note": "Wider tires mainly raise cornering stiffness C_α (F_y ≈ C_α·α in the linear range). Peak lateral force ≈ μ·F_z is not strongly width-dependent, but better pressure/temperature distribution often raises effective μ (general point). Specific suspension and brake changes are not given (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-tesla-m3p-track-package",
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "US",
+   "tags": [
+    "シャシー"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "テスラ「モデル3パフォーマンス」にトラック用パッケージ4,950ドル　前235/35R20・後275/30R20のP Zero Trofeo RS",
+    "summary": "テスラはモデル3パフォーマンス（2024年以降生産車）向けに、ホイールとタイヤのセットを4,950ドルで設定した。前20×9.0J・後20×10.0Jのホイールに、前235/35R20・後275/30R20のピレリ P Zero Trofeo RS Elect を組み合わせる。セット販売のみで、タイヤ単体では購入できない。",
+    "note": "前後異幅（スタッガード）の影響：定常円旋回のスタビリティファクタ的なアンダーステア勾配 K = (m/L)·(l_r/C_f − l_f/C_r)。後輪幅を前より40mm広げてC_rを相対的に大きくするとKが増え、後輪駆動の加速時にもリヤの横力余裕が残りやすい。C_f・C_rの実数は不明（推測）。"
+   },
+   "en": {
+    "title": "Tesla offers $4,950 track package for Model 3 Performance: 235/35R20 front, 275/30R20 rear Pirelli P Zero Trofeo RS",
+    "summary": "Tesla now sells a $4,950 wheel-and-tire package for Model 3 Performance cars built in 2024 or later. It pairs 20x9.0J front and 20x10.0J rear wheels with 235/35R20 front and 275/30R20 rear Pirelli P Zero Trofeo RS Elect tires. It is only sold as a full package.",
+    "note": "Staggered setup: understeer gradient K = (m/L)·(l_r/C_f − l_f/C_r). A rear tire 40 mm wider raises C_r relative to C_f, increasing K and leaving more rear lateral margin under power. Actual C_f/C_r values unknown (speculative)."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-subaru-levorg-wrx-s4-24t-update",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "制御",
+    "4WD"
+   ],
+   "prio": 3,
+   "conf": "primary",
+   "ja": {
+    "title": "スバル「レヴォーグ」2.4Lと「WRX S4」改良、先行予約開始　過給圧制御改良・アイドリングストップ廃止・新リニアトロニック",
+    "summary": "スバルは12月17日から、レヴォーグ2.4L車とWRX S4の一部改良モデルの先行予約を始めた（正式発表は2027年初春予定）。2.4L直噴ターボの過給圧制御を改め踏み増し時の応答を上げ、アイドリングストップを廃止し、それに合わせた軽量化版リニアトロニック（CVT）を採用した。SI-DRIVEのエンジン/CVT制御も全モードで応答を高め、レヴォーグはドライブモードのNormal/Sportの特性差を拡大、WRX S4は「GT-H EX」1グレードで225/45R18に変更する。",
+    "note": "過給の応答はおおむね「目標過給圧→ウェイストゲート（WG）開度」のフィードバック制御で決まる。吸入空気質量 m_air ∝ (p_boost/(R·T))·V_d·η_v、トルク∝m_air。WGの前もって閉じる（予測FF）量を増やすと立ち上がりが早くなるが、オーバーシュート・ノックとのトレードオフになる（一般論）。アイドリングストップ廃止でCVTの電動オイルポンプ等が不要になれば軽量化につながる（推測、要確認）。"
+   },
+   "en": {
+    "title": "Subaru opens pre-orders for updated Levorg 2.4 and WRX S4: revised boost control, no idle stop, new Lineartronic",
+    "summary": "From December 17 Subaru began taking pre-orders for the Levorg 2.4-liter and the updated WRX S4, with a formal launch planned for early spring 2027. The 2.4-liter direct-injection turbo gets revised boost-pressure control for quicker response to extra throttle, idle stop is removed, and a lighter Lineartronic CVT matched to that change is used. SI-DRIVE engine and CVT control respond faster in all modes; the Levorg widens the difference between Normal and Sport drive modes, and the WRX S4 is reduced to one GT-H EX grade on 225/45R18 tires.",
+    "note": "Boost response is governed mainly by feedback control from target boost to wastegate position. Air mass m_air ∝ (p_boost/(R·T))·V_d·η_v and torque ∝ m_air. More feed-forward wastegate closing speeds the rise but trades off against overshoot and knock (general). Dropping idle stop may remove parts such as an electric CVT oil pump, saving weight (speculative, to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420805.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-mazda-roadster-ps-r51-03",
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "規制"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "マツダ「ロードスター」改良の主目的は走行騒音規制UN R51-03フェーズ3対応　基準70dB→68dB、適用は2027年9月1日から",
+    "summary": "Car Watchの試乗記によると、今回のロードスター改良は国連の四輪車走行騒音規制R51-03がフェーズ3に移ることへの対応が主目的。ロードスターの区分では基準が70dBから68dBに下がり、継続生産車の適用は当初の2026年10月8日から2027年9月1日に変更された。1.5Lは旧2.0L用マフラーをベースにし、2.0Lは大容量マフラーを新採用、トランク容量は127Lから116Lに減り、重量増は約500g。",
+    "note": "R51-03の区分に使うパワー・マス・レシオ：PMR = P_n/(m_ro + 75)×1000（P_n=定格出力kW、m_ro=走行可能状態の質量kg）。例：P_n=135kW、m_ro=1,060kg（仮定値）→ PMR≈119。騒音2dB低減は音響パワー比で10^(−2/10)≈0.63、つまり約37%減に相当する。マフラー容量を増やすと低周波の透過損失が上がりやすい（一般論）。"
+   },
+   "en": {
+    "title": "Mazda Roadster update driven mainly by UN R51-03 Phase 3 noise limits: 70 dB → 68 dB, applying from Sept 1, 2027",
+    "summary": "According to Car Watch, the main purpose of this Roadster update is compliance with Phase 3 of UN R51-03 vehicle noise rules. For the Roadster's category the limit drops from 70 dB to 68 dB, and the date for continuing-production cars moved from October 8, 2026 to September 1, 2027. The 1.5-liter uses a muffler based on the old 2.0-liter unit, the 2.0-liter gets a new larger muffler, trunk volume falls from 127 L to 116 L, and weight rises by about 500 g.",
+    "note": "R51-03 categories use PMR = P_n/(m_ro + 75)×1000. With assumed P_n = 135 kW and m_ro = 1,060 kg, PMR ≈ 119. A 2 dB cut equals a sound-power ratio of 10^(−0.2) ≈ 0.63, about 37% less. A larger muffler volume tends to raise low-frequency transmission loss (general)."
+   },
+   "src": [
+    {
+     "name": "Car Watch",
+     "url": "https://car.watch.impress.co.jp/docs/news/impression/2168450.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-suzuki-esky-nippon-steel-hiten",
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "品質"
+   ],
+   "prio": 1,
+   "conf": "primary",
+   "ja": {
+    "title": "日本製鉄、スズキの軽EV「e SKY」車体前部に980MPa級高エネルギー吸収型と1470MPa級ハイテンを供給",
+    "summary": "日本製鉄は、スズキの新型軽EV「e SKY」の車体前部に自社のハイテン2種が採用されたと発表した。980MPa級高エネルギー吸収型溶融亜鉛めっき鋼板はエプロンサイドメンバー（ベルソニカ製造）に使い従来材比15%軽量、1470MPa級冷延鋼板はフロントバンパーメンバー（スズキ製造）に使い同21%軽量。電池搭載で重くなるEVと、前部スペースが小さい軽自動車の衝突エネルギー吸収を両立させる狙い。",
+    "note": "前突の吸収エネルギー：E = ½·m·v²、部材が吸収する分は E_abs = ∫F(x)dx。例：m=1,200kg、v=50km/h（13.9m/s）（仮定値）→ E≈116kJ。ストローク x を伸ばせない軽自動車では、平均荷重 F_avg = E/x を上げる（高強度かつ破断しにくい材料）必要がある。"
+   },
+   "en": {
+    "title": "Nippon Steel supplies 980 MPa high-energy-absorption and 1470 MPa steels for the front structure of Suzuki's e SKY kei EV",
+    "summary": "Nippon Steel said two of its high-strength steels are used in the front body of Suzuki's new e SKY kei EV. A 980 MPa-class high-energy-absorbing galvanized steel forms the apron side members (made by Bellsonica), 15% lighter than conventional material, and a 1470 MPa cold-rolled steel forms the front bumper member (made by Suzuki), 21% lighter. The aim is to absorb crash energy in a battery-laden EV with limited front space.",
+    "note": "Crash energy E = ½mv²; absorbed energy E_abs = ∫F(x)dx. Assumed m = 1,200 kg, v = 13.9 m/s → E ≈ 116 kJ. With limited crush stroke x in a kei car, average force F_avg = E/x must rise, requiring strong yet fracture-resistant steel."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/29/420818.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-qnx-reach-adas-japan-oem",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "JP",
+   "tags": [
+    "ADAS",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "QNXと中国Reach、日本の大手OEMがADASドメイン制御向けソフト基盤を採用と発表　2027年に量産開始",
+    "summary": "ブラックベリーのQNXと中国のReach（リーチ）は、日本の大手自動車メーカーがADAS向けドメイン制御ソフトウェア基盤を採用したと発表した。基盤はReachの「NeuSAR OS」とQNXの「QNX OS for Safety」で構成し、そのOEMのグローバルプラットフォームを使う最初の車種が2027年に量産される。OEM名は公表されていない。",
+    "note": "構成はRTOS（QNX）＋ベーシックソフト/ミドルウェア（NeuSAR）の二層。ADASドメインECUでは認識→計画→車両制御指令（操舵・減速）の周期処理に決定論的なリアルタイム性と機能安全（ISO 26262）が求められる。NeuSARのAUTOSAR互換範囲やASILレベルは記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "QNX and China's Reach say a major Japanese OEM adopted their ADAS domain-control software platform; production from 2027",
+    "summary": "BlackBerry's QNX and China's Reach announced that a major Japanese automaker adopted their software platform for ADAS domain control. It combines Reach's NeuSAR OS with QNX OS for Safety, and the first model on the OEM's global platform enters production in 2027. The OEM was not named.",
+    "note": "Two layers: RTOS (QNX) plus basic software/middleware (NeuSAR). An ADAS domain ECU runs periodic perception → planning → actuator commands (steering, deceleration) and needs deterministic real-time behavior and ISO 26262 functional safety. NeuSAR's AUTOSAR scope and ASIL level are not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420788.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-audi-a2-etron-v2h",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "primary",
+   "ja": {
+    "title": "アウディ「A2 e-tron」、V2L・V2Hの双方向充電に対応　電池は52/61kWh（LFP）と84kWh（NMC）、10→80%は24〜29分",
+    "summary": "アウディは新型コンパクトEV「A2 e-tron」がV2LとV2Hに対応すると発表した。電池は52kWhと61kWhがLFP（セルトゥパック）、84kWhがNMCで、DC充電10→80%は52kWh（125kW）で24分、61kWh（140kW）で26分、84kWh（170/240kW）で29分。双方向のやり取りはSOC20〜80%の範囲に限られ、V2Gは市場・法規に応じて将来対応する。",
+    "note": "平均充電電力 = 容量×ΔSOC/時間。52kWh：52×0.7/(24/60)≈91kW（ピーク125kWの73%）。61kWh：61×0.7/(26/60)≈99kW。84kWh：84×0.7/(29/60)≈122kW。容量は総容量か正味かの記載がなく、正味なら値は小さくなる（要確認）。"
+   },
+   "en": {
+    "title": "Audi A2 e-tron supports V2L and V2H; 52/61 kWh LFP and 84 kWh NMC packs, 10–80% in 24–29 minutes",
+    "summary": "Audi said the new compact A2 e-tron supports bidirectional charging via V2L and V2H. The 52 and 61 kWh packs use LFP cells in a cell-to-pack design and the 84 kWh pack uses NMC; DC 10–80% takes 24 min (52 kWh, 125 kW), 26 min (61 kWh, 140 kW) and 29 min (84 kWh, 170/240 kW). Energy exchange is limited to 20–80% SOC, and V2G will follow depending on market and regulation.",
+    "note": "Average power = capacity × ΔSOC / time: 52 kWh → ~91 kW (73% of 125 kW peak); 61 kWh → ~99 kW; 84 kWh → ~122 kW. Whether capacities are gross or net is not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420775.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-tanaka-seimitsu-us-hev-parts",
+   "date": "2026-12-28",
+   "kind": "weekly",
+   "cat": "supplier",
+   "region": "US",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "primary",
+   "ja": {
+    "title": "田中精密工業、米国子会社にHEV部品の加工・生産設備を設置完了　2027年4月量産開始、投資総額約5,500万ドルの一部",
+    "summary": "田中精密工業は、米国生産拠点エフティプレシジョンにハイブリッド車（HEV）関連部品の加工設備と生産設備を導入し、設置を終えたと発表した。量産開始は2027年4月の予定。2026年5月に公表した総額約5,500万ドル（約83億円）の設備投資計画の一部で、北米のHEV需要増に対応する。",
+    "note": "為替換算：83億円/5,500万ドル≈151円/ドル（記事の換算レート）。対象部品の種類は記事に記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Tanaka Seimitsu completes HEV parts equipment at its US plant; mass production from April 2027",
+    "summary": "Tanaka Seimitsu Kogyo said it finished installing new machining and production equipment for hybrid-vehicle parts at its US subsidiary FT Precision, with mass production planned for April 2027. It is part of the roughly $55 million (about ¥8.3 billion) investment plan announced in May 2026 to meet rising HEV demand in North America.",
+    "note": "Implied rate: ¥8.3bn / $55m ≈ ¥151/$. The specific parts are not stated (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Response",
+     "url": "https://response.jp/article/2026/12/28/420774.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-ford-escape-bronco-sport-gas-recall-update",
+   "date": "2026-12-29",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "US",
+   "tags": [
+    "品質",
+    "PT"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "フォード、「エスケープ」「ブロンコスポーツ」70万4,152台のリコールを更新　有害ガス侵入は走行中にも起こり得ると変更",
+    "summary": "フォードは1.5L直3エンジン搭載のエスケープとブロンコスポーツ計70万4,152台のリコールについて、車内に有害ガスが入るおそれは停車中だけでなく走行中にもあると説明を改めた。内訳は2021〜2024年型ブロンコスポーツ43万3,973台と2020〜2022年型エスケープ27万179台。オーナーにはめまい・頭痛・吐き気などがあれば換気し受診するよう案内している。",
+    "note": "台数の検算：433,973+270,179=704,152台（一致）。ガスの種類・発生源（排気系か燃料系か）はこの記事の抜粋には記載なし（要確認）。"
+   },
+   "en": {
+    "title": "Ford updates 704,152-vehicle Escape/Bronco Sport recall: harmful gas intrusion can also occur while driving",
+    "summary": "Ford changed its recall notice for 704,152 Escape and Bronco Sport models with the 1.5-liter three-cylinder engine, saying harmful gases may enter the cabin while driving as well as when parked. The total is 433,973 2021–2024 Bronco Sports and 270,179 2020–2022 Escapes. Owners with dizziness, headache or nausea are told to get fresh air and seek medical attention.",
+    "note": "Check: 433,973 + 270,179 = 704,152. The type and source of the gas are not in the excerpt (to be confirmed)."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-mazda-cyberattack-auth-server",
+   "date": "2027-01-02",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "JP",
+   "tags": [
+    "品質"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "マツダ、認証システムに不正アクセス　従業員・販売店・取引先の最大1万831件のID/パスワード等が流出のおそれ",
+    "summary": "マツダは12月24〜25日に外部者が脆弱性を突き、認証システムからアカウント情報の取得を試みたと公表した。氏名・メールアドレス・ユーザーID・パスワードの最大1万831件が流出した可能性があり、対象は従業員・販売店スタッフ・取引先。12月25日に検知して当該サーバーの外部接続を遮断し、販売店業務は業務システム停止の影響を受けている。",
+    "note": ""
+   },
+   "en": {
+    "title": "Mazda hit by intrusion on its authentication system; up to 10,831 employee, dealer and partner account records may be exposed",
+    "summary": "Mazda said an outside party exploited a vulnerability on December 24–25 to try to extract account data from its authentication system. Up to 10,831 records — names, email addresses, user IDs and passwords of employees, dealership staff and business partners — may have been exposed. Mazda detected it on December 25, cut external access to the server, and dealer operations are affected by suspended business systems.",
+    "note": ""
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-26-ancap-zero-star-three-models",
+   "date": "2026-12-26",
+   "kind": "weekly",
+   "cat": "reg",
+   "region": "Global",
+   "tags": [
+    "規制",
+    "ADAS"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "ANCAP、福田「Tunland V9」・GAC「Emzoom」・KGM「Musso EV」の3車種に0つ星",
+    "summary": "豪州・NZの衝突安全評価ANCAPは、福田Tunland V9、GAC Emzoom、KGM Musso EVの3車種を0つ星とした。Emzoomは乗員監視や運転支援を含むSafe Driving分野で20%、衝突回避分野で15%にとどまり、複雑な衝突シナリオでAEBが反応しなかった。衝突時の乗員保護分野も56%だった。",
+    "note": "ANCAPは2023年以降、成人乗員・子供乗員・交通弱者・Safe Driving/衝突回避の各分野のスコア（%）に閾値を設け、最も低い分野で星数が決まる方式（Euro NCAP準拠、記事外情報、要確認）。そのため1分野が極端に低いと他分野が高くても0つ星になり得る。"
+   },
+   "en": {
+    "title": "ANCAP gives zero stars to Foton Tunland V9, GAC Emzoom and KGM Musso EV",
+    "summary": "ANCAP rated the Foton Tunland V9, GAC Emzoom and KGM Musso EV at zero stars. The Emzoom scored 20% in Safe Driving (occupant/driver monitoring and assistance) and 15% in crash avoidance, with AEB failing to respond in complex scenarios. Its occupant protection score was 56%.",
+    "note": "Since 2023 ANCAP (aligned with Euro NCAP) sets thresholds per area; the lowest area determines the star rating (outside the article; to be confirmed). One very weak area can therefore yield zero stars."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-27-xiaomi-su7-ultra-update-q2",
+   "date": "2026-12-27",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "CN",
+   "tags": [
+    "PT"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "小米、改良型「SU7 Ultra」を2027年第2四半期に投入　3モーター1,138kWを継続、CLTC航続最大630km",
+    "summary": "小米汽車は改良型SU7 Ultraを2027年第2四半期に発売すると明らかにした。11月25日にMIITの公示目録に載っており、3モーター合計1,138kWを維持し、CLTC航続は最大630km。現行SU7 Ultraは2025年2月27日に52万9,900元で発売された。",
+    "note": "単位換算：1,138kW÷0.7355≈1,547PS（≈1,526hp）。CLTCはWLTPより航続が長く出やすく、WLTP換算は0.8〜0.85倍程度とされる（経験則、要確認）→ 630km×0.82≈520km。"
+   },
+   "en": {
+    "title": "Xiaomi's updated SU7 Ultra due in Q2 2027, keeping 1,138 kW tri-motor and up to 630 km CLTC",
+    "summary": "Xiaomi Auto said the updated SU7 Ultra will launch in Q2 2027. It appeared in MIIT's catalog on November 25, keeping the 1,138 kW tri-motor powertrain with up to 630 km CLTC range. The current SU7 Ultra launched on February 27, 2025 at 529,900 yuan.",
+    "note": "1,138 kW ≈ 1,547 PS (≈1,526 hp). CLTC tends to exceed WLTP; a rule-of-thumb factor of 0.80–0.85 (to be confirmed) gives about 520 km WLTP."
+   },
+   "src": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2026/12/27/xiaomi-updated-su7-ultra-to-q2-2027/?ref=rss"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-amg-gt-suv-737kw-charging",
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "cat": "tech",
+   "region": "EU",
+   "tags": [
+    "電池"
+   ],
+   "prio": 2,
+   "conf": "report",
+   "ja": {
+    "title": "メルセデスAMG「GT SUV」、公称710kWを上回る737kWの急速充電を記録　14分で111kWh",
+    "summary": "充電事業者Electraによると、ハンブルクでメルセデスAMG GT SUVがピーク737kWを記録し、14分で111kWhを充電した。公称のピーク充電電力は710kWで、中国車以外では最大。SOC約50%まで600kW超、70%まで400kW超を維持した。",
+    "note": "平均電力 = 111kWh/(14/60)h ≈ 476kW。充電電流は I = P/V、例：V=800V（仮定値）で737kWなら約920A。高電流では発熱 P_loss = I²·R が増えるため、セル・バスバー・ケーブルの冷却が上限を決める。"
+   },
+   "en": {
+    "title": "Mercedes-AMG GT SUV hits 737 kW peak charging, above its 710 kW rating, adding 111 kWh in 14 minutes",
+    "summary": "According to charging network Electra, a Mercedes-AMG GT SUV peaked at 737 kW in Hamburg and added 111 kWh in 14 minutes. Its official peak rating is 710 kW, the highest of any non-Chinese EV. It stayed above 600 kW to about 50% SOC and above 400 kW to 70%.",
+    "note": "Average power = 111 kWh / (14/60) h ≈ 476 kW. Current I = P/V; at an assumed 800 V, 737 kW is about 920 A. Heat loss P = I²R rises sharply, so cooling of cells, busbars and cables sets the limit."
+   },
+   "src": [
+    {
+     "name": "InsideEVs",
+     "url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-toyota-gr86-at-upgrade-report",
+   "date": "2026-12-30",
+   "kind": "weekly",
+   "cat": "new",
+   "region": "JP",
+   "tags": [
+    "PT",
+    "制御"
+   ],
+   "prio": 2,
+   "conf": "rumor",
+   "ja": {
+    "title": "トヨタ「GR86」AT車を改良と日本の情報筋　GRカローラ系の技術を6速ATに応用、2027年にも",
+    "summary": "日本のCreative311の報道として、トヨタは販売が落ちているGR86のAT仕様の改良を検討しており、GRカローラで使われる技術の多くを現行の6速ATに応用する可能性があるという。6速のまま改良され、早ければ2027年に登場するとされる。GR86は2030年ごろまで継続する見込みとも伝えられた。",
+    "note": "GRカローラ/GRヤリスの8速AT「GR-DAT」は変速制御（ブリッピング、減速時の積極的なダウンシフト、横G連動のシフト保持）に特徴があるとされ、GR86の6速ATでは主に変速制御ソフトとロックアップ制御の変更が考えられる（推測）。具体的な変更内容は未確認。"
+   },
+   "en": {
+    "title": "Report: Toyota to upgrade automatic GR86 with GR Corolla tech, keeping six speeds, possibly in 2027",
+    "summary": "Citing Japan's Creative311, the report says Toyota is turning to the automatic GR86 as sales slide and may apply many technologies from the GR Corolla to its six-speed automatic. It would stay a six-speed and could arrive as soon as 2027. The GR86 may continue until about 2030.",
+    "note": "GR-DAT in the GR Corolla/Yaris is known for shift logic (blips, aggressive downshifts on braking, holding gears under lateral g); for the GR86 six-speed, changes would likely be shift and lock-up control software (speculative). Details unconfirmed."
+   },
+   "src": [
+    {
+     "name": "Carscoops",
+     "url": "https://www.carscoops.com/2359718/toyota-gr88-automatic-report/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-renault-no-erev-small-evs",
+   "date": "2026-12-31",
+   "kind": "weekly",
+   "cat": "oem",
+   "region": "EU",
+   "tags": [
+    "PT",
+    "戦略"
+   ],
+   "prio": 1,
+   "conf": "report",
+   "ja": {
+    "title": "ルノーCEO、小型EV「4」「5」「トゥインゴ」にはレンジエクステンダーを設定しないと説明　大型車では可能性",
+    "summary": "ルノーのファブリス・カンボリーブCEOはAutocarに対し、欧州の一部大型モデルではレンジエクステンダー版を作る可能性があるが、ルノー4・5・トゥインゴは対象外と述べた。レンジエクステンダーは重量・コスト・機構の複雑さを増し、短距離の都市走行向け車種では利点が小さいとの理由。トゥインゴのWLTP航続は最大163マイルのまま延長しない。",
+    "note": "単位換算：163mile×1.609≈262km（WLTP）。EREVの発電系（エンジン＋発電機＋燃料系）は一般に100kg超の質量増になるとされ（推測）、小型車では車両質量比の影響が大きい。"
+   },
+   "en": {
+    "title": "Renault CEO rules out range extenders for Renault 4, 5 and Twingo, but not for larger European models",
+    "summary": "Renault CEO Fabrice Cambolive told Autocar the company could build range-extender versions of some European models but ruled out the Renault 4, 5 and Twingo. A range extender adds weight, cost and complexity that make little sense for cars built for short city trips. The Twingo keeps its WLTP range of up to 163 miles with no combustion assist.",
+    "note": "163 miles ≈ 262 km WLTP. An EREV generator set (engine, generator, fuel system) typically adds over 100 kg (speculative), a large share for a small car."
+   },
+   "src": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/"
     }
    ]
   }
